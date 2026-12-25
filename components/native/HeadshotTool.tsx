@@ -237,6 +237,8 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
                 accept="image/jpeg,image/png,image/webp"
                 multiple
                 onChange={(event) => void addFiles(event.target.files)}
+                id="source"
+                data-tool-input="source"
                 data-primary-upload
               />
             }
@@ -342,8 +344,8 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
       }
     >
       <Fields columns={2}>
-        <Field label={ui.attireLabel} htmlFor="hs-attire">
-          <select id="hs-attire" value={attire} onChange={(event) => setAttire(event.target.value as AttireId)}>
+        <Field label={ui.attireLabel} htmlFor="attire">
+          <select id="attire" data-tool-input="attire" value={attire} onChange={(event) => setAttire(event.target.value as AttireId)}>
             {ATTIRE_OPTIONS.map((option) => (
               <option key={option.value} value={option.value}>
                 {ui[option.key]}
@@ -351,8 +353,8 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
             ))}
           </select>
         </Field>
-        <Field label={ui.backgroundLabel} htmlFor="hs-background">
-          <select id="hs-background" value={background} onChange={(event) => setBackground(event.target.value as BackgroundId)}>
+        <Field label={ui.backgroundLabel} htmlFor="background">
+          <select id="background" data-tool-input="background" value={background} onChange={(event) => setBackground(event.target.value as BackgroundId)}>
             {BACKGROUND_OPTIONS.map((option) => (
               <option key={option.value} value={option.value}>
                 {ui[option.key]}

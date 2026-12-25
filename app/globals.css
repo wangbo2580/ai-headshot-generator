@@ -126,6 +126,12 @@ main a:not([class]):hover { color: var(--accent); }
 
 @media (max-width: 640px) {
   body { font-size: 1rem; }
+  /* Narrow screens: every column gets an equal, readable measure instead of being
+     squeezed to a word a line by a long sibling cell. */
+  .hs-table { table-layout: fixed; }
+  .hs-table thead th:first-child { width: 34%; }
+  .hs-table tbody th,
+  .hs-table tbody td { overflow-wrap: anywhere; }
 }
 
 /* ─── Header: brand left, quiet links centre, account right. No rules. ─── */
