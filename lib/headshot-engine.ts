@@ -45,17 +45,6 @@ export class HeadshotInputError extends Error {
 const OUTPUT_W = 768;
 const OUTPUT_H = 960;
 
-/** Accept only real raster photos: declared type plus magic bytes, so a renamed
-    text or SVG file cannot slip into the studio. */
-async function isSupportedImage(file: File): Promise<boolean> {
-  if (!/^image\/(jpeg|png|webp)$/.test(file.type)) return false;
-  const head = new Uint8Array(await file.slice(0, 16).arrayBuffer());
-  const jpeg = head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff;
-  const png = head[0] === 0x89 && head[1] === 0x50 && head[2] === 0x4e && head[3] === 0x47;
-  const webp = head[8] === 0x57 && head[9] === 0x45 && head[10] === 0x42 && head[11] === 0x50;
-  return jpeg || png || webp;
-}
-
 /** Decode and grade incoming photos. Throws HeadshotInputError on bad input; keeps nothing on failure. */
 export async function loadPhotos(
   incoming: File[],
@@ -71,9 +60,6 @@ export async function loadPhotos(
   }
   const out: StoredPhoto[] = [];
   for (const file of incoming) {
-    if (!(await isSupportedImage(file))) {
-      throw new HeadshotInputError("bad_file", file.name);
-    }
     let bitmap: ImageBitmap;
     try {
       bitmap = await createImageBitmap(file);

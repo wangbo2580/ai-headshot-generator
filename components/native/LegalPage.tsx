@@ -12,7 +12,7 @@ function LegalDoc({ route, content, config }: NativeRouteProps) {
   const faqAt = lastOpenSectionIndex(content.sections);
   return (
     <>
-      <SiteHeader config={config} currentPath={route} />
+      <SiteHeader current={route} locale={config.language} />
       <main id="main">
         <Section id="policy" level={1} title={content.h1} lead={content.heroText || undefined} />
         {content.sections.map((section, index) => (
@@ -25,7 +25,7 @@ function LegalDoc({ route, content, config }: NativeRouteProps) {
           action={<a href="/" className="hs-cta hs-primary">{t.legalClose}</a>}
         />
       </main>
-      <SiteFooter config={config} />
+      <SiteFooter locale={config.language} />
     </>
   );
 }
