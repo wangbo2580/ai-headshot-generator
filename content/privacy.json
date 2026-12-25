@@ -38,6 +38,11 @@
       "id": "choices-and-requests",
       "title": "Your choices and requests",
       "body": "You decide which selfies to upload and which candidates to [download in HD](/terms/). If you want your uploaded photos deleted, or have any question about photo privacy — for example before you render a [LinkedIn profile photo](/) for professional use — write to us through the form on our [contact page](/contact/) and tell us which purchase or session it is about. We will act on deletion requests as soon as we can identify your files."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are uploaded to the operator's own storage. They are kept for at most 7 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked. Processing that runs on your device — the free path on the home page — uploads no file at all: your photos stay in the browser tab and are gone when you close it. The site records only an anonymous summary of each job (such as how many photos a run used and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

@@ -12,13 +12,85 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // Chrome
+  menu: "Menu",
+  closeMenu: "Close menu",
+
+  // Tool: input
+  toolLabel: "AI headshot generator",
+  uploadLabel: "Your selfies (4–10)",
+  uploadChoose: "Choose photos",
+  uploadHint: "JPG, PNG or WebP · nothing is uploaded",
+  uploadOver: "Drop the photos here",
+  uploadEmpty: "Add 4 to 10 selfies to start — they stay on your device.",
+  uploadCount: "{n} of 10 photos chosen",
+  removePhoto: "Remove {name}",
+  attireLabel: "Business attire",
+  backgroundLabel: "Background",
+
+  // Tool: options
+  "attire.dark-suit": "Dark suit, white shirt",
+  "attire.grey-blazer": "Grey blazer, open collar",
+  "attire.crisp-shirt": "Crisp shirt only",
+  "background.studio-grey": "Neutral studio grey",
+  "background.bright-white": "Bright white",
+  "background.deep-charcoal": "Deep charcoal",
+
+  // Tool: action and wait
+  generateReady: "Generate headshots",
+  generateWaiting: "Add at least 4 selfies",
+  generateWorking: "Rendering headshots…",
+  stageCheck: "Grading your selfies…",
+  stageRender: "Rendering your headshots…",
+  progressLabel: "Rendering progress",
+
+  // Tool: result
+  candidatesTitle: "Headshot candidates",
+  candidateAlt: "Rendered headshot candidate {n}",
+  runHint: "Rendered on your device — your photos never leave it.",
+  summaryPass: "{pass} of {total} photos pass",
+  summaryMixed: "{pass} of {total} photos pass — {failed} to retake",
+  gradePass: "Pass",
+  gradeRetake: "Retake",
+  reasonBlurry: "too blurry",
+  reasonDark: "too dark",
+  reasonBright: "too bright",
+  reasonSmall: "too low resolution",
+  selectCandidate: "Select candidate {n}",
+  selectedCount: "{n} selected",
+  downloadSelected: "Download selected",
+  noneSelected: "Select at least one candidate to download.",
+  resetLabel: "Start over",
+
+  // Tool: errors
+  errorBadFile: "That file is not a photo we can read. Choose JPG, PNG or WebP photos and try again.",
+  errorTooMany: "Up to 10 photos per run. Remove a few and try again.",
+  errorTooLarge: "{name} is over {limit}. Choose a smaller photo.",
+  errorRender: "Something went wrong while rendering. Your photos are still chosen — press Generate headshots to try again.",
+  errorRetry: "Try again",
+
+  // Contact form
+  contactEmailLabel: "Your email",
+  contactEmailPlaceholder: "you@example.com",
+  contactMessageLabel: "Your message",
+  contactMessagePlaceholder: "What can I help with?",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactStored: "Thank you — your message is saved. I will reply to {email}.",
+  contactError: "That did not go through — please try again in a moment.",
+
+  // Page headings and closings
+  faqTitle: "Frequently asked questions",
+  softboxCaption: "A soft, even key light against a seamless backdrop — what every style preset imitates.",
+  closingHomeTitle: "Ready when your selfies are",
+  closingHomeLine: "Your photos stay on your device; the whole render happens in your browser.",
+  homeClose: "Make your headshots",
+  pricingClose: "Generate headshots free",
+  contactClose: "Back to the generator",
+  legalClose: "Back to the generator",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
@@ -28,8 +100,7 @@ export type UiStrings = Record<UiStringKey, string>;
  * for that market, not translated word for word: its examples, units and
  * genres are the ones its visitors know. A key left out shows the primary
  * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
 /** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
