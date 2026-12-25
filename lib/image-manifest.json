@@ -1,0 +1,28 @@
+{
+  "/images/studio-softbox.png": {
+    "width": 1200,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/images/derived/studio-softbox.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/studio-softbox.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/studio-softbox.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/studio-softbox.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  }
+}

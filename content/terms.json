@@ -1,0 +1,38 @@
+{
+  "title": "Terms of Service – AI Headshot Generator",
+  "description": "The terms for using AI Headshot Generator: what the tool does, what the one-time packs include, how you may use your headshots, and what the service does not promise.",
+  "h1": "Terms of Service",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "AI Headshot Generator checks 4 to 10 selfies you upload for headshot quality and renders professional headshots in your chosen style, with business attire, a photo background and studio lighting. The free quality check runs in your browser. Paid headshots are rendered in the cloud and delivered as files you can export and download, including an HD download of the candidates you pick."
+    },
+    {
+      "id": "packs-and-payment",
+      "title": "Packs and payment",
+      "body": "Headshots are sold in one-time packs: the Starter Pack gives 60 headshots for $19 and the Pro Pack gives 160 headshots for $39. Pack credits never expire. Prices are shown on our [pricing page](/pricing/) and are the amounts you pay at checkout; payment is processed by a third-party payment provider, and we do not store your card details. If a purchase does not work out, see our [refund policy](/refund/)."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the service only with your own photos, or photos of a person who has agreed — for example a [resume photo](/) you help a colleague produce. Do not upload photos of public figures or anyone else to create images they did not agree to, and do not use the results to mislead, impersonate or deceive. If your use breaks these rules, we can refuse the service and a refund does not follow automatically."
+    },
+    {
+      "id": "results-and-liability",
+      "title": "Results and liability",
+      "body": "Rendered headshots are generated images: likeness, attire and lighting aim for a professional result but individual renders can vary, so pick the candidates that work for you. The service is provided as it is, without a promise of a specific outcome. To the extent the law allows, we are not liable for indirect losses from using the service or the images it produces. These terms are governed by the law that applies where the site's owner is established; your statutory consumer rights are not affected."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Headshot Generator"
+    }
+  }
+}

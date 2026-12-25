@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/entities/pricing-price.svg",
+    "/images/entities/pricing-count.svg",
+    "/images/entities/pricing-expiry.svg",
+    "/images/entities/pricing-where.svg",
+    "/images/entities/pricing-resolution.svg"
+  ],
+  "missing": []
+}

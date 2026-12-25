@@ -1,0 +1,824 @@
+@import "tailwindcss";
+@import "./frame-theme.css";
+
+/* This site's stylesheet. It is the site's own file: its engineer writes the
+   look here (the :root colour, font, radius and motion values, the base
+   styles, anything else). The geometry is the platform's: app/frame.css
+   (imported first, by app/layout.tsx and components/Layout.tsx) sets the
+   page's lines, the spacing and type scale and the control sizes, and the
+   line above adds its names beside Tailwind's own (p-group, gap-related,
+   text-2, max-w-content; app/frame-theme.css lists them). The block below names Tailwind colour and
+   radius utilities after the site's CSS variables (bg-accent → var(--accent),
+   rounded-control → var(--radius-control), …); a variable the site does not
+   define paints nothing. Rename, extend or delete it as the design needs. */
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-foreground: var(--text);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-line: var(--accent-line);
+  --color-secondary: var(--secondary);
+  --color-secondary-soft: var(--secondary-soft);
+  --color-secondary-line: var(--secondary-line);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-ok-ink: var(--ok-ink);
+  --color-warn-ink: var(--warn-ink);
+  --color-bad-ink: var(--bad-ink);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad-soft: var(--bad-soft);
+  --color-ok-line: var(--ok-line);
+  --color-warn-line: var(--warn-line);
+  --color-bad-line: var(--bad-line);
+
+  --radius-panel: var(--radius);
+  --radius-control: var(--radius-control);
+}
+
+/* ─── Studio palette: seamless petrol ground, ivory type, brass accent ───
+   Ported from the approved comp (.shipsite/plan/approved-drafts/home.html).
+   Surfaces separate by tone step, never by hairline rules. */
+
+:root {
+  --background: #0e2a31;
+  --surface: #16404a;
+  --surface-alt: #123640;
+  --surface-raised: #1b4b56;
+  --text: #f2ede3;
+  --text-muted: #9cc4bb;
+  --secondary: #9cc4bb;
+  --secondary-soft: #14414b;
+  --secondary-line: #35606b;
+  --accent: #e5b15c;
+  --accent-soft: #3a3220;
+  --accent-line: #7a6234;
+  --on-accent: #241703;
+  --ok: #79c2a0;
+  --ok-ink: #08211a;
+  --ok-soft: #163e33;
+  --ok-line: #2f5c4a;
+  --warn: #e5b15c;
+  --warn-ink: #241703;
+  --warn-soft: #3a3220;
+  --warn-line: #7a6234;
+  --bad: #e4796b;
+  --bad-ink: #f6dfdb;
+  --bad-soft: #43241f;
+  --bad-line: #7a4038;
+  /* Field edges and real table rules only — nothing else draws a line. */
+  --line: #6c9890;
+  --radius: 16px;
+  --radius-control: 10px;
+  /* The not-ready primary: same shape, desaturated brass, dark ink ≥ 4.5:1.
+     Never a faded primary. */
+  --primary-idle: #b98a45;
+  --primary-idle-hover: #b98a45;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: "Albert Sans", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Onest", "Albert Sans", system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  color: var(--text);
+}
+
+p { text-wrap: pretty; }
+
+::selection { background: var(--accent); color: var(--on-accent); }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Prose links (competitor citations, in-page jumps) */
+main a:not([class]) {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+main a:not([class]):hover { color: var(--accent); }
+
+@media (max-width: 640px) {
+  body { font-size: 1rem; }
+}
+
+/* ─── Header: brand left, quiet links centre, account right. No rules. ─── */
+
+.ss-header { background: var(--background); }
+
+.hs-header .ss-brand-name,
+.ss-brand-name {
+  font-family: "Onest", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 1.125rem;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.ss-header a,
+.ss-header-links a {
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 140ms ease;
+}
+.ss-header a:hover,
+.ss-header-links a:hover { color: var(--accent); }
+.ss-header a[aria-current],
+.ss-header-links a[aria-current] { color: var(--accent); }
+
+.ss-menu-btn {
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  background: var(--surface);
+  color: var(--text);
+  border: 0;
+  border-radius: var(--radius-control);
+  font-weight: 600;
+}
+.ss-menu-btn:hover { background: var(--surface-raised); color: var(--accent); }
+
+.ss-header-drop,
+.ss-header-drawer {
+  background: var(--surface);
+  border: 1px solid var(--secondary-line);
+  box-shadow: 0 12px 32px rgb(4 14 17 / 0.5);
+}
+.ss-header-drop a,
+.ss-header-drawer a {
+  display: block;
+  min-block-size: 44px;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+.ss-header-drop a:hover,
+.ss-header-drawer a:hover { background: var(--surface-raised); }
+
+/* ─── Hero: one compact title line, then the tool card ─── */
+
+.ss-hero { padding-block: var(--space-l) var(--space-s); }
+
+.ss-hero-head h1 {
+  font-size: clamp(1.875rem, 1.25rem + 2.4vw, 2.75rem);
+  line-height: 1.15;
+  margin: 0 0 var(--space-m);
+}
+
+.ss-hero-intro {
+  max-width: 72ch;
+  color: var(--text);
+}
+.ss-hero-intro p { margin: 0; }
+
+/* ─── The tool card: one bounded studio surface, fill only ─── */
+
+.ss-tool {
+  border: 0;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: none;
+  padding: var(--space-l);
+}
+
+.ss-tool-body { gap: var(--space-l); }
+
+.ss-tool-part { min-inline-size: 0; }
+
+/* Drop zone: the one way in */
+.ss-drop {
+  min-block-size: 300px;
+  border: 2px dashed var(--secondary);
+  border-radius: var(--radius);
+  background: var(--surface-alt);
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+.ss-drop:hover { border-color: var(--accent); }
+.ss-drop:focus-within,
+.ss-drop[data-over] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface-alt));
+}
+
+.ss-drop-inner-title {
+  font-family: "Onest", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  color: var(--text);
+  margin: 0;
+}
+.ss-drop-inner-hint {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+.hs-file-list {
+  list-style: none;
+  margin: var(--space-s) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.hs-file-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  background: var(--secondary-soft);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 4px 6px 4px 14px;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.hs-file-item > span {
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hs-file-remove {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 26px;
+  block-size: 26px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--secondary);
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+}
+.hs-file-remove:hover { color: var(--accent); background: var(--surface); }
+
+/* Fields */
+.ss-field-label {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--text);
+}
+.ss-field-control select,
+.ss-field-control input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]) {
+  appearance: none;
+  inline-size: 100%;
+  background-color: var(--surface-alt);
+  color: var(--text);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+  padding: 10px 14px;
+  font: inherit;
+  transition: border-color 140ms ease;
+}
+.ss-field-control select {
+  padding-right: 44px;
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3Cpath%20d='M3%206l5%205%205-5'%20fill='none'%20stroke='%23e5b15c'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 14px;
+}
+.ss-field-control select:hover,
+.ss-field-control select:focus-visible,
+.ss-field-control input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):hover,
+.ss-field-control input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):focus-visible {
+  border-color: var(--accent);
+}
+
+/* Buttons: brass primary, bordered secondary. Fill deepens on press. */
+.ss-primary,
+.hs-primary {
+  background: var(--accent);
+  color: var(--on-accent);
+  border: 0;
+  border-radius: var(--radius-control);
+  min-block-size: 48px;
+  padding: 12px 28px;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  text-decoration: none;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+.ss-primary:hover,
+.hs-primary:hover { background: #eebf74; color: var(--on-accent); }
+.ss-primary:active,
+.hs-primary:active { background: #d5a24e; color: var(--on-accent); transform: translateY(1px); }
+.ss-primary:disabled,
+.ss-primary[aria-disabled="true"] {
+  opacity: 1;
+  background: var(--primary-idle);
+  color: var(--on-accent);
+  cursor: not-allowed;
+  transform: none;
+}
+.ss-primary:disabled:hover,
+.ss-primary[aria-disabled="true"]:hover { background: var(--primary-idle-hover); }
+
+.ss-secondary {
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 2px solid var(--secondary);
+  border-radius: var(--radius-control);
+  transition: border-color 140ms ease, background-color 140ms ease;
+}
+.ss-secondary:hover,
+.ss-secondary:focus-visible { border-color: var(--accent); }
+label.ss-file {
+  background: var(--surface-alt);
+  color: var(--text);
+  border: 2px solid var(--secondary);
+  border-radius: var(--radius-control);
+  font-weight: 600;
+}
+label.ss-file:hover { border-color: var(--accent); }
+
+/* Quiet actions are underlined text links with a real target area */
+.hs-quiet {
+  background: none;
+  border: 0;
+  padding: 8px 4px;
+  min-block-size: 32px;
+  color: var(--secondary);
+  font: inherit;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.hs-quiet:hover { color: var(--accent); }
+
+.hs-hint {
+  margin: 10px 0 0;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+/* Wait: one honest progress bar, stages announced beside it */
+.hs-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.hs-progress-track {
+  flex: 1;
+  block-size: 10px;
+  border-radius: 999px;
+  background: #0b2229;
+  overflow: hidden;
+}
+.hs-progress-track > i {
+  display: block;
+  block-size: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width 300ms ease;
+}
+.hs-progress-stage {
+  font-size: 0.9375rem;
+  color: var(--secondary);
+  white-space: nowrap;
+}
+
+/* Result: contact sheet on its own tone step, frames that select */
+.hs-results {
+  margin: 0;
+  padding: var(--space-m);
+  background: var(--surface-alt);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  animation: hs-settle 240ms ease-out both;
+}
+.hs-results-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.hs-results-title {
+  font-family: "Onest", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  margin: 0;
+}
+.hs-summary {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--text);
+}
+.hs-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  background: var(--ok-soft);
+  color: var(--ok);
+  animation: hs-tick 150ms ease-out both;
+}
+.hs-chip[data-grade="retake"] { background: var(--warn-soft); color: var(--warn); }
+
+.hs-sheet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(86px, 1fr));
+  gap: 10px;
+}
+.hs-frame {
+  position: relative;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4 / 5;
+  animation: hs-settle 240ms ease-out both;
+  transition: border-color 140ms ease;
+}
+.hs-frame:hover { border-color: var(--secondary); }
+.hs-frame[aria-pressed="true"],
+.hs-frame[data-selected="true"] { border-color: var(--accent); }
+.hs-frame img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hs-frame-check {
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-end: 6px;
+  inline-size: 22px;
+  block-size: 22px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 150ms ease-out, transform 150ms ease-out;
+}
+.hs-frame[aria-pressed="true"] .hs-frame-check { opacity: 1; transform: none; }
+
+@keyframes hs-settle {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes hs-tick {
+  from { opacity: 0; transform: translateY(-3px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Errors render beside the control that caused them */
+.hs-error {
+  background: var(--bad-soft);
+  color: var(--bad-ink);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 0.9375rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  animation: hs-settle 160ms ease-out both;
+}
+.hs-error p { margin: 0; }
+.hs-error .hs-quiet { color: var(--bad-ink); }
+.hs-error .hs-quiet:hover { color: var(--accent); }
+
+/* ─── Sections: tone steps, never rules ─── */
+
+.ss-section { padding-block: var(--space-xl); }
+
+.hs-band {
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  padding: var(--space-l);
+}
+
+/* Steps read as contact-sheet annotations: brass rings, plain numbers */
+.hs-steps {
+  list-style: none;
+  counter-reset: hs-step;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+.hs-steps > li {
+  counter-increment: hs-step;
+  position: relative;
+  padding-inline-start: 46px;
+}
+.hs-steps > li::before {
+  content: counter(hs-step);
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 2px;
+  inline-size: 30px;
+  block-size: 30px;
+  border: 2px solid var(--accent);
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  font-family: "Onest", system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Cards: fill-only surfaces, one tone step up from the ground */
+.hs-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-m);
+  margin: 0;
+  padding: 0;
+}
+.hs-card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hs-card h3,
+.hs-card strong {
+  font-family: "Onest", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  margin: 0;
+}
+.hs-card p { margin: 0; font-size: 0.9375rem; color: var(--text); }
+
+/* Studio media (code-drawn softbox) */
+.hs-media { margin: 0; }
+.hs-media svg,
+.hs-media img {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 12px;
+  display: block;
+}
+.hs-media figcaption {
+  margin-block-start: 10px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* ─── FAQ: quiet cards, no rules ─── */
+
+.ss-faq {
+  border-block-start: 0;
+  gap: 10px;
+}
+.ss-faq-item,
+:where(main) details {
+  border: 0;
+  border-block-end: 0;
+  border-block-start: 0;
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 4px 18px;
+}
+.ss-faq-item summary,
+:where(main) details summary {
+  cursor: pointer;
+  min-block-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-weight: 600;
+  list-style: none;
+}
+.ss-faq-item summary::-webkit-details-marker,
+:where(main) details summary::-webkit-details-marker { display: none; }
+.ss-faq-item summary::after,
+:where(main) details summary::after {
+  content: "";
+  inline-size: 9px;
+  block-size: 9px;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  transition: transform 160ms ease;
+  flex: none;
+}
+.ss-faq-item[open] summary::after,
+:where(main) details[open] summary::after { transform: rotate(-135deg); }
+.ss-faq-item p,
+:where(main) details > p {
+  margin: 2px 0 14px;
+  color: var(--text);
+}
+
+/* ─── Plans and tables ─── */
+
+.ss-plan {
+  border: 0;
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+.ss-plan[data-featured] {
+  border: 2px solid var(--accent);
+  box-shadow: none;
+}
+.ss-plan table {
+  font-size: 0.9375rem;
+}
+.ss-plan-periods { border: 2px solid var(--line); background: var(--surface-alt); }
+.ss-plan-periods > label { border-radius: 999px; }
+.ss-plan-periods > label:has(input:checked) { background: var(--accent); color: var(--on-accent); }
+
+:where(main, .ss-section, .ss-container, .ss-tool) :where(th) {
+  font-family: "Onest", system-ui, sans-serif;
+  font-weight: 600;
+  color: var(--text);
+}
+:where(main, .ss-section, .ss-container, .ss-tool) :where(td) { color: var(--text); }
+
+/* ─── Footer: deeper ground, no rule ─── */
+
+.ss-footer {
+  background: var(--surface-alt);
+  border-block-start: 0;
+  margin-block-start: var(--space-xl);
+  padding-block: var(--space-l) var(--space-m);
+}
+.ss-footer a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 140ms ease;
+}
+.ss-footer a:hover { color: var(--accent); }
+.ss-footer h2,
+.ss-footer h3 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin: 0 0 10px;
+}
+.hs-footer-small {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  margin: var(--space-l) 0 0;
+}
+
+/* ─── Motion off when the visitor asks ─── */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hs-frame,
+  .hs-results,
+  .hs-chip,
+  .hs-error { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}
+
+/* ─── Phone: the tool stacks, nothing overflows 390 ─── */
+
+@media (max-width: 900px) {
+  .ss-tool { padding: var(--space-m); }
+  .ss-tool-body { grid-template-columns: 1fr; }
+  .ss-drop { min-block-size: 15rem; }
+  .ss-hero { padding-block: var(--space-m) var(--space-2xs); }
+  .hs-band { padding: var(--space-m); }
+}
+
+/* ─── Pricing: the plans row and the comparison table (tone steps, never hairlines) ─── */
+
+.hs-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.hs-table caption {
+  text-align: left;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  padding-block-end: var(--space-s);
+}
+
+.hs-table thead th {
+  background: var(--surface-raised);
+  color: var(--text);
+  text-align: left;
+  font-size: 0.875rem;
+  padding: var(--space-2xs) var(--space-s);
+}
+
+.hs-table thead th:first-child { border-start-start-radius: var(--radius-control); border-end-start-radius: var(--radius-control); }
+.hs-table thead th:last-child { border-start-end-radius: var(--radius-control); border-end-end-radius: var(--radius-control); }
+
+.hs-table tbody th,
+.hs-table tbody td {
+  padding: var(--space-2xs) var(--space-s);
+  text-align: left;
+  font-weight: 400;
+}
+
+.hs-table tbody tr:nth-child(odd) { background: var(--surface-alt); }
+.hs-table tbody td { color: var(--text-muted); }
+
+.hs-table-checked {
+  margin: var(--space-s) 0 0;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+/* ─── Contact: the form panel where the eye lands, what to write beside it ─── */
+
+.hs-contact-panel {
+  background: var(--surface);
+  border-radius: var(--radius, 16px);
+  padding: var(--space-l);
+  display: grid;
+  gap: var(--space-m);
+  max-inline-size: 38rem;
+}
+
+.hs-contact-panel input,
+.hs-contact-panel textarea { inline-size: 100%; }
+
+.hs-contact-aside {
+  display: grid;
+  gap: var(--space-m);
+  align-content: start;
+}
+
+.hs-contact-aside h2 { margin: 0; font-size: 1rem; }
+.hs-contact-aside p { margin: 0; }
+
+.hs-contact-status {
+  margin: 0;
+  min-block-size: 1.4em;
+  font-size: 0.9375rem;
+}
+
+.hs-contact-status[data-ok] { color: var(--ok); }
+.hs-contact-status[data-error] { color: var(--bad); }
+
+/* Visually hidden cell of the comparison table's corner. */
+.hs-sr {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Reading width: keep body measure near 80 characters instead of the full
+   content column, so paragraphs scan instead of stretching across the page. */
+.ss-section :where(p, li, dd) { max-inline-size: 80ch; }
+
+/* A paid pack with no checkout today (free-first launch): quiet "Coming soon",
+   same slot the buy button will take when packs go on sale. */
+.hs-plan-soon {
+  display: block;
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}

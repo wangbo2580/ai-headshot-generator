@@ -1,0 +1,33 @@
+{
+  "title": "Refund Policy – AI Headshot Generator",
+  "description": "AI Headshot Generator refunds unused pack credits in full within 14 days of purchase. Here is what counts as unused, and how to ask for a refund.",
+  "h1": "Refund Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "refund-window",
+      "title": "The 14-day refund",
+      "body": "You can ask for a full refund within 14 days of buying a pack, as long as the pack's credits are still unused. A credit is used when a headshot has been rendered from it, because the render is produced and delivered to you at that moment; the cloud work behind each style — your attire, photo background and [studio lighting](/) settings — has then been done."
+    },
+    {
+      "id": "part-used-packs",
+      "title": "Partly used packs",
+      "body": "If you have used some credits, the pack is not refundable in full. We will look at each request through the form on our [contact page](/contact/) and refund what is fair; tell us what went wrong with the result, as a render that does not look like you is a different problem from a purchase you no longer need."
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask for a refund",
+      "body": "Write through our [contact page](/contact/) with the email you paid from and your receipt, and say whether the credits are untouched. We refund through the payment provider to your original payment method, usually within a few business days of confirming the request. Packs never expire, so if you are unsure you can also simply keep the credits and use them later. The one thing we cannot refund is a price you have not paid us: purchases made outside this site are between you and that seller."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Headshot Generator"
+    }
+  }
+}

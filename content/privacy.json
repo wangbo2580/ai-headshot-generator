@@ -1,0 +1,57 @@
+{
+  "title": "Privacy Policy – AI Headshot Generator",
+  "description": "How AI Headshot Generator handles your selfies: the free path never uploads them, cloud uploads are used only to render your headshots and are kept no longer than needed.",
+  "h1": "Privacy Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-handle",
+      "title": "What we handle",
+      "body": "AI Headshot Generator is run by its owner as an independent site. Two things can involve your photos, and they work differently: the free quality check, which runs in your browser, and the paid cloud render, which sends your upload to our server."
+    },
+    {
+      "id": "photo-privacy",
+      "title": "Photo privacy",
+      "body": "Photo privacy is the core of how this site is built. When you check your selfies for headshot quality, the check runs on your own device and the files are never uploaded to us. A cloud render is the only case where your input leaves your device: your photos are sent to our server, used to produce the professional headshots you ordered, and for nothing else. We do not sell your photos, publish them, or use them to train any model.",
+      "items": [
+        {
+          "title": "Free quality check",
+          "body": "Runs on your device. Your selfies stay in your browser and are never sent anywhere."
+        },
+        {
+          "title": "Paid cloud render",
+          "body": "Your photos are uploaded, processed to render your ordered styles, and not kept beyond the time needed to deliver the result."
+        },
+        {
+          "title": "No third parties",
+          "body": "We do not share your photos with advertisers, data brokers or anyone else."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long we keep things",
+      "body": "Uploaded photos are kept only for as long as it takes to produce and deliver your headshots. Your downloaded results are yours: what you keep on your own devices, we do not see. Account and purchase records connected to a payment are kept as long as needed for billing and support."
+    },
+    {
+      "id": "choices-and-requests",
+      "title": "Your choices and requests",
+      "body": "You decide which selfies to upload and which candidates to [download in HD](/terms/). If you want your uploaded photos deleted, or have any question about photo privacy — for example before you render a [LinkedIn profile photo](/) for professional use — write to us through the form on our [contact page](/contact/) and tell us which purchase or session it is about. We will act on deletion requests as soon as we can identify your files."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are uploaded to the operator's own storage. They are kept for at most 7 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked. Processing that runs on your device — the free path on the home page — uploads no file at all: your photos stay in the browser tab and are gone when you close it. The site records only an anonymous summary of each job (such as how many photos a run used and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Headshot Generator"
+    }
+  }
+}
