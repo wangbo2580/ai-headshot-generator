@@ -300,7 +300,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
       }
       result={
         candidates.length > 0 ? (
-          <div className="hs-results" data-shipsite-result="">
+          <div className="hs-results" data-shipsite-result="" data-tool-output="">
             <div className="hs-results-head">
               <h2 className="hs-results-title">{ui.candidatesTitle}</h2>
               <p className="hs-summary" role="status">
@@ -365,6 +365,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
       </Fields>
       <div className="hs-run">
         <PrimaryAction
+          data-jtbd-action="generate-headshots"
           aria-disabled={!ready || phase === "working"}
           aria-busy={phase === "working"}
           hint={ready || phase === "working" ? undefined : ui.generateWaiting}
