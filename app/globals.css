@@ -545,6 +545,14 @@ label.ss-file:hover { border-color: var(--accent); }
   position: relative;
   padding-inline-start: 46px;
 }
+@media (min-width: 900px) {
+  .hs-steps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-m) var(--space-l);
+    align-items: start;
+  }
+}
 .hs-steps > li::before {
   content: counter(hs-step);
   position: absolute;

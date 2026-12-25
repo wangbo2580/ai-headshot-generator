@@ -1,8 +1,8 @@
-import { Closing, Points, Section, inline } from "@/components/Layout";
+import { Closing, Section, inline } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { ContactForm } from "./ContactForm";
-import { GenericSection } from "./parts";
+import { ComparisonTable, GenericSection } from "./parts";
 import type { NativeRouteProps } from "./registry";
 
 export default function ContactPage({ route, content, config }: NativeRouteProps) {
@@ -18,17 +18,11 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
             level={1}
             title={content.h1}
             lead={content.heroText}
-            aside={
-              <>
-                <h2>{formSection.title}</h2>
-                {formSection.body ? <p>{inline(formSection.body)}</p> : null}
-                {formSection.items?.length ? (
-                  <Points items={formSection.items.map((item) => ({ title: item.title, text: item.body }))} />
-                ) : null}
-              </>
-            }
           >
             <ContactForm ui={t} />
+            <h2>{formSection.title}</h2>
+            {formSection.body ? <p>{inline(formSection.body)}</p> : null}
+            {formSection.table ? <ComparisonTable table={formSection.table} /> : null}
           </Section>
         ) : null}
         {restSections.map((section) => (

@@ -1,4 +1,5 @@
 import { Cards, Closing, Faq, HeroTool, Section, inline } from "@/components/Layout";
+import { ComparisonTable } from "./parts";
 import type { NativeRouteProps } from "./registry";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import HeadshotTool from "./HeadshotTool";
@@ -51,6 +52,27 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                     </li>
                   ))}
                 </ol>
+                <figure className="hs-flow-figure">
+                  <svg viewBox="0 0 760 100" role="img" aria-label="The path from selfies to headshots: upload 4 to 10 photos, the quality check scores each one, you pick attire and backdrop, and the render returns 768 by 960 pixel headshots as a PNG or ZIP.">
+                    <g fill="none" stroke="currentColor" strokeWidth="2">
+                      <rect x="4" y="20" width="170" height="60" rx="10" />
+                      <rect x="200" y="20" width="170" height="60" rx="10" />
+                      <rect x="396" y="20" width="170" height="60" rx="10" />
+                      <rect x="592" y="20" width="164" height="60" rx="10" />
+                      <path d="M176 50h22M372 50h22M568 50h22" strokeLinecap="round" />
+                    </g>
+                    <g fill="currentColor" fontSize="15" textAnchor="middle" fontFamily="inherit">
+                      <text x="89" y="46" fontWeight="600">4–10 selfies</text>
+                      <text x="89" y="66" fontSize="12">JPG · PNG · WebP</text>
+                      <text x="285" y="46" fontWeight="600">Quality check</text>
+                      <text x="285" y="66" fontSize="12">sharp · light · framed</text>
+                      <text x="481" y="46" fontWeight="600">Pick a style</text>
+                      <text x="481" y="66" fontSize="12">attire + backdrop</text>
+                      <text x="674" y="46" fontWeight="600">Headshots</text>
+                      <text x="674" y="66" fontSize="12">768 × 960 PNG · ZIP</text>
+                    </g>
+                  </svg>
+                </figure>
               </Section>
             );
           }
@@ -82,6 +104,14 @@ export default function HomePage({ content, config }: NativeRouteProps) {
                     </article>
                   ))}
                 </Cards>
+              </Section>
+            );
+          }
+          if (section.id === "free-vs-cloud" && section.table) {
+            return (
+              <Section key={section.id} id={section.id} title={section.title} band>
+                <p>{inline(section.body)}</p>
+                <ComparisonTable table={section.table} />
               </Section>
             );
           }

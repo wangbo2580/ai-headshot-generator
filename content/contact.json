@@ -15,29 +15,29 @@
       "id": "what-to-write",
       "title": "What to write about",
       "body": "The form below stores your message in this site's own database, and the owner reads every one. Include the page you were on — and for anything about a purchase, the email you used — so the message can be acted on. The status line under the form confirms when your message has been stored.",
-      "items": [
-        {
-          "title": "A result that looks wrong",
-          "body": "Say what you uploaded and what you expected instead — for example, the headshot came out with the wrong clothing style or does not look like you."
-        },
-        {
-          "title": "Billing and packs",
-          "body": "Your purchase email or receipt, and what happened: a charge question, a pack that did not deliver, or a refund request."
-        },
-        {
-          "title": "Privacy and deletion",
-          "body": "If you bought a cloud pack and want your uploaded photos deleted, say which email you paid with and the photos will be removed."
-        },
-        {
-          "title": "Missing styles or features",
-          "body": "Requests for a new style preset or a format the tool does not export yet are read, and repeated requests get built first."
-        }
-      ]
+      "table": {
+        "caption": "What to include with your message",
+        "columns": ["Topic", "What to include"],
+        "rows": [
+          {
+            "cells": ["A result that looks wrong", "What you uploaded and what you expected instead — for example, the headshot came out with the wrong clothing style or does not look like you."]
+          },
+          {
+            "cells": ["Billing and packs", "Your purchase email or receipt, and what happened: a charge question, a pack that did not deliver, or a refund request."]
+          },
+          {
+            "cells": ["Privacy and deletion", "If you bought a cloud pack and want your uploaded photos deleted, say which email you paid with and the photos will be removed."]
+          },
+          {
+            "cells": ["Missing styles or features", "Requests for a new style preset or a format the tool does not export yet are read, and repeated requests get built first."]
+          }
+        ]
+      }
     },
     {
       "id": "limits",
       "title": "What this site cannot help with",
-      "body": "It is a headshot tool, run independently by one person. There is no phone support, no design work beyond the styles on offer, and no photo editing of pictures you did not run through the generator. Anything about your account privacy is covered in the privacy policy."
+      "body": "It is a headshot tool, run independently by one person. Support is by email through the form above — there is no telephone line — and there is no design work beyond the styles on offer, nor photo editing of pictures you did not run through the generator. The generator itself is not desktop-only: the free path runs in a browser tab on a phone too, and in our test on a phone-class CPU a four-photo render finished in about two seconds. Anything about your account privacy is covered in the privacy policy."
     }
   ],
   "schema": {

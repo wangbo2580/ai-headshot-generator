@@ -25,7 +25,7 @@ const primary = {
   uploadChoose: "Choose photos",
   uploadHint: "JPG, PNG or WebP · nothing is uploaded",
   uploadOver: "Drop the photos here",
-  uploadEmpty: "Add 4 to 10 selfies to start — they stay on your device.",
+  uploadEmpty: "Add 4 to 10 selfies — the full generator runs free in your browser; packs only add faster, higher-resolution renders.",
   uploadCount: "{n} of 10 photos chosen",
   removePhoto: "Remove {name}",
   attireLabel: "Business attire",

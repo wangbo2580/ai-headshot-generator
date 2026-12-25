@@ -79,17 +79,28 @@
     {
       "id": "free-vs-cloud",
       "title": "Free on your device, faster in the cloud",
-      "body": "The generator runs two ways, and the free one is already a complete headshot. On your device it renders at no cost, with no sign-up and no count, and the photos never leave your machine — the check, the render and the download all happen in this browser tab. The paid packs run the same job on a cloud model: faster, sharper results you can upload to LinkedIn at full resolution.",
-      "items": [
-        {
-          "title": "What stays free",
-          "body": "The full path on this page: upload, quality check, style render and PNG or ZIP download at 768 × 960 px. No account, no daily quota, no watermark."
-        },
-        {
-          "title": "What the packs add",
-          "body": "Cloud rendering with higher resolution and less waiting, sold as one-time packs of headshots that never expire. [See the headshot packs](/pricing/)"
-        }
-      ]
+      "body": "The generator runs two ways, and the free one is already a complete headshot. On your device it renders at no cost, with no sign-up and no count, and the photos never leave your machine — the check, the render and the download all happen in this browser tab. The paid packs run the same job on a cloud model: faster, sharper results you can upload to LinkedIn at full resolution. [See the headshot packs](/pricing/)",
+      "table": {
+        "caption": "The free render and the cloud packs, side by side",
+        "columns": ["Free on your device", "Cloud packs"],
+        "rows": [
+          {
+            "cells": ["Price", "$0, no sign-up", "One-time, from $19"]
+          },
+          {
+            "cells": ["What you get", "The complete path: quality check, style render, PNG or ZIP download at 768 × 960 px", "Cloud rendering with higher resolution and less waiting"]
+          },
+          {
+            "cells": ["Where your photos go", "Nowhere — they never leave your machine", "To the site's server for the render"]
+          },
+          {
+            "cells": ["Watermark, daily quota", "None", "None"]
+          },
+          {
+            "cells": ["Expiry", "–", "Headshots never expire"]
+          }
+        ]
+      }
     }
   ],
   "faq": [

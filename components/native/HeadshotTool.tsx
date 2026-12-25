@@ -336,6 +336,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
                 </p>
               ) : null}
             </div>
+            <p className="hs-hint">{ui.runHint}</p>
           </div>
         ) : null
       }
@@ -393,7 +394,6 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
           </div>
         ) : null}
       </div>
-      <p className="hs-hint">{ui.runHint}</p>
       {photos.length > 0 ? (
         <p className="hs-reset-row">
           <button type="button" className="hs-quiet" onClick={reset}>
