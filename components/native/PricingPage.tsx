@@ -19,7 +19,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
   const faqAt = lastOpenSectionIndex(restSections);
   return (
     <>
-      <SiteHeader current={route} locale={config.language} />
+      <SiteHeader config={config} />
       <main id="main">
         {plansSection ? (
           <Section id={plansSection.id} level={1} title={content.h1} lead={plansSection.body}>
@@ -56,7 +56,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           action={<a href="/" className="hs-cta hs-primary">{t.pricingClose}</a>}
         />
       </main>
-      <SiteFooter locale={config.language} />
+      <SiteFooter config={config} />
     </>
   );
 }

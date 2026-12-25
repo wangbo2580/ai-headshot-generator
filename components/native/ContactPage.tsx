@@ -10,7 +10,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
   const [formSection, ...restSections] = content.sections;
   return (
     <>
-      <SiteHeader current={route} locale={config.language} />
+      <SiteHeader config={config} />
       <main id="main">
         {formSection ? (
           <Section
@@ -41,7 +41,7 @@ export default function ContactPage({ route, content, config }: NativeRouteProps
           action={<a href="/" className="hs-cta hs-primary">{t.contactClose}</a>}
         />
       </main>
-      <SiteFooter locale={config.language} />
+      <SiteFooter config={config} />
     </>
   );
 }
