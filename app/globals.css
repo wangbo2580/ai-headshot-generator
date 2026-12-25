@@ -812,3 +812,13 @@ label.ss-file:hover { border-color: var(--accent); }
 /* Reading width: keep body measure near 80 characters instead of the full
    content column, so paragraphs scan instead of stretching across the page. */
 .ss-section :where(p, li, dd) { max-inline-size: 80ch; }
+
+/* A paid pack with no checkout today (free-first launch): quiet "Coming soon",
+   same slot the buy button will take when packs go on sale. */
+.hs-plan-soon {
+  display: block;
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}

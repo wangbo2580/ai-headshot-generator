@@ -14,76 +14,76 @@
     {
       "id": "how-it-works",
       "title": "How to make AI headshots",
-      "body": "From a selfie to a professional profile photo in four steps, with nothing to install and no account to create.",
+      "body": "From a selfie to a professional profile photo in four steps, with nothing to install, nothing uploaded and no account to create.",
       "steps": [
         {
           "title": "Upload 4–10 selfies",
-          "body": "Use recent photos of yourself alone, facing the camera, with your face clearly lit. The checker grades each one for headshot quality before anything is generated, so weak photos are flagged early instead of wasting your time."
+          "body": "Pick recent photos of yourself alone, facing the camera — JPG, PNG or WebP, up to 15 MB each. The checker looks at every one before anything is generated, so weak photos are flagged early instead of wasting your time."
         },
         {
           "title": "Get your quality check",
-          "body": "Each selfie is scored for the things a photographer looks at: framing, lighting, expression and background. Retake or swap any photo the checker marks down."
+          "body": "Each photo is scored for the things a photographer looks at first: sharpness, brightness and how much of the frame your head and shoulders fill. A photo marked blurry, dark, bright or too small can be swapped or retaken before you render."
         },
         {
           "title": "Pick a style",
-          "body": "Choose business attire, a corporate headshot look or another preset for clothing, background and studio lighting. You pick a style, not a prompt: nothing to write, nothing to tune."
+          "body": "Choose the attire — dark suit, grey blazer or crisp shirt — and a backdrop: studio grey, bright white or deep charcoal. You pick a style, not a prompt: nothing to write, nothing to tune."
         },
         {
           "title": "Preview and download",
-          "body": "The headshots render on your own device. Look through the candidates and export the ones you want straight from the browser."
+          "body": "Every selfie becomes one headshot candidate in your chosen style, rendered at 768 × 960 px. Select the ones you like and download them as a PNG, or as one ZIP when you pick several."
         }
       ]
     },
     {
       "id": "headshot-requirements",
       "title": "Photos that pass the check",
-      "body": "The generator is only as good as the selfies you give it. These headshot requirements are what the quality checker grades, and what headshot photo tips from working photographers keep repeating.",
+      "body": "The generator is only as good as the selfies you give it. The quality checker scores each upload for sharpness, brightness and framing — the same headshot requirements working photographers keep repeating — and names the reason when a photo falls short.",
       "items": [
         {
-          "title": "Face the camera",
-          "body": "Straight-on or nearly straight-on. A profile or a three-quarter angle hides the features the style has to work from."
+          "title": "Keep it sharp",
+          "body": "Hold the phone with both hands or rest it on something solid. Motion blur is the most common reason a selfie is marked down, and a soft photo gives the render nothing to work from."
         },
         {
-          "title": "Even light on your face",
-          "body": "Face a window or a soft indoor light. Strong shadows across one side of the face and backlit shots are the most common reason a selfie scores low."
+          "title": "Light your face evenly",
+          "body": "Face a window or a soft indoor light. A photo marked dark or bright means the checker could not read your features cleanly — strong side shadows and backlit shots are the usual causes."
         },
         {
-          "title": "Neutral expression, eyes open",
-          "body": "A relaxed, natural expression reads as more professional than a big grin. Sunglasses, hats and hair over the face all fail the check."
+          "title": "Head and shoulders fill the frame",
+          "body": "Crop tight enough that your head and shoulders dominate the photo. A photo marked too small leaves the render guessing where the portrait should sit."
         },
         {
-          "title": "Head and shoulders, alone",
-          "body": "Crop tight enough that your head and shoulders fill the frame, and use a photo of you alone: a second person in the frame confuses the render."
+          "title": "You, alone, facing the camera",
+          "body": "Straight-on or nearly straight-on, eyes open, nobody else in the frame. These the checker cannot grade, but they decide whether the finished headshot looks like you."
         }
       ]
     },
     {
       "id": "styles",
       "title": "One professional headshot, several looks",
-      "body": "The style presets cover the situations people actually need a headshot for. Each one sets the business attire, the photo background and the studio lighting together, so the result looks like one coherent portrait rather than a face pasted onto a costume.",
+      "body": "Two selects set the whole look: what you wear and where you stand. Each render keeps your own face and dresses it in business attire under studio lighting, so the result reads as one coherent portrait rather than a face pasted onto a costume.",
       "items": [
         {
           "title": "Corporate headshot",
-          "body": "A dark suit look with a clean neutral background, the default for a company website, an email signature or a resume photo."
+          "body": "The dark suit — jacket, shirt and tie — on the studio-grey or deep-charcoal backdrop: the default for a company website, an email signature or a resume photo."
         },
         {
           "title": "Business attire, lighter touch",
-          "body": "A blazer or shirt on a soft grey backdrop, closer to what you would wear to an interview than to a boardroom."
+          "body": "A grey blazer or a crisp open-collar shirt, closer to what you would wear to an interview than to a boardroom; both read well on the bright-white backdrop."
         },
         {
-          "title": "Studio lighting",
-          "body": "Every preset renders soft, even studio lighting on the face, the detail that separates a real headshot from a filtered selfie."
+          "title": "Studio lighting on every render",
+          "body": "Whichever combination you pick, the render adds the soft key light and gentle falloff of a studio portrait — the detail that separates a headshot from a filtered selfie."
         }
       ]
     },
     {
       "id": "free-vs-cloud",
       "title": "Free on your device, faster in the cloud",
-      "body": "The generator runs two ways, and the free one is already a complete headshot. On your device it renders at no cost, with no sign-up and no count, and the photos never leave your machine. The paid packs run the same job on a cloud model: faster, sharper results you can upload to LinkedIn at full resolution.",
+      "body": "The generator runs two ways, and the free one is already a complete headshot. On your device it renders at no cost, with no sign-up and no count, and the photos never leave your machine — the check, the render and the download all happen in this browser tab. The paid packs run the same job on a cloud model: faster, sharper results you can upload to LinkedIn at full resolution.",
       "items": [
         {
           "title": "What stays free",
-          "body": "The full path on this page: upload, quality check, style render and download. No account, no daily quota."
+          "body": "The full path on this page: upload, quality check, style render and PNG or ZIP download at 768 × 960 px. No account, no daily quota, no watermark."
         },
         {
           "title": "What the packs add",
@@ -95,27 +95,27 @@
   "faq": [
     {
       "question": "Is this AI headshot generator really free?",
-      "answer": "Yes. The full path on this page — upload, quality check, style render and download — runs in your browser at no cost, with no sign-up and no usage count. The only things that cost money are the optional cloud packs, which render faster and sharper headshots on a server."
+      "answer": "Yes. The full path on this page — upload, quality check, style render and download — runs in your browser at no cost, with no sign-up, no usage count and no watermark. The only things that cost money are the optional cloud packs, which render faster and sharper headshots on a server."
     },
     {
       "question": "How many selfies should I upload?",
-      "answer": "Between 4 and 10. The tool needs several angles and lighting conditions to build an accurate picture of your face. More is not always better: eight clear, varied selfies beat twenty blurry ones."
+      "answer": "Between 4 and 10. Each photo becomes one headshot candidate, so six uploads give six candidates to choose from in a single run. More is not always better: eight clear, varied selfies beat twenty blurry ones."
     },
     {
       "question": "What kind of photos work best?",
-      "answer": "Recent photos of you alone, facing the camera, with even light on your face, a neutral expression and your head and shoulders in frame. The quality checker grades every upload against these headshot requirements and flags the ones to retake."
+      "answer": "Recent photos of you alone, facing the camera, in JPG, PNG or WebP and up to 15 MB each. The quality checker grades every upload for sharpness, brightness and framing, and tells you which photo failed and why."
     },
     {
       "question": "Can I use the headshots on LinkedIn?",
-      "answer": "Yes. That is what most visitors use them for: a LinkedIn profile photo, a company directory, a resume photo. For LinkedIn's largest display size, export at the highest resolution available on your path — the cloud packs render larger files than the on-device render."
+      "answer": "Yes. That is what most visitors use them for: a LinkedIn profile photo, a company directory, a resume photo. Exports are 768 × 960 PNG — the 4:5 portrait LinkedIn displays cleanly — and the cloud packs render larger files than the on-device render."
     },
     {
       "question": "Do you keep my photos?",
-      "answer": "On the free path your photos are never uploaded: the check and the render happen in your browser, and nothing is stored anywhere. If you buy a cloud pack, that path sends your input to the site's server to do the work there; the details are on the privacy policy page."
+      "answer": "On the free path your photos are never uploaded: the check, the render and the export happen in your browser, and nothing is stored anywhere. If you buy a cloud pack, that path sends your photos to the site's server to do the work there; the details are on the privacy policy page."
     },
     {
       "question": "What styles can I choose?",
-      "answer": "Presets that combine business attire, background and studio lighting: a formal corporate headshot, a softer business-casual look, and variations in between. You pick a style by name — no prompt writing."
+      "answer": "Three attire looks — dark suit, grey blazer and crisp shirt — each on your choice of three studio backdrops: studio grey, bright white or deep charcoal. You pick a style by name; there is no prompt writing."
     }
   ],
   "schema": {

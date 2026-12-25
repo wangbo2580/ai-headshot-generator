@@ -89,6 +89,7 @@ const primary = {
   closingHomeLine: "Your photos stay on your device; the whole render happens in your browser.",
   homeClose: "Make your headshots",
   pricingClose: "Generate headshots free",
+  planSoon: "Coming soon",
   contactClose: "Back to the generator",
   legalClose: "Back to the generator",
 } satisfies Record<string, string>;

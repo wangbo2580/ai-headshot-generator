@@ -12,7 +12,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
   const ui = uiStringsFor(config.language);
   return (
     <>
-      <SiteHeader current="/" locale={config.language} />
+      <SiteHeader config={config} currentPath="/" />
       <main id="main">
         <HeroTool
           id="tool"
@@ -124,7 +124,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           }
         />
       </main>
-      <SiteFooter locale={config.language} />
+      <SiteFooter config={config} />
     </>
   );
 }

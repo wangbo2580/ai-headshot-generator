@@ -3,24 +3,6 @@
   "description": "Free on-device headshots with no sign-up, or one-time cloud packs: Starter $19 for 60 headshots, Pro $39 for 160. Headshots never expire; pay once.",
   "h1": "Pricing",
   "heroText": "Everyone starts free: the generator on the home page runs in your browser at no cost, with no sign-up. The packs below buy cloud rendering — faster, higher-resolution headshots — as a one-time payment that never expires.",
-  "ctas": [
-    {
-      "label": "Get the Starter Pack – $19",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "starter-pack",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get the Pro Pack – $39",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-pack",
-      "provider": "stripe"
-    }
-  ],
   "sections": [
     {
       "id": "plans",
@@ -139,7 +121,7 @@
     },
     {
       "question": "What happens after I pay?",
-      "answer": "Checkout is handled by Stripe. Your cloud headshots are available right after payment, and the pack's headshots stay on your account until you have used them."
+      "answer": "The cloud packs are not on sale yet, so nothing can be charged today — the free generator needs no account or payment. When a pack goes on sale, checkout runs on our payment provider, the pack lands on your account right after payment, and its headshots stay there until you have used them."
     },
     {
       "question": "Which pack should I buy?",

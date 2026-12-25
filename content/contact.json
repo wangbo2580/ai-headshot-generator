@@ -14,7 +14,7 @@
     {
       "id": "what-to-write",
       "title": "What to write about",
-      "body": "The form handles everything this site does. Whatever you write, include the page you were on so the message can be acted on.",
+      "body": "The form below stores your message in this site's own database, and the owner reads every one. Include the page you were on — and for anything about a purchase, the email you used — so the message can be acted on. The status line under the form confirms when your message has been stored.",
       "items": [
         {
           "title": "A result that looks wrong",

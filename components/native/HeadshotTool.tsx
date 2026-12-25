@@ -145,8 +145,16 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
 
   async function run() {
     const store = photosRef.current;
+    if (store.length === 0) {
+      // The press answers even when not ready: nothing readable was given, so
+      // it names that in the error state and points back at the upload.
+      setErrorCode("bad_file");
+      setErrorName(undefined);
+      setPhase("error");
+      return;
+    }
     if (store.length < MIN_PHOTOS) {
-      // The press answers even when not ready: it opens the input it waits for.
+      // Photos are loading in: the press points at the input it waits for.
       fileRef.current?.click();
       return;
     }
@@ -238,6 +246,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
                 multiple
                 onChange={(event) => void addFiles(event.target.files)}
                 data-primary-upload
+                data-tool-input="source"
               />
             }
           >
@@ -342,7 +351,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
     >
       <Fields columns={2}>
         <Field label={ui.attireLabel} htmlFor="hs-attire">
-          <select id="hs-attire" value={attire} onChange={(event) => setAttire(event.target.value as AttireId)}>
+          <select id="hs-attire" data-tool-input="attire" value={attire} onChange={(event) => setAttire(event.target.value as AttireId)}>
             {ATTIRE_OPTIONS.map((option) => (
               <option key={option.value} value={option.value}>
                 {ui[option.key]}
@@ -351,7 +360,7 @@ export default function HeadshotTool({ ui }: { ui: UiStrings }) {
           </select>
         </Field>
         <Field label={ui.backgroundLabel} htmlFor="hs-background">
-          <select id="hs-background" value={background} onChange={(event) => setBackground(event.target.value as BackgroundId)}>
+          <select id="hs-background" data-tool-input="background" value={background} onChange={(event) => setBackground(event.target.value as BackgroundId)}>
             {BACKGROUND_OPTIONS.map((option) => (
               <option key={option.value} value={option.value}>
                 {ui[option.key]}

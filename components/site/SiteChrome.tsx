@@ -1,41 +1,46 @@
+"use client";
+
 import { Brand, Footer, Header } from "@/components/Layout";
-import siteConfig from "@/lib/site-config.json";
+import { usePathname } from "next/navigation";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { AccountArea } from "@/components/AccountArea";
-import type { Route } from "@/lib/site-config";
+import type { Route, SiteConfig } from "@/lib/site-config";
 
 /** The site's header row: the brand mark and wordmark left, the nav links
- * grouped after them, the account area at the right end; one drawer on a
- * phone. `current` marks the page a visitor is on with aria-current. */
-export function SiteHeader({ current, locale }: { current?: Route | string; locale?: string }) {
-  const t = uiStringsFor(locale ?? siteConfig.language);
+ *  grouped after them, one drawer on a phone. This site launches free first
+ *  — the generator needs no account and nothing is for sale yet — so the
+ *  right end carries no sign-in or checkout control; they arrive with the
+ *  accounts change. A page passes its route as `currentPath`; when it does
+ *  not, usePathname answers, so aria-current never depends on the caller. */
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: Route | string }) {
+  const pathname = usePathname();
+  const current = typeof currentPath === "string" ? currentPath : currentPath?.path ?? pathname;
+  const t = uiStringsFor(config.language);
   return (
     <Header
       className="hs-header"
       menuLabel={t.menu}
       brand={
         <Brand
-          name={siteConfig.brandName}
+          name={config.brandName}
           href="/"
-          logo={siteConfig.brandLogo ? <img src={siteConfig.brandLogo} alt="" width={28} height={28} /> : undefined}
+          logo={config.brandLogo ? <img className="brand-logo" src={config.brandLogo} alt="" width={28} height={28} /> : undefined}
         />
       }
-      links={siteConfig.nav.map((item) => (
+      links={config.nav.map((item) => (
         <a key={item.href} href={item.href} aria-current={current && item.href === current ? "page" : undefined}>
           {item.label}
         </a>
       ))}
-      actions={<AccountArea />}
     />
   );
 }
 
 /** The site's footer: the page groups in columns, then the owner's smallprint. */
-export function SiteFooter({ locale }: { locale?: string }) {
+export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <Footer className="hs-footer">
       <div className="hs-footer-cols">
-        {siteConfig.footerGroups.map((group) => (
+        {(config.footerGroups ?? []).map((group) => (
           <div key={group.title}>
             <h2>{group.title}</h2>
             <ul className="hs-footer-links">
@@ -48,7 +53,7 @@ export function SiteFooter({ locale }: { locale?: string }) {
           </div>
         ))}
       </div>
-      {siteConfig.footerNote ? <p className="hs-footer-small">{siteConfig.footerNote}</p> : null}
+      {config.footerNote ? <p className="hs-footer-small">{config.footerNote}</p> : null}
     </Footer>
   );
 }
