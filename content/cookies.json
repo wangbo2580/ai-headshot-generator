@@ -1,0 +1,33 @@
+{
+  "title": "Cookie Policy – AI Headshot Generator",
+  "description": "AI Headshot Generator uses only the cookies the site needs to run. No advertising trackers, and your uploaded photos are never stored in cookies.",
+  "h1": "Cookie Policy",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-we-use",
+      "title": "Cookies we use",
+      "body": "This site sets only the small number of cookies it needs to work: a session cookie that keeps the tool working while you use it, and a preference cookie that remembers choices you made on your device, such as the photo background and attire style you picked for your headshots."
+    },
+    {
+      "id": "what-we-do-not-set",
+      "title": "What we do not set",
+      "body": "We set no advertising cookies and load no third-party ad trackers. Nothing about your photos is ever written to a cookie: the free quality check runs in your browser, and photos sent for a paid cloud render are handled on our server, not in your browser storage. Our [privacy policy](/privacy/) explains how those uploads are handled."
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "You can clear or block cookies in your browser settings at any time. Blocking them will not stop the tool from working, though your style preferences may be forgotten between visits. Questions about cookies go through the form on our [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Headshot Generator"
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "title": "AI Headshot Generator – Free, No Sign-Up",
+  "description": "Turn 4–10 selfies into professional headshots with this free AI headshot generator. No sign-up, runs in your browser; cloud packs from $19 when you want more.",
+  "h1": "AI Headshot Generator",
+  "heroText": "Upload 4 to 10 selfies, check them against professional headshot requirements, and get studio-style headshots in business attire rendered right in your browser. The free path needs no sign-up and never uploads your photos; if you want faster, higher-resolution results from a cloud model, one-time packs start at $19.",
+  "ctas": [
+    {
+      "label": "See headshot packs",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How to make AI headshots",
+      "body": "From a selfie to a professional profile photo in four steps, with nothing to install and no account to create.",
+      "steps": [
+        {
+          "title": "Upload 4–10 selfies",
+          "body": "Use recent photos of yourself alone, facing the camera, with your face clearly lit. The checker grades each one for headshot quality before anything is generated, so weak photos are flagged early instead of wasting your time."
+        },
+        {
+          "title": "Get your quality check",
+          "body": "Each selfie is scored for the things a photographer looks at: framing, lighting, expression and background. Retake or swap any photo the checker marks down."
+        },
+        {
+          "title": "Pick a style",
+          "body": "Choose business attire, a corporate headshot look or another preset for clothing, background and studio lighting. You pick a style, not a prompt: nothing to write, nothing to tune."
+        },
+        {
+          "title": "Preview and download",
+          "body": "The headshots render on your own device. Look through the candidates and export the ones you want straight from the browser."
+        }
+      ]
+    },
+    {
+      "id": "headshot-requirements",
+      "title": "Photos that pass the check",
+      "body": "The generator is only as good as the selfies you give it. These headshot requirements are what the quality checker grades, and what headshot photo tips from working photographers keep repeating.",
+      "items": [
+        {
+          "title": "Face the camera",
+          "body": "Straight-on or nearly straight-on. A profile or a three-quarter angle hides the features the style has to work from."
+        },
+        {
+          "title": "Even light on your face",
+          "body": "Face a window or a soft indoor light. Strong shadows across one side of the face and backlit shots are the most common reason a selfie scores low."
+        },
+        {
+          "title": "Neutral expression, eyes open",
+          "body": "A relaxed, natural expression reads as more professional than a big grin. Sunglasses, hats and hair over the face all fail the check."
+        },
+        {
+          "title": "Head and shoulders, alone",
+          "body": "Crop tight enough that your head and shoulders fill the frame, and use a photo of you alone: a second person in the frame confuses the render."
+        }
+      ]
+    },
+    {
+      "id": "styles",
+      "title": "One professional headshot, several looks",
+      "body": "The style presets cover the situations people actually need a headshot for. Each one sets the business attire, the photo background and the studio lighting together, so the result looks like one coherent portrait rather than a face pasted onto a costume.",
+      "items": [
+        {
+          "title": "Corporate headshot",
+          "body": "A dark suit look with a clean neutral background, the default for a company website, an email signature or a resume photo."
+        },
+        {
+          "title": "Business attire, lighter touch",
+          "body": "A blazer or shirt on a soft grey backdrop, closer to what you would wear to an interview than to a boardroom."
+        },
+        {
+          "title": "Studio lighting",
+          "body": "Every preset renders soft, even studio lighting on the face, the detail that separates a real headshot from a filtered selfie."
+        }
+      ]
+    },
+    {
+      "id": "free-vs-cloud",
+      "title": "Free on your device, faster in the cloud",
+      "body": "The generator runs two ways, and the free one is already a complete headshot. On your device it renders at no cost, with no sign-up and no count, and the photos never leave your machine. The paid packs run the same job on a cloud model: faster, sharper results you can upload to LinkedIn at full resolution.",
+      "items": [
+        {
+          "title": "What stays free",
+          "body": "The full path on this page: upload, quality check, style render and download. No account, no daily quota."
+        },
+        {
+          "title": "What the packs add",
+          "body": "Cloud rendering with higher resolution and less waiting, sold as one-time packs of headshots that never expire. [See the headshot packs](/pricing/)"
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this AI headshot generator really free?",
+      "answer": "Yes. The full path on this page — upload, quality check, style render and download — runs in your browser at no cost, with no sign-up and no usage count. The only things that cost money are the optional cloud packs, which render faster and sharper headshots on a server."
+    },
+    {
+      "question": "How many selfies should I upload?",
+      "answer": "Between 4 and 10. The tool needs several angles and lighting conditions to build an accurate picture of your face. More is not always better: eight clear, varied selfies beat twenty blurry ones."
+    },
+    {
+      "question": "What kind of photos work best?",
+      "answer": "Recent photos of you alone, facing the camera, with even light on your face, a neutral expression and your head and shoulders in frame. The quality checker grades every upload against these headshot requirements and flags the ones to retake."
+    },
+    {
+      "question": "Can I use the headshots on LinkedIn?",
+      "answer": "Yes. That is what most visitors use them for: a LinkedIn profile photo, a company directory, a resume photo. For LinkedIn's largest display size, export at the highest resolution available on your path — the cloud packs render larger files than the on-device render."
+    },
+    {
+      "question": "Do you keep my photos?",
+      "answer": "On the free path your photos are never uploaded: the check and the render happen in your browser, and nothing is stored anywhere. If you buy a cloud pack, that path sends your input to the site's server to do the work there; the details are on the privacy policy page."
+    },
+    {
+      "question": "What styles can I choose?",
+      "answer": "Presets that combine business attire, background and studio lighting: a formal corporate headshot, a softer business-casual look, and variations in between. You pick a style by name — no prompt writing."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "AI Headshot Generator",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (browser)",
+        "description": "Free browser-based AI headshot generator: upload 4–10 selfies, check them for headshot quality, and render professional headshots in business attire with studio lighting on your own device.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Starter Pack",
+            "price": "19.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro Pack",
+            "price": "39.00",
+            "priceCurrency": "USD"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "AI Headshot Generator"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this AI headshot generator really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The full path on this page — upload, quality check, style render and download — runs in your browser at no cost, with no sign-up and no usage count. The only things that cost money are the optional cloud packs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many selfies should I upload?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Between 4 and 10. The tool needs several angles and lighting conditions to build an accurate picture of your face."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you keep my photos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the free path your photos are never uploaded: the check and the render happen in your browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
