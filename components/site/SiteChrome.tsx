@@ -1,5 +1,6 @@
 "use client";
 
+import { AccountArea } from "@/components/AccountArea";
 import { Brand, Footer, Header } from "@/components/Layout";
 import { usePathname } from "next/navigation";
 import { normalizeRoutePath, type SiteConfig } from "@/lib/site-config";
@@ -8,7 +9,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 /** The site's header row: the brand mark and wordmark left, the nav links
  * grouped after them; one drawer on a phone. `currentPath` may pin the page
  * a visitor is on; otherwise usePathname marks it with aria-current. The
- * site launches free first, so the header carries no account controls. */
+ * same navigation serves the compact drawer. */
 export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig; locale?: string; currentPath?: string }) {
   const t = uiStringsFor(locale ?? config.language);
   const pathname = usePathname();
@@ -24,7 +25,8 @@ export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig
           logo={config.brandLogo ? <img className="brand-logo" src={config.brandLogo} alt="" width={28} height={28} /> : undefined}
         />
       }
-      links={config.nav.map((item) => (
+      actions={<AccountArea />}
+      links={[...config.nav.map((item) => (
         <a
           key={item.href}
           href={item.href}
@@ -32,7 +34,7 @@ export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig
         >
           {item.label}
         </a>
-      ))}
+      )), <div className="hs-account-list" key="account"><AccountArea layout="list" /></div>]}
     />
   );
 }

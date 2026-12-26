@@ -19,58 +19,12 @@ const primary = {
   menu: "Menu",
   closeMenu: "Close menu",
 
-  // Tool: input
-  toolLabel: "AI headshot generator",
-  uploadLabel: "Your selfies (4–10)",
-  uploadChoose: "Choose photos",
-  uploadHint: "JPG, PNG or WebP · nothing is uploaded",
-  uploadOver: "Drop the photos here",
-  uploadEmpty: "Add 4 to 10 selfies to start — they stay on your device.",
-  uploadCount: "{n} of 10 photos chosen",
-  removePhoto: "Remove {name}",
-  attireLabel: "Business attire",
-  backgroundLabel: "Background",
-
-  // Tool: options
-  "attire.dark-suit": "Dark suit, white shirt",
-  "attire.grey-blazer": "Grey blazer, open collar",
-  "attire.crisp-shirt": "Crisp shirt only",
-  "background.studio-grey": "Neutral studio grey",
-  "background.bright-white": "Bright white",
-  "background.deep-charcoal": "Deep charcoal",
-
-  // Tool: action and wait
-  generateReady: "Generate headshots",
-  generateWaiting: "Add at least 4 selfies",
-  generateWorking: "Rendering headshots…",
-  stageCheck: "Grading your selfies…",
-  stageRender: "Rendering your headshots…",
-  progressLabel: "Rendering progress",
-
-  // Tool: result
-  candidatesTitle: "Headshot candidates",
-  candidateAlt: "Rendered headshot candidate {n}",
-  runHint: "Rendered on your device — your photos never leave it.",
-  summaryPass: "{pass} of {total} photos pass",
-  summaryMixed: "{pass} of {total} photos pass — {failed} to retake",
-  gradePass: "Pass",
-  gradeRetake: "Retake",
-  reasonBlurry: "too blurry",
-  reasonDark: "too dark",
-  reasonBright: "too bright",
-  reasonSmall: "too low resolution",
-  selectCandidate: "Select candidate {n}",
-  selectedCount: "{n} selected",
-  downloadSelected: "Download selected",
-  noneSelected: "Select at least one candidate to download.",
-  resetLabel: "Start over",
-
-  // Tool: errors
-  errorBadFile: "That file is not a photo we can read. Choose JPG, PNG or WebP photos and try again.",
-  errorTooMany: "Up to 10 photos per run. Remove a few and try again.",
-  errorTooLarge: "{name} is over {limit}. Choose a smaller photo.",
-  errorRender: "Something went wrong while rendering. Your photos are still chosen — press Generate headshots to try again.",
-  errorRetry: "Try again",
+  toolLabel: 'AI Headshot Generator', uploadLabel: 'Drop your selfies here', uploadChoose:'Choose photos', add:'Add photos', uploadHint:'JPG, PNG or WebP. First use loads about 32 MB.', uploadOver:'Drop to add photos',
+  removePhoto:'Remove {name}', generateWaiting:'Add a photo to generate', generateReady:'Generate headshots', resetLabel:'Start over',
+  style:'Style', studio:'Studio · soft light', editorial:'Editorial · side light', mono:'Black and white', background:'Background', light:'Light grey', dark:'Charcoal', gradient:'Grey gradient', attire:'Attire', keep:'Keep original attire', darkCloth:'Charcoal clothing finish', lightCloth:'Light grey clothing finish',
+  more:'More options', zoom:'Zoom', position:'Vertical framing', compare:'Before and after', brush:'Brush', restore:'Keep subject', erase:'Remove background', undo:'Undo stroke', edit:'Touch up edges', tip:'Paint over the portrait to restore or erase details.',
+  before:'Original', after:'Headshot', ready:'Headshot ready', sample:'Try the sample', example:'Sample', sampleAlt:'Sample selfie', sampleResult:'Sample studio headshot',
+  download:'Download free headshot', exporting:'Preparing PNG…', errorExport:'Could not save this PNG. Try downloading again.', cancel:'Cancel', checking:'Checking photos…', loading:'Downloading model', making:'Making your headshots', checked:'Photo checked', errorModel:'The portrait models could not load. Check your connection and try again.', errorRender:'Could not finish this portrait. Try generating again.', errorBadFile:'Could not read {name}. Choose a JPG, PNG or WebP photo.', errorSample:'Could not open the sample. Check your connection and try again.', warning:'Try a clearer photo: {issue}. You can still continue.', small:'low resolution', darkPhoto:'low light', bright:'overexposure', blurry:'soft focus', uncertain:'Check the crop. We couldn’t clearly identify one face.', emptyMask:'We couldn’t isolate a subject. Try a clearer selfie or restore details with the brush.',
 
   // Contact form
   contactEmailLabel: "Your email",

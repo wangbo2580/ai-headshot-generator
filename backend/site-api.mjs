@@ -225,13 +225,6 @@ async function conversionProof(request, env) {
 
 // ------------------------------------------------------- headshots/cloud
 
-const ATTIRE = new Set(["dark-suit", "grey-blazer", "crisp-shirt"]);
-const BACKGROUNDS = new Set(["studio-grey", "bright-white", "deep-charcoal"]);
-const MAX_PHOTO_CHARS = 15 * 1024 * 1024; // 15 MB cap per photo, as uploaded
-const MAX_PAYLOAD_CHARS = 60 * 1024 * 1024;
-const DATA_URI = /^data:image\/(png|jpeg);base64,[A-Za-z0-9+/=]+$/;
-const BATCH_TTL_MS = 7 * 24 * 3_600_000;
-
 // The same signed-in session the sign-in kit issues: shipsite_session
 // cookie → sha256 → shipsite_sessions.token_hash.
 async function currentUser(request, env) {
@@ -250,184 +243,19 @@ async function currentUser(request, env) {
   }
 }
 
-async function creditsRemaining(env, userId) {
-  const row = await env.DB
-    .prepare("SELECT credits_remaining FROM cloud_credits WHERE user_id = ? ORDER BY id DESC LIMIT 1")
-    .bind(userId)
-    .first();
-  return row ? Number(row.credits_remaining) : 0;
-}
-
 async function headshotsCloud(request, env) {
-  if (request.method !== "POST") return null;
+  if (request.method !== 'POST') return json({ error: 'method_not_allowed' },405);
+  if (!env.OPENAI_API_KEY) return json({ error: 'api_key_missing' },503);
   const user = await currentUser(request, env);
-  if (!user) return json({ error: "auth_required" }, 401);
-  if (!env.REPLICATE_API_TOKEN || !env.REPLICATE_MODEL) {
-    return json({ error: "replicate_not_connected", detail: "owner has not added REPLICATE_API_TOKEN; page shows not connected yet" }, 503);
-  }
-
-  const contentLength = Number(request.headers.get("content-length") ?? 0);
-  if (contentLength > MAX_PAYLOAD_CHARS) return json({ error: "payload_too_large" }, 413);
-  const body = await readJsonBody(request, MAX_PAYLOAD_CHARS);
-  if (!body.ok) return json({ error: body.tooLarge ? "payload_too_large" : "invalid_input" }, body.tooLarge ? 413 : 422);
-  const value = body.value;
-  const selfies = Array.isArray(value?.selfies) ? value.selfies : [];
-  const attire = String(value?.attire ?? "");
-  const background = String(value?.background ?? "");
-  const count = Math.round(Number(value?.count));
-  const valid =
-    selfies.length >= 4 && selfies.length <= 10 &&
-    selfies.every((s) => typeof s === "string" && s.length <= MAX_PHOTO_CHARS && DATA_URI.test(s)) &&
-    ATTIRE.has(attire) && BACKGROUNDS.has(background) &&
-    count >= 2 && count <= 6;
-  if (!valid) return json({ error: "invalid_input" }, 422);
-
-  const idempotencyKey = (request.headers.get("idempotency-key") ?? "").replace(/[^A-Za-z0-9._-]/g, "").slice(0, 100) || null;
-
-  // Durable rate limit: 10 batches per hour per account (contract).
-  const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM cloud_batches WHERE user_id = ? AND created_at > ?")
-    .bind(user.id, new Date(Date.now() - 3_600_000).toISOString())
-    .first();
-  if ((recent?.n ?? 0) >= 10) return json({ error: "rate_limited" }, 429);
-
-  // Idempotent replay: the same key returns the same batch, no second
-  // decrement, no second Replicate run.
-  if (idempotencyKey) {
-    const existing = await env.DB
-      .prepare("SELECT id, status, candidates, replicate_id FROM cloud_batches WHERE user_id = ? AND idempotency_key = ? ORDER BY created_at DESC LIMIT 1")
-      .bind(user.id, idempotencyKey)
-      .first();
-    if (existing) return finishBatch(env, user, existing.id, existing.status, existing.candidates, existing.replicate_id);
-  }
-
-  const credits = await creditsRemaining(env, user.id);
-  if (credits < count) return json({ error: "no_credits", detail: "buy a pack to use the cloud lane" }, 402);
-
-  const batchId = shortId("b_");
-  const now = new Date();
-  await env.DB
-    .prepare("INSERT INTO cloud_batches (id, user_id, idempotency_key, status, candidates, replicate_id, created_at, expires_at) VALUES (?, ?, ?, 'processing', '[]', NULL, ?, ?)")
-    .bind(batchId, user.id, idempotencyKey, now.toISOString(), new Date(now.getTime() + BATCH_TTL_MS).toISOString())
-    .run();
-  // Retention cleanup: drop batches past the 7-day window (their URLs are
-  // Replicate-hosted and stale by then).
-  ctxWaitUntil(env, env.DB.prepare("DELETE FROM cloud_batches WHERE expires_at < ?").bind(now.toISOString()).run());
-
-  const prediction = await fetch("https://api.replicate.com/v1/predictions", {
-    method: "POST",
-    headers: {
-      authorization: `Bearer ${env.REPLICATE_API_TOKEN}`,
-      "content-type": "application/json",
-      prefer: "wait=45",
-    },
-    body: JSON.stringify({
-      version: env.REPLICATE_MODEL.includes(":") ? env.REPLICATE_MODEL.split(":")[1] : undefined,
-      model: env.REPLICATE_MODEL.includes(":") ? undefined : env.REPLICATE_MODEL,
-      input: { image: selfies[0], extra_images: selfies.slice(1), attire, background, num_outputs: count },
-    }),
-  });
-  if (!prediction.ok) {
-    return json({ error: "render_failed" }, 502);
-  }
-  const data = await prediction.json();
-  const output = Array.isArray(data?.output) ? data.output : typeof data?.output === "string" ? [data.output] : [];
-  if (data?.status === "succeeded" && output.length) {
-    const candidates = output.map((url, i) => ({ url: String(url), style: `${attire}+${background}`, resolution: "1024px" }));
-    return settleBatch(env, user, batchId, idempotencyKey, "complete", candidates, data.id, count);
-  }
-  // Still rendering: the client re-posts with the same Idempotency-Key; the
-  // replay path above polls without a second decrement.
-  ctxWaitUntil(env, env.DB.prepare("UPDATE cloud_batches SET replicate_id = ? WHERE id = ?").bind(String(data?.id ?? ""), batchId).run());
-  return json({ batch_id: batchId, status: "processing", candidates: [], credits_remaining: credits });
+  if (!user) return json({ error: 'sign_in_required' },401);
+  return json({error: 'pass_required'},403);
 }
-
-function ctxWaitUntil(env, promise) {
-  // Fire-and-forget maintenance; D1 client calls return promises we do not
-  // await on the response path.
-  Promise.resolve(promise).catch(() => {});
-}
-
-async function finishBatch(env, user, batchId, status, candidatesJson, replicateId) {
-  if (status !== "complete") {
-    // A processing batch is polled here: same key, same batch, no decrement.
-    if (replicateId && env.REPLICATE_API_TOKEN) {
-      const poll = await fetch(`https://api.replicate.com/v1/predictions/${encodeURIComponent(String(replicateId))}`, {
-        headers: { authorization: `Bearer ${env.REPLICATE_API_TOKEN}` },
-      });
-      if (poll.ok) {
-        const data = await poll.json();
-        const output = Array.isArray(data?.output) ? data.output : typeof data?.output === "string" ? [data.output] : [];
-        if (data?.status === "succeeded" && output.length) {
-          const candidates = output.map((url) => ({ url: String(url), style: "", resolution: "1024px" }));
-          return settleBatch(env, user, batchId, null, "complete", candidates, replicateId, null);
-        }
-      }
-    }
-    return json({ batch_id: batchId, status: "processing", candidates: [], credits_remaining: await creditsRemaining(env, user.id) });
-  }
-  let candidates = [];
-  try { candidates = JSON.parse(candidatesJson ?? "[]"); } catch { candidates = []; }
-  return json({ batch_id: batchId, status: "complete", candidates, credits_remaining: await creditsRemaining(env, user.id) });
-}
-
-async function settleBatch(env, user, batchId, _idempotencyKey, status, candidates, replicateId, decrement) {
-  if (decrement) {
-    await env.DB
-      .prepare("UPDATE cloud_credits SET credits_remaining = MAX(credits_remaining - ?, 0), updated_at = ? WHERE user_id = ?")
-      .bind(decrement, new Date().toISOString(), user.id)
-      .run();
-  }
-  await env.DB
-    .prepare("UPDATE cloud_batches SET status = ?, candidates = ?, replicate_id = COALESCE(?, replicate_id) WHERE id = ?")
-    .bind(status, JSON.stringify(candidates), replicateId ?? null, batchId)
-    .run();
-  return json({ batch_id: batchId, status, candidates, credits_remaining: await creditsRemaining(env, user.id) });
-}
-
-// ------------------------------------------------------------------- pay
 
 function planCatalog(env) {
-  // The packs the pricing contract and content/pricing.json sell, in USD,
-  // one-time. Free stays free and unlimited on-device; packs differ in the
-  // cloud headshot count they grant. Public sales are closed this version,
-  // so nothing here is purchasable yet.
-  return {
-    provider: env.PAYMENT_PROVIDER ?? null,
-    currency: "USD",
-    salesOpen: false,
-    plans: [
-      {
-        id: "free",
-        name: "Free",
-        price: { amount: 0, period: "once" },
-        entitlements: { onDeviceQualityCheck: true, onDeviceRender: true, downloads: true, cloudHeadshots: 0 },
-        limits: { selfiesPerBatch: { min: 4, max: 10 } },
-      },
-      {
-        id: "starter",
-        name: "Starter Pack",
-        price: { amount: 19, period: "once" },
-        entitlements: { cloudHeadshots: 60, headshotsExpire: false, higherResolution: true, fasterRender: true },
-        limits: { selfiesPerBatch: { min: 4, max: 10 } },
-      },
-      {
-        id: "pro",
-        name: "Pro Pack",
-        price: { amount: 39, period: "once" },
-        entitlements: { cloudHeadshots: 160, headshotsExpire: false, higherResolution: true, fasterRender: true },
-        limits: { selfiesPerBatch: { min: 4, max: 10 } },
-      },
-    ],
-  };
-}
-
-async function payWebhook(request, env) {
-  // No webhook is registered at the provider while public sales are closed,
-  // so nothing legitimate arrives here. Anything that does is acknowledged
-  // without side effects: no grant, no event, no purchase record.
-  try { await request.json(); } catch { /* body shape irrelevant */ }
-  return json({ received: true, granted: false, reason: "sales_closed" });
+  const plans = [['free','Free',0,0],['essential','Essential',29,20],['portfolio','Portfolio',39,40]];
+  return {provider:env.PAYMENT_PROVIDER ?? null,currency:'USD',salesOpen:false,
+    plans:plans.map(([id,name,amount,cloudHeadshots])=>({id,name,price:{amount,period:'once'},
+      entitlements:{onDeviceQualityCheck:true,onDeviceRender:true,downloads:true,cloudHeadshots,validDays:amount?31:null}}))};
 }
 
 async function pay(request, env) {
