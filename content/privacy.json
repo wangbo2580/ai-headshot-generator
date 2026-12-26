@@ -1,44 +1,34 @@
 {
-  "title": "AI Headshot Generator | Privacy Policy",
-  "description": "Read the Privacy Policy to see when headshot inputs stay on your device and when they are sent to the server.",
+  "title": "Privacy Policy — AI Headshot Generator",
+  "description": "Privacy Policy for AI Headshot Generator: data practices, commitments, and how to reach the operator.",
   "h1": "Privacy Policy",
-  "heroText": "This Privacy Policy explains how AI Headshot Generator handles photos and the information you provide when you buy a plan or write to the site. This is an independent site run by its owner.",
+  "heroText": "This page states the privacy policy for AI Headshot Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "photos",
-      "title": "Where your photo goes",
-      "body": "The free [AI Headshot Generator](/) reads your selfie in the browser and creates the portrait on your own device.",
-      "items": [
-        {
-          "title": "During editing",
-          "body": "Your browser downloads the portrait tools. The original photo, edge corrections and free preview stay on your device."
-        },
-        {
-          "title": "After editing",
-          "body": "Download any finished headshots you want to keep before leaving the page. Closing the tab does not remove files already saved to your device."
-        }
-      ]
+      "id": "data-categories",
+      "title": "Data Categories",
+      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "orders",
-      "title": "Messages and purchases",
-      "body": "The contact form stores your email and message so the site owner can respond. An order reference helps match a payment question to a purchase. Leave out card numbers and passwords."
+      "id": "processors",
+      "title": "Processors",
+      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
     },
     {
-      "id": "requests",
-      "title": "Privacy requests",
-      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. Give the date and reply address of the relevant message or the order reference, rather than sending a photo.",
-      "items": [
-        {
-          "title": "Browser settings",
-          "body": "The [Cookie Policy](/cookies/) explains how to manage data stored by your browser."
-        },
-        {
-          "title": "Photo permissions",
-          "body": "See the [Terms of Service](/terms/) before working with someone else’s portrait."
-        }
-      ]
+      "id": "retention",
+      "title": "Retention",
+      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
+    },
+    {
+      "id": "rights-contact",
+      "title": "Rights/Contact",
+      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     },
     {
       "id": "your-files",
@@ -49,6 +39,7 @@
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/privacy/"
+    "name": "Privacy Policy",
+    "dateModified": "2026-12-26"
   }
 }

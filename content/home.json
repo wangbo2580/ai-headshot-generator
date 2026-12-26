@@ -1,155 +1,98 @@
 {
-  "title": "AI Headshot Generator | Free Headshots from Selfies",
-  "description": "Use AI Headshot Generator to make a free professional headshot from a selfie on your own device, with no sign-in or upload.",
+  "title": "AI Headshot Generator | Free Professional Headshots from Selfies",
+  "description": "Use AI Headshot Generator for free. Try a sample, check your framing and hairline, and download a professional headshot from your selfie as a PNG.",
   "h1": "AI Headshot Generator",
-  "heroText": "AI Headshot Generator turns a selfie into a downloadable professional headshot. Free use runs on your own device, with no sign-in, no payment and no daily count. Your file is never uploaded when you use the free tool.",
+  "heroText": "AI Headshot Generator turns a clear selfie into a professional headshot by adjusting the lighting, background and crop of your actual photo. Download one PNG per edit for free without signing in.",
   "ctas": [
     {
-      "label": "Generate headshot",
-      "href": "/#tool",
+      "label": "Generate my headshot",
+      "href": "/#editor",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "tool",
-      "title": "A portrait from your own photo",
-      "body": "Make a professional headshot in your browser. Choose a selfie, adjust the lighting and save a PNG without signing in."
-    },
-    {
-      "id": "how-it-works",
-      "title": "From selfie to headshot",
-      "body": "Start with one photo or select several to compare expressions. The editor processes them one at a time on your device.",
+      "id": "sample",
+      "title": "Compare the sample portraits",
+      "body": "Try the sample before choosing a personal photo. Move the comparison slider across the portrait to see where the room ends and the new background begins.",
       "steps": [
         {
-          "title": "Choose photos",
-          "body": "Pick a JPG, PNG or WebP with one person in the frame. Use the original from your camera rather than a screenshot of a profile picture."
+          "title": "Check the crop",
+          "body": "Look at the space above the head and the line of each shoulder. A little space on either side makes the portrait easier to fit into a circle."
         },
         {
-          "title": "Set the look",
-          "body": "Choose Studio for even light, Editorial for a more directional effect or Black and white to take color out of the portrait. Try a light grey background first."
-        },
-        {
-          "title": "Generate headshots",
-          "body": "The first run loads about 32 MB of portrait tools. Keep this tab open while the editor finds the subject, frames the face and separates it from the background."
-        },
-        {
-          "title": "Compare and download",
-          "body": "Move the Before and after slider across the portrait. When you like the crop and the edges look clean, download the free headshot as a PNG."
+          "title": "Follow the hairline",
+          "body": "Look around the ears and temples. If a piece of the old wall shows through, use Touch up edges to remove it. Undo stroke reverses the last brush mark."
         }
       ]
     },
     {
-      "id": "source-photo",
-      "title": "Which selfie should you use?",
-      "body": "If you have two similar shots, start with the one where you can see both eyes most clearly. A simpler background helps, but sharp features matter more.",
+      "id": "focus",
+      "title": "Choose a sharp selfie",
+      "body": "Enlarge two possible photos until the eyes fill the screen. Pick the one where you can tell the lashes apart from the shadow under the brow.",
       "items": [
         {
-          "title": "Window light",
-          "body": "Face a window and turn slightly until both cheeks are lit. A bright window behind you can leave the whole face in shadow."
+          "title": "Soft focus",
+          "body": "If neither picture looks sharp, steady your phone at eye level and face a window. A new backdrop can’t bring back detail lost to camera shake."
         },
         {
-          "title": "Camera height",
-          "body": "Hold the phone at eye level and step back. A timer gives you room to relax your shoulders and avoids the distortion of a close selfie."
-        },
-        {
-          "title": "Space around the face",
-          "body": "Include the top of your hair and both shoulders. Zoom can tighten a loose crop, but it cannot recover a shoulder outside the original frame."
-        },
-        {
-          "title": "Glasses and hair",
-          "body": "Tilt reflective lenses away from the light. Leave some contrast between your hair and the wall so the editor can distinguish fine strands."
-        },
-        {
-          "title": "Clothing",
-          "body": "Wear the neckline you want to keep. A charcoal or light grey finish can change the tone of an existing shirt without replacing its cut."
+          "title": "Glare on glasses",
+          "body": "Turn slightly away from the window until both pupils show through the lenses. Keep your chin level so the frames sit naturally."
         }
       ]
     },
     {
-      "id": "destination",
-      "title": "Frame it for its destination",
-      "body": "A headshot that works at full size may feel distant in a small circle. Open More options to adjust Zoom and Vertical framing for the space where the picture will appear.",
+      "id": "style",
+      "title": "Match your team’s portraits",
+      "body": "Look at a few photos in your staff directory. Are they in colour or black and white? Match the lighting first, then check where your clothing meets the background.",
       "items": [
         {
-          "title": "LinkedIn profile",
-          "body": "Center your eyes horizontally and leave a little space above your hair. Check the circular preview before publishing, especially near the temples."
+          "title": "Dark jacket",
+          "body": "Choose Light grey if your lapels blend into the background. You should be able to trace each shoulder from your neck to the seam."
         },
         {
-          "title": "Company directory",
-          "body": "Compare your crop with a colleague’s listing. Match the height of the eyes and the amount of shoulder in view so the team page feels consistent."
-        },
-        {
-          "title": "Speaker bio",
-          "body": "Keep enough space at both sides for the organizer to crop a square. Check that your shirt still stands apart from the background at thumbnail size."
-        },
-        {
-          "title": "Personal website",
-          "body": "Try a charcoal backdrop beside a pale page or a light grey one beside dark text. Judge the portrait alongside your name at the actual reading width."
+          "title": "White shirt",
+          "body": "Try Charcoal for a clearer outline. Check that the folds near the collar still show and the shirt doesn’t look like a flat white shape."
         }
       ]
     },
     {
-      "id": "review",
-      "title": "Check the edges",
-      "body": "Look closely at the full portrait before you shrink it down. The best places to spot a rough cut are around curls, glasses and the tips of collars.",
-      "items": [
+      "id": "profile",
+      "title": "Preview your profile picture",
+      "body": "A LinkedIn photo appears beside your name at a much smaller size than the editing preview. Check the picture at both sizes before replacing your current one.",
+      "steps": [
         {
-          "title": "Missing detail",
-          "body": "Open Touch up edges and use Keep subject over a clipped ear or a lock of hair. Work in short strokes so you can undo just the last change."
+          "title": "Open the PNG",
+          "body": "Look at the saved file in a photo viewer. Check the background colour and zoom in on any edges you touched up."
         },
         {
-          "title": "Leftover background",
-          "body": "Choose Remove background to clean up a sliver of wall beside your neck. Use a smaller brush where your hair meets the collar."
-        },
-        {
-          "title": "Likeness",
-          "body": "Slide back to the original and check your expression. If one side of your face looks too dark, try softer light before changing the crop."
+          "title": "Check the circle",
+          "body": "Use the profile site’s preview before publishing. If the circle cuts into your chin, zoom out to leave more room around your face."
         }
       ]
     },
     {
-      "id": "paid",
-      "title": "What’s free?",
-      "body": "The browser editor has no daily count. You can compare several selfies and download the one you want without a payment or an account.",
-      "items": [
-        {
-          "title": "Your original features",
-          "body": "The free editor works with the pixels of your selfie. It adjusts the framing, background and appearance of the light rather than inventing a different face."
-        },
-        {
-          "title": "Cloud redraws",
-          "body": "A redraw would send your selected photo for processing away from your device. Cloud passes are not available to buy. See [pricing](/pricing/) for the differences."
-        },
-        {
-          "title": "Photo privacy",
-          "body": "Free editing stays in this tab. Save the portraits you want before you close it. The [Privacy Policy](/privacy/) explains what information the site records."
-        }
-      ]
-    },
-    {
-      "id": "faq",
-      "title": "Headshot questions",
-      "body": "A few things to check if your first portrait isn’t quite right."
-    },
-    {
-      "id": "closing",
-      "title": "Try your own selfie",
-      "body": "Start with a clear, well-lit photo and leave a little space around your shoulders."
+      "id": "start",
+      "title": "Make your own headshot",
+      "body": "Choose a selfie with clear eyes and both shoulders in view."
     }
   ],
   "faq": [
     {
-      "question": "Can I use a group photo?",
-      "answer": "Crop it to just yourself first. Leave enough of your shoulders visible for the editor to frame the portrait, and make sure you have permission to use the photo."
+      "question": "What downloads on first use?",
+      "answer": "Your browser downloads the files it needs to separate you from the background. It may reuse those files on later visits."
     },
     {
-      "question": "Why does my portrait look soft?",
-      "answer": "A tight crop enlarges a small part of the original. Reduce Zoom or use the full-resolution camera photo instead of a copy saved from a messaging app."
+      "question": "What if the sample doesn’t load?",
+      "answer": "Check your connection and try again. If you still see an error, [tell us what happened](/contact/) and include your browser name."
     },
     {
-      "question": "What if the editor cannot load?",
-      "answer": "Check your connection and try again with the tab open. If the photo itself cannot be read, save a fresh JPG or PNG in your photo app and choose that copy."
+      "question": "Where does my selfie go?",
+      "answer": "The editor processes it in your browser. See the [privacy policy](/privacy/) for details about site data and support messages."
+    },
+    {
+      "question": "Can I get several matching crops?",
+      "answer": "The free editor saves one crop at a time. The [pricing page](/pricing/) lists the sizes planned for Portrait Set, which isn’t available yet."
     }
   ],
   "schema": {
@@ -158,9 +101,8 @@
       {
         "@type": "SoftwareApplication",
         "name": "AI Headshot Generator",
-        "url": "https://site.example/",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
+        "operatingSystem": "Web",
         "offers": {
           "@type": "Offer",
           "price": 0,
@@ -168,40 +110,14 @@
         }
       },
       {
-        "@type": "Organization",
-        "name": "AI Headshot Generator",
-        "url": "https://site.example/"
-      },
-      {
-        "@type": "WebSite",
-        "name": "AI Headshot Generator",
-        "url": "https://site.example/"
-      },
-      {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I start with a group photo?",
+            "name": "What downloads on first use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Choose a photo of yourself alone. If all you have is a group picture, use a separate photo rather than trying to turn a crowded frame into a personal portrait."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use the result for an ID application?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Check the issuing authority's rules and use a separate photo if edits are prohibited. For example, UK passport photo rules require digital photos to be unaltered by computer software."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Who runs this site?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "This is an independent site run by its owner. See the privacy policy for how requests are handled, or use the contact form to ask about a specific result without attaching your selfie."
+              "text": "Your browser downloads about 32 MB of editing tools for local processing. That figure describes incoming data, not a limit on your photo size."
             }
           }
         ]

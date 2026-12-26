@@ -35,18 +35,11 @@ function PortraitGuide({ content, config }: Pick<NativeRouteProps, "content" | "
     <a className="hs-cta hs-primary" href="#tool">{content.ctas?.[0]?.label || ui.homeClose}</a>
   );
   return content.sections.map((section) => {
-    if (section.id === "tool") return <Section key={section.id} id="portrait" title={section.title}><p>{inline(section.body)}</p></Section>;
-    if (section.id === "faq") return (
-      <Section key={section.id} id={section.id} title={section.title}>
-        <p>{inline(section.body)}</p>
-        <Faq items={content.faq ?? []} />
-      </Section>
-    );
-    if (section.id === "closing") return (
-      <Closing key={section.id} id={section.id} title={section.title} line={section.body}
-        action={returnAction} />
-    );
-    if (section.id === "how-it-works" && section.steps?.length) {
+    if (section.id === "start") return <div key={section.id}>
+      <Section id="faq" title={ui.questions}><Faq items={content.faq ?? []} /></Section>
+      <Closing id={section.id} title={section.title} line={section.body} action={returnAction} />
+    </div>;
+    if (section.steps?.length) {
       return (
         <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
           <ol className="hs-steps">
@@ -57,37 +50,6 @@ function PortraitGuide({ content, config }: Pick<NativeRouteProps, "content" | "
               </li>
             ))}
           </ol>
-        </Section>
-      );
-    }
-    if (section.id === "styles" && section.items?.length) {
-      return (
-        <Section
-          key={section.id}
-          id={section.id}
-          title={section.title}
-          lead={section.body}
-          aside={
-            <figure className="hs-figure">
-              <img
-                src="/images/studio-softbox.png"
-                alt="A studio softbox casting a soft pool of light onto a seamless backdrop"
-                width={1200}
-                height={900}
-                loading="lazy"
-              />
-              <figcaption>{ui.softboxCaption}</figcaption>
-            </figure>
-          }
-        >
-          <Cards>
-            {section.items.map((item) => (
-              <article key={item.title} className="hs-card">
-                <h3>{item.title}</h3>
-                <p>{inline(item.body)}</p>
-              </article>
-            ))}
-          </Cards>
         </Section>
       );
     }

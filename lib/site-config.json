@@ -6,306 +6,574 @@
   "language": "en",
   "locales": [],
   "routes": [
-    {
-      "path": "/",
-      "contentKey": "home",
-      "title": "AI Headshot Generator | Free Headshots from Selfies",
-      "description": "Use AI Headshot Generator to make a free professional headshot from a selfie on your own device, with no sign-in or upload.",
-      "index": true,
-      "canonical": "/",
-      "navLabel": "Headshot Generator",
-      "role": "home",
-      "routeArchetype": "home_tool",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "52b24ea78dbd16a067a7901c45cf0d1f0ec6a6f3f2de5c12a8f730f8a7c3b1bc",
-      "requiredStates": [
-        "empty",
-        "selected_or_uploaded",
-        "processing",
-        "success",
-        "validation_error",
-        "runtime_error",
-        "reset"
-      ],
-      "requiredActions": [
-        "select_or_upload",
-        "preview_source",
-        "start_or_confirm_processing",
-        "preview_result",
-        "download",
-        "replace_or_reset"
-      ],
-      "copyContractRef": "copy:4111eaac2cda5430e4226e26efded08c5660526d4bde1e54798a5e5a632ba882",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "AI Headshot Generator Pricing | One-Time Passes",
-      "description": "Compare Free, Essential and Portfolio for a personal headshot. Choose local editing or a one-time cloud redraw pass.",
-      "index": true,
-      "canonical": "/pricing/",
-      "navLabel": "Pricing",
-      "role": "pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "b220ac4503cde09f7198a5bcc22f2e6b6dc272150733b226cd673e3787f90d47",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:b4b40d88ae6729d861a974fee97e7d07aae3d2129018d1b686a446b6781871eb",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/checkout/",
-      "contentKey": "checkout",
-      "title": "AI Headshot Generator Checkout",
-      "description": "Review your headshot pass and complete your one-time card payment at hosted checkout.",
-      "index": false,
-      "canonical": "/checkout/",
-      "navLabel": "Checkout",
-      "role": "feature",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/checkout/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "f7962422414d927ab879d1bd2e4b23991a32527f3ce6a35044338ef9a2023e05",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:44cfbdf6448a59beb28594602b3b1c06c97c52a6e44ea9fff7229875126712c3",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/contact/",
-      "contentKey": "contact",
-      "title": "Contact AI Headshot Generator",
-      "description": "Contact AI Headshot Generator about a headshot result, a feature request, an order or a privacy concern.",
-      "index": true,
-      "canonical": "/contact/",
-      "navLabel": "Contact",
-      "role": "contact",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/contact/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "82fd74b384cd549d935eab1562e8f07cbf8d1d73f1495e2a2b17a577829f6bba",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:1e2b2d8f3020fa1ab8ef27805ec6b64cc13a5ff7ea6ad81c358c0c92d07be381",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/privacy/",
-      "contentKey": "privacy",
-      "title": "AI Headshot Generator | Privacy Policy",
-      "description": "Read the Privacy Policy to see when headshot inputs stay on your device and when they are sent to the server.",
-      "index": true,
-      "canonical": "/privacy/",
-      "navLabel": "Privacy Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/privacy/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "a8fa0d775c52fb770ffd1541149caa9c399def60a182c07ad17bf91fb3876386",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:82459627037e5b5f20b38e3a2eea4019f7606aba904ba00f65ca8621dc65b028",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/terms/",
-      "contentKey": "terms",
-      "title": "AI Headshot Generator | Terms of Service",
-      "description": "Read the Terms of Service for photo permissions, edited headshots and paid access.",
-      "index": true,
-      "canonical": "/terms/",
-      "navLabel": "Terms of Service",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/terms/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "48f4215aa71d3da61d7d09efff6f5b86d90e8b8d4f2e84f06d0b8c8c1e5d2b57",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:1de67894d9881efea10c81a04047851fa53ead57f558ef1da2d45213815ad4ba",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/cookies/",
-      "contentKey": "cookies",
-      "title": "AI Headshot Generator | Cookie Policy",
-      "description": "Read the Cookie Policy to understand browser storage for account access and how to manage it.",
-      "index": true,
-      "canonical": "/cookies/",
-      "navLabel": "Cookie Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/cookies/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "623bb2ede3b9375966ec08745332e7e586de1e6b74cb97763a4930e11f0d5b20",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:28f8022c72574712b030280754849dbf9bb7e54a91f447bc745012ff2fd8d32e",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    },
-    {
-      "path": "/refund/",
-      "contentKey": "refund",
-      "title": "AI Headshot Generator | Refund Policy",
-      "description": "Read the Refund Policy for paid headshot plans and learn what to include in a refund request.",
-      "index": true,
-      "canonical": "/refund/",
-      "navLabel": "Refund Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/refund/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "e7f9f570713cb57df69a7d1a56ad835b01a542d13fea999eae3afb8d75f9e764",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:36a9d9e432ce113b71d5a81c16ae52000b3cfdcf385be931d26256fdef2aa3c8",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-26"
-    }
-  ],
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "AI Headshot Generator | Free Professional Headshots from Selfies",
+    "description": "Use AI Headshot Generator for free. Try a sample, check your framing and hairline, and download a professional headshot from your selfie as a PNG.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Headshot Generator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "43e5a985d8159c447d842de5be2eb6c9567699b634ddab1ca1a7c64a985cbea6",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:d8bf2ea6aba731d3bb7d17999179a50a0673f1e19eaeca00e940515e7b261a3e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "AI Headshot Generator Pricing | Free Edit or Portrait Set",
+    "description": "Compare AI Headshot Generator pricing for a profile update or a coordinated set of portraits for your bio and website.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "c60b033d9e87657757ff7de3e02fd905db9c1e301f0d46a56acf950fc066a33b",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:0a1d21d85919f7cb514941e784440e38d8d0cdfa80e4316efd512042be7818d5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/checkout/",
+    "contentKey": "checkout",
+    "title": "AI Headshot Generator Checkout | Portrait Set",
+    "description": "Review your AI Headshot Generator checkout: Portrait Set costs $19.99 once for 1 job with 20 portraits. Check refund terms before paying.",
+    "index": false,
+    "canonical": "/checkout/",
+    "navLabel": "Checkout",
+    "role": "feature",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/checkout/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1bd73bd895222d4382ceacb5b5adfbf16b06179a8fab55c8275696f87b92db6d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:5665176967f2da4095fbde5f73230e99b63b1f5813b1c674215d5f981ac54ff1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact AI Headshot Generator | Photo and Order Help",
+    "description": "Contact AI Headshot Generator about a portrait, a payment or a privacy request. Find out what to include without sharing your selfie.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c453379909ebb041bd84e46de8ec4b2d3dce03277b9d76f834aa3c0f3e38103d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:4b402a383dceb22a72390d01d54b960cf3d38df26ccd1cfef7958046204df3ec",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "AI Headshot Generator | Privacy Policy",
+    "description": "The AI Headshot Generator privacy policy explains local photo processing, the first tool download and what happens when you send a support message.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "13ef2f136a6bc9d4c4ea5864a94063f50ea0da1c9390eada5a3e116aeff4aac4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:7a906e417018708f0755a18eb0740ae8e177a0258511c7a8107f1eac252318a3",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "AI Headshot Generator | Terms of Service",
+    "description": "Read the AI Headshot Generator terms of service for photo permissions, responsible use of edited portraits and one-time orders.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Service",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "eddb837d66d692473dc59ce73ac1626459753ee4e1d282d23ede30bc27636d5e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:fff628f3ae830104ca1473dabc87cede442f7b8c541fd6b9abe998afe0e6c749",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "AI Headshot Generator | Cookie Policy",
+    "description": "The AI Headshot Generator cookie policy distinguishes cookies from cached editing files and explains how to clear site data without deleting saved portraits.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookie Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5ec7af806b770df447317fc6e162c9cce4d1c36ff45f44656c4564f70de06a71",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:3dc0b1849b4c2a40ce7df661829394daf6971a6c00d8e3e0747ca0e8b3fcdc0e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "AI Headshot Generator Refund Policy | Order Help",
+    "description": "Read the AI Headshot Generator refund policy for help with a missing portrait set, a duplicate charge or a refund already in progress.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refund Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8128dfc9ab8a03a119a0d6969ab90294b914226dd3885728e1734b48995ee385",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1f7f3fcad2fadbca2ec801f4916ee52b3e1436e4efaa9a97d73167a73b6d9560",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-26"
+  }
+],
   "nav": [
-    {
-      "label": "Headshot Generator",
-      "href": "/"
-    },
-    {
-      "label": "Pricing",
-      "href": "/pricing/"
-    }
-  ],
+  {
+    "label": "Headshot Generator",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
   "navGroups": [],
   "navMore": [],
   "design": {
-    "background": "#09474f",
-    "surface": "#125963",
-    "text": "#ffffff",
-    "accent": "#ffca65",
-    "font": "system-ui, sans-serif"
-  },
+  "background": "#84d4bc",
+  "surface": "#f4fcf9",
+  "text": "#102f29",
+  "accent": "#00513f",
+  "font": "system-ui, sans-serif"
+},
   "visual": {
-    "radiusFamily": "16 outer 8 controls",
-    "sectionSequence": [],
-    "density": "comfortable",
-    "motion": "responsive",
-    "motionMotifs": [],
-    "typeScale": 1.3,
-    "headingWeight": 400,
-    "headingCase": "none",
-    "contentMeasure": 80,
-    "maxWidth": 1200,
-    "colors": {
-      "background": "#09474f",
-      "surface": "#125963",
-      "text": "#ffffff",
-      "accent": "#ffca65",
-      "secondary": "#12292c",
-      "gradient": {
-        "angle": 180,
-        "from": "#275752",
-        "to": "#536e56"
-      },
-      "font": "'Public Sans', sans-serif",
-      "headingFont": "'DM Serif Display', serif"
+  "navigationModel": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [],
+  "typeScale": 1.28,
+  "headingWeight": 400,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#84d4bc",
+    "surface": "#f4fcf9",
+    "text": "#102f29",
+    "accent": "#00513f",
+    "secondary": "#d1f3e7",
+    "gradient": {
+      "angle": 180,
+      "from": "#74c4ad",
+      "to": "#5cad97"
     },
-    "variantDefaults": {},
-    "aestheticDirection": "reflector sweep",
-    "customDialect": {
-      "space": {
-        "related": 1,
-        "group": 1,
-        "section": 1
-      },
-      "headingTracking": "-0.02em",
-      "textureOpacity": 0
-    },
-    "firstScreenBrief": "",
-    "brandVoice": {
-      "headline": "Does the headshot still look like you?",
-      "lede": "Compare your selfie with its studio edit before you download it."
-    },
-    "signatureObject": "",
-    "subjectInventory": []
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'DM Serif Text', serif"
   },
+  "variantDefaults": {
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Check the framing",
+    "lede": "Look for space above the head and enough of both shoulders to see the angle of the pose."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
   "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "单行片名"
+          },
+          {
+            "type": "tool",
+            "variant": "通栏投放原位变成肩线对片",
+            "capability": "portrait"
+          }
+        ]
+      },
+      {
+        "type": "steps",
+        "source": "sample"
+      },
+      {
+        "type": "prose",
+        "source": "focus"
+      },
+      {
+        "type": "prose",
+        "source": "style"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "profile",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "profile",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "actions",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "compare",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/checkout/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "choice"
+        },
+        {
+          "type": "actions",
+          "source": "payment"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "站内联系表单"
+        },
+        {
+          "type": "prose",
+          "source": "result"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "photos"
+        },
+        {
+          "type": "prose",
+          "source": "messages"
+        },
+        {
+          "type": "prose",
+          "source": "device"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "prose",
+          "source": "publication"
+        },
+        {
+          "type": "prose",
+          "source": "quality"
+        },
+        {
+          "type": "prose",
+          "source": "orders"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "cache"
+        },
+        {
+          "type": "prose",
+          "source": "settings"
+        },
+        {
+          "type": "prose",
+          "source": "messages"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "eligibility"
+        },
+        {
+          "type": "actions",
+          "source": "request"
+        },
+        {
+          "type": "prose",
+          "source": "timing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -316,653 +584,337 @@
           "type": "group",
           "children": [
             {
-              "type": "hero"
+              "type": "hero",
+              "variant": "单行片名"
             },
             {
               "type": "tool",
-              "variant": "Shoulder arc picker becomes registered before and after proo",
-              "source": "tool",
-              "capability": "headshot"
+              "variant": "通栏投放原位变成肩线对片",
+              "capability": "portrait"
             }
           ]
         },
         {
           "type": "steps",
-          "source": "how-it-works"
+          "source": "sample"
+        },
+        {
+          "type": "prose",
+          "source": "focus"
+        },
+        {
+          "type": "prose",
+          "source": "style"
         },
         {
           "type": "row",
           "children": [
             {
-              "type": "prose",
-              "source": "source-photo",
+              "type": "steps",
+              "source": "profile",
               "span": 7
             },
             {
               "type": "media",
-              "source": "source-photo",
+              "source": "profile",
               "span": 5
             }
           ]
         },
         {
-          "type": "prose",
-          "source": "destination"
-        },
-        {
-          "type": "prose",
-          "source": "review"
-        },
-        {
-          "type": "prose",
-          "source": "paid"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
+          "type": "faq"
         },
         {
           "type": "actions",
-          "source": "closing"
+          "source": "start"
         },
         {
           "type": "footer"
         }
       ]
     }
-  },
-  "routeCompositions": {
-    "/pricing/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "cards",
-            "source": "plans"
-          },
-          {
-            "type": "table",
-            "source": "comparison",
-            "mobilePresentation": "cards"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
-          },
-          {
-            "type": "prose",
-            "source": "payment"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/checkout/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "actions",
-            "source": "order"
-          },
-          {
-            "type": "prose",
-            "source": "after-payment"
-          },
-          {
-            "type": "actions",
-            "source": "free-option"
-          },
-          {
-            "type": "prose",
-            "source": "support"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/account/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "actions",
-            "source": "access"
-          },
-          {
-            "type": "statusStrip",
-            "source": "plans"
-          },
-          {
-            "type": "prose",
-            "source": "allowance-used"
-          },
-          {
-            "type": "prose",
-            "source": "processing"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/contact/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "actions",
-            "variant": "Working data-shipsite-contact form and live status",
-            "source": "message"
-          },
-          {
-            "type": "prose",
-            "source": "scope"
-          },
-          {
-            "type": "prose",
-            "source": "processing"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/privacy/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "prose",
-            "source": "photos"
-          },
-          {
-            "type": "prose",
-            "source": "orders"
-          },
-          {
-            "type": "prose",
-            "source": "requests"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/terms/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "prose",
-            "source": "permissions"
-          },
-          {
-            "type": "prose",
-            "source": "results"
-          },
-          {
-            "type": "prose",
-            "source": "access"
-          },
-          {
-            "type": "prose",
-            "source": "policies"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/cookies/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "prose",
-            "source": "storage"
-          },
-          {
-            "type": "prose",
-            "source": "photos"
-          },
-          {
-            "type": "prose",
-            "source": "questions"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/refund/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "prose",
-            "source": "requests"
-          },
-          {
-            "type": "prose",
-            "source": "passes"
-          },
-          {
-            "type": "prose",
-            "source": "free-use"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "group",
-            "children": [
-              {
-                "type": "hero"
-              },
-              {
-                "type": "tool",
-                "variant": "Shoulder arc picker becomes registered before and after proo",
-                "source": "tool",
-                "capability": "headshot"
-              }
-            ]
-          },
-          {
-            "type": "steps",
-            "source": "how-it-works"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "prose",
-                "source": "source-photo",
-                "span": 7
-              },
-              {
-                "type": "media",
-                "source": "source-photo",
-                "span": 5
-              }
-            ]
-          },
-          {
-            "type": "prose",
-            "source": "destination"
-          },
-          {
-            "type": "prose",
-            "source": "review"
-          },
-          {
-            "type": "prose",
-            "source": "paid"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
-          },
-          {
-            "type": "actions",
-            "source": "closing"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    }
-  },
+  }
+},
   "capabilities": [],
   "toolSpecs": [
-    {
-      "id": "headshot",
-      "title": "AI Headshot Generator",
-      "jtbd": "Turn uploaded selfies into downloadable professional headshots by applying the chosen style, background, and attire presentation with subject segmentation, relighting, and crop framing.",
-      "inputs": [
-        {
-          "id": "photos",
-          "kind": "file",
-          "label": "Choose photos",
-          "required": true,
-          "multiple": true,
-          "typical": {
-            "kind": "photo",
-            "profile": "12 MP phone selfie JPEG, 3–6 MB",
-            "content": "single person facing camera"
-          }
-        },
-        {
-          "id": "style",
-          "kind": "select",
-          "label": "Style",
-          "options": [
-            {
-              "value": "studio",
-              "label": "Studio · soft light"
-            },
-            {
-              "value": "editorial",
-              "label": "Editorial · side light"
-            },
-            {
-              "value": "mono",
-              "label": "Black and white"
-            }
-          ]
-        },
-        {
-          "id": "background",
-          "kind": "select",
-          "label": "Background",
-          "options": [
-            {
-              "value": "light",
-              "label": "Light grey"
-            },
-            {
-              "value": "dark",
-              "label": "Charcoal"
-            },
-            {
-              "value": "gradient",
-              "label": "Grey gradient"
-            }
-          ]
-        },
-        {
-          "id": "attire",
-          "kind": "select",
-          "label": "Attire",
-          "options": [
-            {
-              "value": "keep",
-              "label": "Keep original attire"
-            },
-            {
-              "value": "dark",
-              "label": "Charcoal clothing finish"
-            },
-            {
-              "value": "light",
-              "label": "Light grey clothing finish"
-            }
-          ]
-        },
-        {
-          "id": "position",
-          "kind": "number",
-          "label": "Vertical framing"
-        },
-        {
-          "id": "zoom",
-          "kind": "number",
-          "label": "Zoom"
-        },
-        {
-          "id": "compare",
-          "kind": "number",
-          "label": "Before and after"
-        },
-        {
-          "id": "brush",
-          "kind": "select",
-          "label": "Brush",
-          "options": [
-            {
-              "value": "keep",
-              "label": "Keep subject"
-            },
-            {
-              "value": "remove",
-              "label": "Remove background"
-            }
-          ]
+  {
+    "id": "portrait",
+    "title": "AI Headshot Generator",
+    "jtbd": "Turn uploaded selfies into downloadable professional headshots by applying the chosen style, background, and attire presentation with subject segmentation, relighting, and crop framing.",
+    "inputs": [
+      {
+        "id": "photo",
+        "kind": "file",
+        "label": "Choose a selfie",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "4000×3000 phone JPEG selfie, 5.1 MB",
+          "content": "one face and both shoulders"
         }
-      ],
-      "output": {
-        "label": "Headshot",
-        "description": "One framed PNG per readable photo with style caption, live comparison and Download free headshot. Show measured wait for first model load (~26.2 MB core, ~32 MB with pose), then render sequentially. W"
       },
-      "acceptance": [
-        {
-          "id": "run-and-export",
-          "given": {
-            "style": "studio",
-            "background": "light",
-            "attire": "keep"
+      {
+        "id": "style",
+        "kind": "select",
+        "label": "Style",
+        "options": [
+          {
+            "value": "studio",
+            "label": "Studio"
           },
-          "expect": [],
-          "actions": [
-            {
-              "do": "upload",
-              "target": "photos",
-              "fixture": "image-png",
-              "count": 2
-            },
-            {
-              "do": "click",
-              "target": "@primary"
-            },
-            {
-              "do": "download",
-              "target": "Download free headshot",
-              "type": "png"
-            }
-          ]
-        }
-      ],
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "Free files stay local; load pinned MediaPipe models and WASM from site assets. Only an explicitly requested paid cloud generation sends input to the server."
-    }
-  ],
-  "runtimeRequirements": {
-    "requiresCapability": true,
-    "requiredCapabilityOperations": [],
-    "toolPromises": [
-      "Turn uploaded selfies into downloadable professional headshots by applying the chosen style, background, and attire presentation with subject segmentation, relighting, and crop framing."
+          {
+            "value": "natural",
+            "label": "Natural"
+          },
+          {
+            "value": "editorial",
+            "label": "Editorial"
+          },
+          {
+            "value": "bw",
+            "label": "Black and white"
+          }
+        ]
+      },
+      {
+        "id": "background",
+        "kind": "select",
+        "label": "Background",
+        "options": [
+          {
+            "value": "grey",
+            "label": "Light grey"
+          },
+          {
+            "value": "white",
+            "label": "White"
+          },
+          {
+            "value": "dark",
+            "label": "Dark grey"
+          },
+          {
+            "value": "gradient",
+            "label": "Studio gradient"
+          },
+          {
+            "value": "original",
+            "label": "Original"
+          },
+          {
+            "value": "transparent",
+            "label": "Transparent"
+          }
+        ]
+      },
+      {
+        "id": "attire",
+        "kind": "select",
+        "label": "Attire",
+        "options": [
+          {
+            "value": "keep",
+            "label": "Keep my outfit"
+          },
+          {
+            "value": "blazer",
+            "label": "Dark blazer"
+          },
+          {
+            "value": "suit",
+            "label": "Suit and tie"
+          },
+          {
+            "value": "shirt",
+            "label": "White shirt"
+          }
+        ]
+      }
     ],
-    "requiresAuth": true,
-    "requiresBilling": false
-  },
+    "output": {
+      "label": "Download headshot",
+      "description": "Compare the original and edited canvases, then save the full edited portrait as a PNG. First use downloads about 32 MB of tools; progress depends on connection and device."
+    },
+    "acceptance": [
+      {
+        "id": "sample",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Try the sample"
+          },
+          {
+            "do": "wait-for",
+            "target": "canvas",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "assert-count",
+            "target": "canvas",
+            "min": 2
+          },
+          {
+            "do": "download",
+            "target": "Download headshot",
+            "type": "png"
+          }
+        ]
+      },
+      {
+        "id": "file",
+        "given": {
+          "style": "natural",
+          "background": "white",
+          "attire": "keep"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "photo",
+            "fixture": "image-png"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "wait-for",
+            "target": "canvas",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "download",
+            "target": "Download headshot",
+            "type": "png"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "MediaPipe Tasks Vision and model files download for local processing in your browser."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn uploaded selfies into downloadable professional headshots by applying the chosen style, background, and attire presentation with subject segmentation, relighting, and crop framing."],"requiresAuth":true,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "runtimePrivacy": {
-    "analytics": "aggregate",
-    "requiresConsent": false
-  },
-  "demandSelectionHash": "fb21caf32bdc41f6bb6b0ca76551f9e3ccaf73db1745e77de0ad0ff17e200657",
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "1dbfe79bc93c12767fa3eb602a996022611497df6a49e70b2879cc69488b1161",
   "assetPlan": [
-    {
-      "path": "/images/entities/portrait-treatment.svg",
-      "subject": "Portrait treatment",
-      "purpose": "",
-      "alt": "Portrait treatment",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "Portrait treatment",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/cloud-looks.svg",
-      "subject": "Cloud looks",
-      "purpose": "",
-      "alt": "Cloud looks",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "Cloud looks",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/delivery.svg",
-      "subject": "Delivery",
-      "purpose": "",
-      "alt": "Delivery",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "Delivery",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    }
-  ],
-  "recipeCss": ":root{--background:#09474F;--text:#FFFFFF;--accent:#FFCA65;--on-accent:#12292C;--surface:#125963;--surface-alt:#09474F;--line:#aadcd9;--radius:16px}body,.ss-header{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400}.ss-tool{background:var(--surface);color:white;border:0;border-radius:var(--radius)}.ss-drop{background:#09474f;border:2px dashed var(--line)}.ss-drop:hover,.ss-drop.drag-over{background:#06343a;border-color:white}.ss-drop.drag-over{border-style:solid}.ss-tool :is(select,input:not([type=file])){box-sizing:border-box;inline-size:100%;border:2px solid var(--line);border-radius:8px;accent-color:#09474F;background-color:#e1f2f1;color:#12292c}.ss-tool :is(select,input):hover{background-color:#C5E5E4}.ss-tool select:active{background-color:#aadcd9}.ss-primary,.ss-secondary{background:var(--accent);color:var(--on-accent);border:2px solid white;border-radius:8px;transition:background-color .15s ease}.ss-secondary{background:white}.ss-tool:has(.ss-primary[aria-disabled=true]) .ss-drop .ss-secondary:not(:hover):not(:active){background:var(--accent)}.ss-primary[aria-disabled=true],button:disabled,.ss-tool input:disabled,.ss-tool select:disabled{background-color:#B98A45;color:#102123;opacity:1}.ss-primary:hover,.ss-secondary:hover,.ss-primary[aria-disabled=true]:hover{background:#EBA939}.ss-primary:active,.ss-secondary:active,.ss-primary[aria-disabled=true]:active{background:#CC9138;border-color:white;transform:translateY(2px)}:focus-visible{outline:3px solid white;outline-offset:4px}progress{appearance:none;background:#06343a;color:#ffca65}progress::-webkit-progress-bar{background:#06343a}progress::-webkit-progress-value{background:#ffca65}progress::-moz-progress-bar{background:#ffca65}.hs-tool-surface{display:flex;flex-direction:column;gap:16px}.hs-tool-surface .hs-run{position:relative;z-index:2}.hs-tool-surface :is(.hs-file-list,.hs-results-actions){display:flex;flex-wrap:wrap;gap:16px;overflow-wrap:anywhere}.hs-tool-surface .ss-fields + .hs-run{margin-block-start:16px}.hs-tool-surface > .ss-fields + .hs-run{margin-block-start:0}.hs-tool-surface [data-state=success] canvas{animation:reveal .18s ease-out}@keyframes reveal{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  {
+    "path": "/images/entities/files.svg",
+    "subject": "Files",
+    "purpose": "",
+    "alt": "Files",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "files",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/backgrounds.svg",
+    "subject": "Backgrounds",
+    "purpose": "",
+    "alt": "Backgrounds",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "backgrounds",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/framing.svg",
+    "subject": "Framing",
+    "purpose": "",
+    "alt": "Framing",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "framing",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#84D4BC;--text:#102F29;--surface:#F4FCF9;--surface-alt:#D1F3E7;--accent:#00513F;--on-accent:#FFFFFF;--line:#326858;--radius:18px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'DM Serif Text',serif;font-weight:400}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);background:var(--surface-alt);border-radius:12px}.ss-drop.drag-over{border:3px solid var(--accent)}button,input,select,textarea{font:inherit;accent-color:var(--accent);border:2px solid var(--line);border-radius:8px;transition:background-color 150ms ease}button,.ss-secondary{background:var(--surface);color:var(--text)}.ss-primary{background:var(--accent);color:white}button:hover,input:hover,select:hover,textarea:hover{background:#ADE5D3}.ss-primary:hover{background:#003F32}button:active,.ss-primary:active{background:#102F29;color:white}button:disabled,[aria-disabled=true],input:disabled,select:disabled{background:#91BBAE;color:#102F29}:focus-visible{outline:3px solid #102F29;outline-offset:3px}a{color:inherit;text-underline-offset:.2em}a:hover{text-decoration-thickness:3px}canvas{animation:show .18s ease-out}@keyframes show{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-    "executableCapabilityIds": [
-      "headshot"
-    ],
-    "authE2E": false,
-    "billingE2E": false,
-    "backendMode": "WORKER_REQUIRED"
-  },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"
+  "executableCapabilityIds": [
+    "portrait"
   ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=DM+Serif+Text:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-    {
-      "title": "Headshots",
-      "links": [
-        {
-          "label": "Headshot Generator",
-          "href": "/"
-        },
-        {
-          "label": "Pricing",
-          "href": "/pricing/"
-        },
-        {
-          "label": "Checkout",
-          "href": "/checkout/"
-        }
-      ]
-    },
-    {
-      "title": "Help and policies",
-      "links": [
-        {
-          "label": "Contact",
-          "href": "/contact/"
-        },
-        {
-          "label": "Privacy Policy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms of Service",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookie Policy",
-          "href": "/cookies/"
-        },
-        {
-          "label": "Refund Policy",
-          "href": "/refund/"
-        }
-      ]
-    }
-  ],
-  "footerNote": "This is an independent site run by its owner.",
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ],
-    "reviewPricing": true
+  {
+    "title": "Portraits",
+    "links": [
+      {
+        "label": "Headshot Generator",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "Checkout",
+        "href": "/checkout/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Service",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refund/"
+      }
+    ]
   }
+],
+  "footerNote": "AI Headshot Generator is an independent site run by its owner."
 }
