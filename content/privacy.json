@@ -1,0 +1,49 @@
+{
+  "title": "AI Headshot Generator | Privacy Policy",
+  "description": "Read the Privacy Policy to see when headshot inputs stay on your device and when they are sent to the server.",
+  "h1": "Privacy Policy",
+  "heroText": "This Privacy Policy explains how AI Headshot Generator handles photos and the information you provide when you buy a plan or write to the site. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "photos",
+      "title": "Photo processing",
+      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "items": [
+        {
+          "title": "Paid processing",
+          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server so a stronger cloud model can edit the photo."
+        },
+        {
+          "title": "Paid plans",
+          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+        }
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Purchases and messages",
+      "body": "Purchase and account information connects your order to your access. Information you send through the contact form is used to handle your message."
+    },
+    {
+      "id": "requests",
+      "title": "Privacy requests",
+      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. Name the account or order involved without sending a password, card number or another copy of your selfie.",
+      "items": [
+        {
+          "title": "Browser storage",
+          "body": "See the [Cookie Policy](/cookies/) for browser storage choices."
+        },
+        {
+          "title": "Photo permissions",
+          "body": "See the [Terms of Service](/terms/) for which images you may use."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/privacy/"
+  }
+}

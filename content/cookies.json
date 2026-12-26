@@ -1,0 +1,39 @@
+{
+  "title": "AI Headshot Generator | Cookie Policy",
+  "description": "Read the Cookie Policy to understand browser storage for account access and how to manage it.",
+  "h1": "Cookie Policy",
+  "heroText": "This Cookie Policy explains browser storage in the context of AI Headshot Generator. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "storage",
+      "title": "Account sessions",
+      "body": "Manage cookies and similar site storage through your browser settings. Clearing or blocking that storage can affect sign-in, so keep your sign-in details handy before returning to [Your Account](/account/)."
+    },
+    {
+      "id": "photos",
+      "title": "Photo files and storage",
+      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "items": [
+        {
+          "title": "Cloud inputs",
+          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server. Clearing browser storage does not delete information already sent; see the [Privacy Policy](/privacy/) for requests."
+        },
+        {
+          "title": "Paid plans",
+          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Browser storage questions",
+      "body": "If you have a question about storage on a particular page, [write through the contact form](/contact/) and include your browser and the page you were using."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/cookies/"
+  }
+}

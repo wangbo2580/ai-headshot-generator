@@ -1,0 +1,211 @@
+{
+  "title": "AI Headshot Generator | Free Headshots from Selfies",
+  "description": "Use AI Headshot Generator to make a free professional headshot from a selfie on your own device, with no sign-in or upload.",
+  "h1": "AI Headshot Generator",
+  "heroText": "AI Headshot Generator turns a selfie into a downloadable professional headshot. Free use runs on your own device, with no sign-in, no payment and no daily count. Your file is never uploaded when you use the free tool.",
+  "ctas": [
+    {
+      "label": "Generate headshot",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Make a headshot",
+      "body": "Start with a photo of yourself. A paid redraw is optional and never needed to download the free result."
+    },
+    {
+      "id": "how-it-works",
+      "title": "From selfie to headshot",
+      "body": "Begin with a photo that already looks like you. Think of the edit as preparing that photo for a particular audience.",
+      "steps": [
+        {
+          "title": "Start with a clear frame",
+          "body": "Find a selfie where both eyes are sharp and your hair and shoulders fit inside the original frame. Leave some room around the top of your head rather than starting with a tight social crop."
+        },
+        {
+          "title": "Choose the portrait look",
+          "body": "Choose a style, background and attire presentation that suit the destination. For a business portrait, judge the combination as a whole: a dark shirt against a pale backdrop may read more clearly than two similar tones."
+        },
+        {
+          "title": "Make the headshot",
+          "body": "The free edit separates you from the original surroundings, composites the selected background, adjusts the lighting and frames the crop. It works with the clothes in your source photo rather than drawing a replacement outfit."
+        },
+        {
+          "title": "Review and save",
+          "body": "Look at the finished image before downloading. If a collar or a strand of hair blends into the new backdrop, go back to the source photo and look for more contrast along that edge."
+        }
+      ]
+    },
+    {
+      "id": "source-photo",
+      "title": "Pick the source photo",
+      "body": "Choose among photos you already have by checking what the portrait needs to keep, not by looking for the most elaborate original scene.",
+      "items": [
+        {
+          "title": "Camera height",
+          "body": "Compare a photo made at eye level with one shot from below. The eye-level option is a useful starting point when the audience will see you first in a small directory tile."
+        },
+        {
+          "title": "Uncovered features",
+          "body": "Move a hand, phone or mug away from the face when taking a new photo. An otherwise good expression is harder to evaluate if something covers the mouth or casts a shadow across it."
+        },
+        {
+          "title": "Mixed light",
+          "body": "If one side of the face looks orange from a lamp and the other blue from a window, turn off the lamp and try again in the window light before making the edit."
+        },
+        {
+          "title": "Original file",
+          "body": "Choose the camera original over a screenshot from a messaging thread when both exist. Compare them at full size and check small details, such as the edges of glasses and eyebrows."
+        },
+        {
+          "title": "Space behind you",
+          "body": "When taking a new selfie, move away from shelves and plants. A stem crossing loose hair or a chair back following the line of a shoulder can make the portrait outline harder to read."
+        }
+      ]
+    },
+    {
+      "id": "destination",
+      "title": "Match the destination",
+      "body": "Decide what the image will sit next to. A photo that suits a speaker bio may feel out of place in a staff directory where every portrait follows the same framing.",
+      "items": [
+        {
+          "title": "Professional profiles",
+          "body": "Before replacing a profile picture, look at it beside your name at the size people will actually see. For a circular placement, check that the corners contain nothing essential, including the edges of glasses."
+        },
+        {
+          "title": "A speaker bio",
+          "body": "Ask the organizer whether the photo will appear alone or next to other speakers. If it will sit on a colored event page, preview the headshot backgrounds against that page color rather than judging them in isolation."
+        },
+        {
+          "title": "Team headshots",
+          "body": "Follow the organization's existing head-and-shoulders proportions and backdrop guidance when preparing your own photo. This tool makes personal portraits, not a batch of portraits for a team."
+        },
+        {
+          "title": "Work samples",
+          "body": "On a portfolio site, look at the image beside representative work. If a colorful backdrop pulls attention away from the samples, try a quieter one and judge the page again at its normal reading width."
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "Check the finished portrait",
+      "body": "Use two views before publishing: the full image for editing artifacts and a thumbnail for the overall impression.",
+      "items": [
+        {
+          "title": "Check likeness",
+          "body": "Compare the portrait with the source side by side. Look at the details someone who knows you would notice first, such as the shape of your glasses, your hairline or an asymmetrical smile."
+        },
+        {
+          "title": "Keep the tone believable",
+          "body": "Use the effect of studio lighting as a reference, not a reason to brighten every shadow. If the face reads as flat against the background, use a source with softer light coming from one direction."
+        },
+        {
+          "title": "Save a clean copy",
+          "body": "Keep the downloaded portrait separate from screenshots or copies already cropped by another site. That gives you a starting file if a later profile asks for a different framing."
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "title": "When to choose a redraw",
+      "body": "A stronger cloud model can redraw the portrait for other looks. Each cloud generation sends your input to the site's server and is available only on a paid plan.",
+      "items": [
+        {
+          "title": "Essential",
+          "body": "$29 once. The pass lasts 31 days and includes 20 cloud generations over 31 days."
+        },
+        {
+          "title": "Portfolio",
+          "body": "$39 once. The pass lasts 31 days and includes 40 cloud generations over 31 days."
+        },
+        {
+          "title": "Allowance used",
+          "body": "If your generation allowance is used up, keep using the free tool or [compare paid plans](/pricing/) for a larger allowance."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "Headshot questions",
+      "body": "If you are using a portrait for a job application, check whether the employer asks for a photo before including one."
+    },
+    {
+      "id": "closing",
+      "title": "Generate your headshot",
+      "body": "Start with a photo you would be comfortable putting beside your name."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I start with a group photo?",
+      "answer": "Choose a photo of yourself alone. If all you have is a group picture, use a separate photo rather than trying to turn a crowded frame into a personal portrait."
+    },
+    {
+      "question": "Can I use the result for an ID application?",
+      "answer": "Check the issuing authority's rules and use a separate photo if edits are prohibited. For example, [UK passport photo rules](https://www.gov.uk/photos-for-passports) require digital photos to be unaltered by computer software."
+    },
+    {
+      "question": "Who runs this site?",
+      "answer": "This is an independent site run by its owner. See the [privacy policy](/privacy/) for how requests are handled, or use the [contact form](/contact/) to ask about a specific result without attaching your selfie."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Headshot Generator",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "Organization",
+        "name": "AI Headshot Generator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebSite",
+        "name": "AI Headshot Generator",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I start with a group photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a photo of yourself alone. If all you have is a group picture, use a separate photo rather than trying to turn a crowded frame into a personal portrait."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the result for an ID application?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Check the issuing authority's rules and use a separate photo if edits are prohibited. For example, UK passport photo rules require digital photos to be unaltered by computer software."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs this site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "This is an independent site run by its owner. See the privacy policy for how requests are handled, or use the contact form to ask about a specific result without attaching your selfie."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

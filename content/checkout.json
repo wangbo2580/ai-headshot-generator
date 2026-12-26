@@ -1,0 +1,51 @@
+{
+  "title": "AI Headshot Generator Checkout",
+  "description": "Review your headshot pass and complete your one-time card payment at hosted checkout.",
+  "h1": "Checkout",
+  "heroText": "Review your selected headshot pass before continuing to hosted checkout. Any applicable tax is shown before you pay.",
+  "ctas": [
+    {
+      "label": "Return to plan comparison",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "order",
+      "title": "Pass summary",
+      "body": "Cloud generation is available only on paid plans. Each generation sends your input to the site's server.",
+      "items": [
+        {
+          "title": "Essential",
+          "body": "$29 once. The pass lasts 31 days and includes 20 cloud generations over 31 days."
+        },
+        {
+          "title": "Portfolio",
+          "body": "$39 once. The pass lasts 31 days and includes 40 cloud generations over 31 days."
+        }
+      ]
+    },
+    {
+      "id": "after-payment",
+      "title": "After payment",
+      "body": "Use the account associated with your purchase to access paid redraws in the tool. Review the [refund policy](/refund/) and [terms of service](/terms/) before paying."
+    },
+    {
+      "id": "free-option",
+      "title": "Without a pass",
+      "body": "Free use runs on your own device, with no sign-in, no payment and no daily count. Your file is never uploaded when you use the [free headshot tool](/)."
+    },
+    {
+      "id": "support",
+      "title": "Order help",
+      "body": "This is an independent site run by its owner. If your paid pass does not appear, use the [contact form](/contact/) with your order email and receipt reference, not your card details."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "AI Headshot Generator Checkout",
+    "url": "https://site.example/checkout/"
+  }
+}

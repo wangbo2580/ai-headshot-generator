@@ -1,0 +1,16 @@
+{
+  "name": "AI Headshot Generator",
+  "short_name": "AI Headshot Generator",
+  "description": "Turn selfies into professional headshots in your browser. Try styles, preview the results, and download a free headshot without signing up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#09474f",
+  "theme_color": "#09474f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Contact AI Headshot Generator",
+  "description": "Contact AI Headshot Generator about a headshot result, a feature request, an order or a privacy concern.",
+  "h1": "Contact AI Headshot Generator",
+  "heroText": "Use the form below to contact AI Headshot Generator. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message",
+      "title": "What to include",
+      "body": "Leave a reply address. There is no fixed response time.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Describe the source photo, the headshot styles or professional attire you chose, and what you expected. For a LinkedIn profile photo or resume photo, say if the problem only appeared after cropping."
+        },
+        {
+          "title": "A feature request",
+          "body": "Explain what you wanted to finish, such as matching corporate headshots across a staff directory, and where the tool fell short."
+        },
+        {
+          "title": "A purchase or charge",
+          "body": "Include the order reference and what went wrong. For a refund, see the [refund policy](/refund/) before writing."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Say which information your request concerns and what you want done with it. The [privacy policy](/privacy/) explains which photo workflow sends input to the site."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Help with this site",
+      "body": "The form cannot resolve a photo rejection or account issue on another service."
+    },
+    {
+      "id": "processing",
+      "title": "Identify the workflow",
+      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "items": [
+        {
+          "title": "Cloud generations",
+          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server."
+        },
+        {
+          "title": "Essential",
+          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days."
+        },
+        {
+          "title": "Portfolio",
+          "body": "Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "url": "https://site.example/contact/"
+  }
+}

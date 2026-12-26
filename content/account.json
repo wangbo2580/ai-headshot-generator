@@ -1,0 +1,44 @@
+{
+  "title": "AI Headshot Generator | Your Account",
+  "description": "See how to access your paid plan and what to do when your cloud generation allowance is used.",
+  "h1": "Your Account",
+  "heroText": "Open your paid plan with the account you used at checkout.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "access",
+      "title": "Access your purchase",
+      "body": "If your purchase isn't available after sign-in, [ask for account help](/contact/) with the order reference."
+    },
+    {
+      "id": "plans",
+      "title": "Plan allowances",
+      "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+    },
+    {
+      "id": "allowance-used",
+      "title": "Allowance used up",
+      "body": "If your cloud generation allowance for this pass is used up, [compare paid plans](/pricing/) for a larger allowance or return to the [free headshots tool](/)."
+    },
+    {
+      "id": "processing",
+      "title": "Where photos are processed",
+      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "items": [
+        {
+          "title": "Paid processing",
+          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server."
+        },
+        {
+          "title": "Site operator",
+          "body": "This is an independent site run by its owner."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/account/"
+  }
+}

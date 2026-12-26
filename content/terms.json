@@ -1,0 +1,44 @@
+{
+  "title": "AI Headshot Generator | Terms of Service",
+  "description": "Read the Terms of Service for photo permissions, edited headshots and paid access.",
+  "h1": "Terms of Service",
+  "heroText": "These Terms of Service apply when you use AI Headshot Generator or buy a paid plan. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "permissions",
+      "title": "Photos you may use",
+      "body": "Use photos you have permission to edit. If the image shows someone else, obtain their consent before using it to make a headshot."
+    },
+    {
+      "id": "results",
+      "title": "Use of edited portraits",
+      "body": "Review the result before publishing it. An edited portrait is not proof of identity, and the site does not guarantee that an employer, platform or authority will accept it."
+    },
+    {
+      "id": "access",
+      "title": "Free and paid access",
+      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "items": [
+        {
+          "title": "Cloud access",
+          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server."
+        },
+        {
+          "title": "Pass terms",
+          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+        }
+      ]
+    },
+    {
+      "id": "policies",
+      "title": "Orders and information",
+      "body": "The [Refund Policy](/refund/) explains purchase requests, and the [Privacy Policy](/privacy/) covers the information used to handle your order. For a question about these terms, [write through the contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/terms/"
+  }
+}
