@@ -1,51 +1,31 @@
 {
-  "title": "AI Headshot Generator Checkout",
-  "description": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
-  "h1": "Checkout",
-  "heroText": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
+  "title": "AI Headshot Generator Checkout | Portrait Set",
+  "description": "Review your AI Headshot Generator checkout: Portrait Set costs $19.99 once for 1 job with 20 portraits. Check refund terms before paying.",
+  "h1": "AI Headshot Generator Checkout",
+  "heroText": "Portrait Set costs $19.99 once. Your purchase covers 1 job that produces 20 portraits.",
   "ctas": [
     {
-      "label": "Return to plan comparison",
+      "label": "Compare free and paid options",
       "href": "/pricing/",
       "primary": false
     }
   ],
   "sections": [
     {
-      "id": "order",
-      "title": "Pass details",
-      "body": "Cloud passes are not on sale. There’s no payment to complete here, and selecting a photo in the free editor never creates an order. Each pass covers one person for 31 days with a single payment.",
-      "items": [
-        {
-          "title": "Essential",
-          "body": "$29 for 20 cloud generations."
-        },
-        {
-          "title": "Portfolio",
-          "body": "$39 for 40 cloud generations."
-        }
-      ]
+      "id": "choice",
+      "title": "Need just one photo?",
+      "body": "If you only need a professional headshot for a profile, try the [free headshot generator](/) first. Choose Portrait Set when you want several portraits to choose from."
     },
     {
-      "id": "after-payment",
-      "title": "Checking an earlier order",
-      "body": "Look for a payment receipt and check the date, pass name and amount. If a payment appears on your statement but you can’t use the pass, keep the receipt for support."
-    },
-    {
-      "id": "free-option",
-      "title": "Make a free headshot",
-      "body": "Open the [AI Headshot Generator](/), choose your selfie and adjust the crop in your browser. You can download the finished PNG without a pass or sign-in."
-    },
-    {
-      "id": "support",
-      "title": "Payment help",
-      "body": "Send the order reference and purchase date through the [contact form](/contact/). Leave out card numbers and photos. See the [Refund Policy](/refund/) for undelivered purchases."
+      "id": "payment",
+      "title": "Before you pay",
+      "body": "Read the [refund policy](/refund/) before confirming your order. If you see a charge but no confirmation, [ask about your order](/contact/) before paying again."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "AI Headshot Generator Checkout",
-    "url": "https://site.example/checkout/"
+    "url": "https://site.example/checkout/",
+    "name": "AI Headshot Generator Checkout"
   }
 }

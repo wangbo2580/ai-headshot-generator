@@ -4,8 +4,8 @@
   "description": "Turn selfies into professional headshots in your browser. Try styles, preview the results, and download a free headshot without signing up.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#09474f",
-  "theme_color": "#09474f",
+  "background_color": "#84d4bc",
+  "theme_color": "#84d4bc",
   "icons": [
     {
       "src": "/favicon.svg",

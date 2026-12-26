@@ -1,39 +1,40 @@
 {
   "title": "AI Headshot Generator | Cookie Policy",
-  "description": "Read the Cookie Policy to understand browser storage for account access and how to manage it.",
-  "h1": "Cookie Policy",
-  "heroText": "This Cookie Policy explains browser storage in the context of AI Headshot Generator. This is an independent site run by its owner.",
+  "description": "The AI Headshot Generator cookie policy distinguishes cookies from cached editing files and explains how to clear site data without deleting saved portraits.",
+  "h1": "AI Headshot Generator Cookie Policy",
+  "heroText": "This cookie policy explains what you can manage in your browser. Cookies are small pieces of data a site can use to recognize a session as you move between pages.",
   "ctas": [],
   "sections": [
     {
-      "id": "storage",
-      "title": "Browser storage",
-      "body": "Your browser may cache the editor and portrait tools so they can load again without downloading every file. Use your browser’s site settings to review and clear cookies and stored data for this site."
+      "id": "cache",
+      "title": "Cached editing files",
+      "body": "Your browser may keep copies of files used by the [free photo editor](/) in its cache. If you clear that cache, the editor may need to download the files again."
     },
     {
-      "id": "photos",
-      "title": "Photos and downloads",
-      "body": "The free [AI Headshot Generator](/) works with your selected selfie in the current tab. It does not use cookies to store your picture.",
-      "items": [
+      "id": "settings",
+      "title": "Manage site data",
+      "body": "Clearing cookies doesn’t delete portraits you saved as separate files.",
+      "steps": [
         {
-          "title": "Work in progress",
-          "body": "Save your portrait before refreshing the page or clearing site data. Opening the editor again will not restore an unfinished crop."
+          "title": "Find this site",
+          "body": "Open your browser’s privacy settings and search for this site under cookies and site data."
         },
         {
-          "title": "Saved files",
-          "body": "Clearing cookies does not delete a downloaded PNG. To remove a saved portrait, use the file manager or photo library on your device."
+          "title": "Choose what to clear",
+          "body": "Select this site’s entry to remove its data without clearing cookies for unrelated sites. Check the selected categories before confirming."
         }
       ]
     },
     {
-      "id": "questions",
-      "title": "Storage questions",
-      "body": "Use the [contact form](/contact/) and name the browser and device you’re using. The [Privacy Policy](/privacy/) explains what happens to your message and reply address."
+      "id": "messages",
+      "title": "Messages already sent",
+      "body": "Browser settings can’t withdraw a message sent through the contact form. See the [privacy policy](/privacy/) for deletion requests."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    "name": "AI Headshot Generator Cookie Policy",
     "url": "https://site.example/cookies/"
   }
 }

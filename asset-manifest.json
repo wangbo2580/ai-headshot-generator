@@ -1,8 +1,8 @@
 {
   "available": [
-    "/images/entities/portrait-treatment.svg",
-    "/images/entities/cloud-looks.svg",
-    "/images/entities/delivery.svg"
+    "/images/entities/files.svg",
+    "/images/entities/backgrounds.svg",
+    "/images/entities/framing.svg"
   ],
   "missing": []
 }

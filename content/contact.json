@@ -1,61 +1,44 @@
 {
-  "title": "Contact AI Headshot Generator",
-  "description": "Contact AI Headshot Generator about a headshot result, a feature request, an order or a privacy concern.",
+  "title": "Contact AI Headshot Generator | Photo and Order Help",
+  "description": "Contact AI Headshot Generator about a portrait, a payment or a privacy request. Find out what to include without sharing your selfie.",
   "h1": "Contact AI Headshot Generator",
-  "heroText": "Use the form below to contact AI Headshot Generator. This is an independent site run by its owner.",
+  "heroText": "Use this form to write to the site owner. Include an email address for a reply. There’s no fixed response time.",
   "ctas": [],
   "sections": [
     {
-      "id": "message",
-      "title": "Send a message",
-      "body": "Use an email address where you can receive a reply. Include the details that fit your question.",
+      "id": "result",
+      "title": "Report a photo problem",
+      "body": "Describe your input, browser, expected result and what happened instead. For example: “I used the sample and expected a plain background, but I saw a bright outline around the hair in the comparison slider.”"
+    },
+    {
+      "id": "requests",
+      "title": "Other requests",
+      "body": "",
       "items": [
         {
-          "title": "Photo won’t open",
-          "body": "Name your browser, device and file type, such as a WebP on an Android phone."
+          "title": "Suggest a feature",
+          "body": "Tell us where you plan to use the portrait and what you couldn’t do with the [headshot generator](/)."
         },
         {
-          "title": "Portrait looks wrong",
-          "body": "Describe the setting and the area affected, for example a clipped collar against a charcoal background."
+          "title": "Ask about a charge",
+          "body": "Include the purchase date and order reference if available. Leave out card details. For returns, see the [refund policy](/refund/)."
         },
         {
-          "title": "Download failed",
-          "body": "Tell us whether you saw the finished portrait and what happened when you pressed the download button."
-        },
-        {
-          "title": "Payment question",
-          "body": "Include your order reference and the purchase date. Leave out card details and passwords."
+          "title": "Request access or deletion",
+          "body": "Identify the information in question and when you shared it. A description is enough; leave out the photo. See the [privacy policy](/privacy/) for details."
         }
       ]
     },
     {
       "id": "scope",
-      "title": "Keep your photo private",
-      "body": "The free [AI Headshot Generator](/) edits photos on your device. Support can’t see your portrait, so describe the problem without sending the image."
-    },
-    {
-      "id": "processing",
-      "title": "After you send",
-      "body": "Check the message under the form for confirmation that the site received your request.",
-      "items": [
-        {
-          "title": "If sending fails",
-          "body": "Keep the tab open, check your connection and submit the message again."
-        },
-        {
-          "title": "Privacy requests",
-          "body": "For access, correction or deletion, identify the message or order involved. See the [Privacy Policy](/privacy/)."
-        },
-        {
-          "title": "Refunds",
-          "body": "The [Refund Policy](/refund/) explains what happens if a purchase wasn’t delivered."
-        }
-      ]
+      "title": "Profile changes elsewhere",
+      "body": "Only the service hosting your profile can help you regain access to it or remove a published portrait on your behalf."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "url": "https://site.example/contact/"
+    "url": "https://site.example/contact/",
+    "name": "Contact AI Headshot Generator"
   }
 }

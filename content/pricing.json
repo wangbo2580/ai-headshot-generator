@@ -1,98 +1,97 @@
 {
-  "title": "AI Headshot Generator Pricing | One-Time Passes",
-  "description": "Compare free local editing with the planned Essential and Portfolio headshot passes.",
+  "title": "AI Headshot Generator Pricing | Free Edit or Portrait Set",
+  "description": "Compare AI Headshot Generator pricing for a profile update or a coordinated set of portraits for your bio and website.",
   "h1": "AI Headshot Generator Pricing",
-  "heroText": "Make a free profile photo on your device today. Cloud passes are coming soon.",
+  "heroText": "Choose a plan based on where you’ll use your portrait, from a profile refresh to a full website update.",
   "ctas": [
     {
-      "label": "Make a free headshot",
+      "label": "Edit my selfie",
       "href": "/",
       "primary": false
+    },
+    {
+      "label": "Buy Portrait Set",
+      "href": "/checkout/",
+      "primary": true,
+      "action": "checkout",
+      "product": "set"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Free editor and one-time passes",
-      "body": "The free editor is available now. Cloud passes are not currently for sale.",
+      "title": "Portrait plans",
+      "body": "Card payments accepted.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Frame your existing photo, change the background and download a PNG in your browser. No account required."
+          "body": "$0. Check your framing and hair before saving. [Edit a selfie](/) for a quick profile update."
         },
         {
-          "title": "Essential",
-          "body": "$29 once. Try studio redraws across three looks with 20 generations for one person over 31 days."
-        },
-        {
-          "title": "Portfolio",
-          "body": "$39 once. Compare six looks with 40 generations for one person over 31 days."
+          "title": "Portrait Set",
+          "body": "Recommended for matching portraits across your profile, bio and website. $19.99 once for one job. Choose the set at export when you need different layouts."
         }
       ]
     },
     {
-      "id": "comparison",
-      "title": "What changes in the portrait?",
-      "body": "The free editor adjusts your existing image. A cloud redraw creates new variations from a selected photo.",
+      "id": "compare",
+      "title": "Compare downloads",
+      "body": "Each edit starts with the same source photo for all its crops.",
       "table": {
-        "caption": "Editing and export by plan",
+        "caption": "What you get per job",
         "columns": [
           "Feature",
           "Free",
-          "Essential",
-          "Portfolio"
+          "Portrait Set"
         ],
         "rows": [
           {
             "cells": [
-              "Portrait treatment",
-              "Existing attire and local styling",
-              "Studio redraw and attire alternatives",
-              "Studio redraw and attire alternatives"
-            ]
+              "Files",
+              "1 PNG",
+              "20 PNGs"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "files"
           },
           {
             "cells": [
-              "Cloud looks",
-              "None",
-              "3",
-              "6"
-            ]
+              "Backgrounds",
+              "Your selection",
+              "5 backgrounds"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "backgrounds"
           },
           {
             "cells": [
-              "Delivery",
-              "One 1024 px export per run",
-              "Downloadable JPGs for one person",
-              "Downloadable JPGs for one person"
-            ]
+              "Framing",
+              "Your chosen crop",
+              "4 crops per background: 1:1, 4:5, 3:4 and 16:9"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "framing"
           }
         ]
       }
-    },
-    {
-      "id": "faq",
-      "title": "Questions about passes",
-      "body": "Check how access works before choosing between the editor and a cloud pass."
-    },
-    {
-      "id": "payment",
-      "title": "Payment help",
-      "body": "For an earlier order, [contact support](/contact/) with the reference on your receipt."
     }
   ],
   "faq": [
     {
-      "question": "Can I try the editor without paying?",
-      "answer": "Yes. Open the [AI Headshot Generator](/), choose a selfie and save the finished headshot. There’s no card step."
+      "question": "Do I need to cancel?",
+      "answer": "No. There’s no subscription to cancel."
     },
     {
-      "question": "Does a pass renew?",
-      "answer": "No. A pass ends when you use its generations or reach the end of its 31 days, whichever comes first."
+      "question": "Where will I see tax?",
+      "answer": "The hosted checkout shows any applicable tax before payment."
     },
     {
-      "question": "What if an order wasn’t delivered?",
-      "answer": "If the site cannot deliver what you purchased, it will refund the payment. See the [Refund Policy](/refund/) for the details to send."
+      "question": "How do I request a refund?",
+      "answer": "Follow the [refund policy](/refund/) for eligibility and the order details to include."
+    },
+    {
+      "question": "What if I paid but can’t access my set?",
+      "answer": "Send your order reference through the [contact form](/contact/) before paying again."
     }
   ],
   "schema": {
@@ -101,31 +100,21 @@
       {
         "@type": "SoftwareApplication",
         "name": "AI Headshot Generator",
+        "operatingSystem": "Web",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
         "offers": [
           {
             "@type": "Offer",
             "name": "Free",
             "price": 0,
             "priceCurrency": "USD"
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "AI Headshot Generator",
-            "item": "https://site.example/"
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Pricing",
-            "item": "https://site.example/pricing/"
+            "@type": "Offer",
+            "name": "Portrait Set",
+            "description": "One-time purchase",
+            "price": 19.99,
+            "priceCurrency": "USD"
           }
         ]
       },
@@ -134,26 +123,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Do I need to cancel a pass?",
+            "name": "Do I need to cancel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. A pass does not renew automatically."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What happens when I use my allowance?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Paid generation stops when the allowance is used. You can return to the free tool or choose a larger pass."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Where do I check refund eligibility?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Read the refund policy before paying. For help with a particular charge, use the contact form with the email from your order."
+              "text": "No. There’s no subscription to cancel."
             }
           }
         ]
