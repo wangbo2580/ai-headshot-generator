@@ -19,6 +19,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           title={content.h1}
           intro={content.heroText}
         >
+          <p>Start with a clear, front-facing selfie.</p>
           <HeadshotTool ui={ui} />
         </HeroTool>
 
@@ -42,6 +43,16 @@ function PortraitGuide({ content, config }: Pick<NativeRouteProps, "content" | "
     if (section.steps?.length) {
       return (
         <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+          {section.id === "profile" && (
+            <>
+              <p>Using the AI headshot generator for LinkedIn? <a href="#tool">Go to the generator</a> and select <strong>{ui.sample}</strong>. To practise LinkedIn headshot framing, open <strong>{ui.more}</strong> and set <strong>{ui.zoom}</strong> to 150%. Notice where the hair meets the top edge.</p>
+              <h3>Fix a cropped hairline</h3>
+              <p>On the same sample, lower <strong>{ui.zoom}</strong> to 90% to widen the crop. Increase <strong>{ui.position}</strong> from 0% to 10%. The face moves down, leaving more room above the hair. With your own photo, check that the chin still fits.</p>
+              <h3>Check the saved PNG at profile size</h3>
+              <p>Select <strong>{ui.download}</strong> to save the rectangular PNG. When you’re ready to use your own portrait, upload its PNG to LinkedIn. Before saving, check your LinkedIn profile picture crop in the small circular preview there. Can you see both the hairline and the chin?</p>
+              <small>Guide updated <time dateTime="2026-12-26">December 26, 2026</time></small>
+            </>
+          )}
           <ol className="hs-steps">
             {section.steps.map((step) => (
               <li key={step.title} className="hs-step">

@@ -930,6 +930,7 @@
     }
   ],
   "footerNote": "AI Headshot Generator is an independent site run by its owner.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -938,6 +939,5 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "googleSiteVerification": "AI1pGyVNrRmTZBnYiQG5y2mmeRRCSYkrQaky5dcFK5s"
 }
