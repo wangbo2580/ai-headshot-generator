@@ -1,52 +1,25 @@
 {
-  "title": "AI Headshot Generator Refund Policy | Order Help",
-  "description": "Read the AI Headshot Generator refund policy for help with a missing portrait set, a duplicate charge or a refund already in progress.",
-  "h1": "AI Headshot Generator Refund Policy",
-  "heroText": "The AI Headshot Generator refund policy covers paid orders. If you only used the [free editor](/), there’s no payment to reverse.",
+  "title": "Refund Policy — AI Headshot Generator",
+  "description": "Refund Policy for AI Headshot Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for AI Headshot Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "eligibility",
-      "title": "When to request help",
-      "body": "If you paid for a portrait set and it cannot be delivered, you’re entitled to a refund. If you see two charges for the same order, request a review of the extra charge.",
-      "items": [
-        {
-          "title": "Other requests",
-          "body": "Explain what went wrong and how the portraits differed from the [plan description](/pricing/). Your rights under applicable consumer law still apply."
-        }
-      ]
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A one-off purchase takes effect when the payment succeeds and does not renew. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "request",
-      "title": "How to request a refund",
-      "body": "Use the [contact form](/contact/) with the email address used for the purchase, order reference, payment date and a brief description of the issue. Leave out card numbers and security codes."
-    },
-    {
-      "id": "timing",
-      "title": "When funds appear",
-      "body": "After approval, the time it takes for a credit to appear depends on the payment provider and your bank. If you’re following up, include the approval date so the payment can be traced."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "AI Headshot Generator",
-            "item": "https://site.example/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Refund Policy",
-            "item": "https://site.example/refund/"
-          }
-        ]
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-26"
   }
 }

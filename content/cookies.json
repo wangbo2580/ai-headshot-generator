@@ -1,40 +1,25 @@
 {
-  "title": "AI Headshot Generator | Cookie Policy",
-  "description": "The AI Headshot Generator cookie policy distinguishes cookies from cached editing files and explains how to clear site data without deleting saved portraits.",
-  "h1": "AI Headshot Generator Cookie Policy",
-  "heroText": "This cookie policy explains what you can manage in your browser. Cookies are small pieces of data a site can use to recognize a session as you move between pages.",
+  "title": "Cookie Policy — AI Headshot Generator",
+  "description": "Cookie Policy for AI Headshot Generator: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for AI Headshot Generator. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cache",
-      "title": "Cached editing files",
-      "body": "Your browser may keep copies of files used by the [free photo editor](/) in its cache. If you clear that cache, the editor may need to download the files again."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "settings",
-      "title": "Manage site data",
-      "body": "Clearing cookies doesn’t delete portraits you saved as separate files.",
-      "steps": [
-        {
-          "title": "Find this site",
-          "body": "Open your browser’s privacy settings and search for this site under cookies and site data."
-        },
-        {
-          "title": "Choose what to clear",
-          "body": "Select this site’s entry to remove its data without clearing cookies for unrelated sites. Check the selected categories before confirming."
-        }
-      ]
-    },
-    {
-      "id": "messages",
-      "title": "Messages already sent",
-      "body": "Browser settings can’t withdraw a message sent through the contact form. See the [privacy policy](/privacy/) for deletion requests."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "AI Headshot Generator Cookie Policy",
-    "url": "https://site.example/cookies/"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-26"
   }
 }

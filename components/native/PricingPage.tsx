@@ -1,4 +1,4 @@
-import { Closing, PlanCard, Plans, Section } from "@/components/Layout";
+import { Closing, inline, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { GenericSection, planParts } from "./parts";
@@ -23,7 +23,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                     name={item.title}
                     price={price}
                     period={period}
-                    features={rest ? rest.split(/(?<=\.)\s+/) : undefined}
+                    features={rest ? rest.split(/(?<=\.)\s+/).map(feature => <span key={feature}>{inline(feature)}</span>) : undefined}
                     action={index === 0 ? <a href="/" className="hs-cta hs-primary">{content.ctas?.[0]?.label ?? t.pricingClose}</a> : <strong>{t.comingSoon}</strong>}
                   />
                 );

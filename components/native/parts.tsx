@@ -64,6 +64,11 @@ export function lastOpenSectionIndex(sections: ReadonlyArray<PageSection>): numb
 /** Splits an approved plan body ("$19 once. 60 cloud-rendered headshots…") into its price,
  *  its period word, and the sentences that follow — every word kept verbatim. */
 export function planParts(body: string): { price: string; period?: string; rest: string } {
+  const embedded = body.match(/\$\d+(?:\.\d+)?(?: once)?/);
+  if (embedded && embedded.index) {
+    const [price,period] = embedded[0].split(" ");
+    return {price,period,rest:body.replace(embedded[0]+" for one job. ","").replace(embedded[0],"")};
+  }
   const cut = body.indexOf(". ");
   const head = cut === -1 ? body : body.slice(0, cut);
   const rest = cut === -1 ? "" : body.slice(cut + 2);
