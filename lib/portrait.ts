@@ -79,7 +79,11 @@ export function render(photo:Portrait,s:Settings,strokes:Stroke[],after:HTMLCanv
         if(i===0)map.moveTo(px-.01,py);
         map.lineTo(px,py);
       }
-      map.stroke();
+      if(stroke.points.length===1){
+        const [u,v]=stroke.points[0];
+        map.beginPath();map.arc((u-x)*W/cw,(v-y)*H/ch,map.lineWidth/2,0,Math.PI*2);
+        map.fillStyle=map.strokeStyle;map.fill();
+      }else map.stroke();
     }
     const edits=map.getImageData(0,0,W,H).data;
     for(let i=0;i<m.length;i+=4)m[i]+=(edits[i]-m[i])*edits[i+3]/255;

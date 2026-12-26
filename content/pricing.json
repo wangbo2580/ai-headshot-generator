@@ -1,53 +1,39 @@
 {
   "title": "AI Headshot Generator Pricing | One-Time Passes",
-  "description": "Compare Free, Essential and Portfolio for a personal headshot. Choose local editing or a one-time cloud redraw pass.",
+  "description": "Compare free local editing with the planned Essential and Portfolio headshot passes.",
   "h1": "AI Headshot Generator Pricing",
-  "heroText": "Make a profile photo with the picture you already have, or choose a paid pass to explore studio redraws for a profile refresh.",
+  "heroText": "Make a free profile photo on your device today. Cloud passes are coming soon.",
   "ctas": [
     {
       "label": "Make a free headshot",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Buy Essential",
-      "href": "/checkout/?plan=essential",
-      "primary": true,
-      "action": "checkout",
-      "product": "essential"
-    },
-    {
-      "label": "Buy Portfolio",
-      "href": "/checkout/?plan=portfolio",
-      "primary": false,
-      "action": "checkout",
-      "product": "portfolio"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose a plan",
-      "body": "This is an independent site run by its owner.",
+      "title": "Free editor and one-time passes",
+      "body": "The free editor is available now. Cloud passes are not currently for sale.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Make a headshot on your own device with no sign-in and no daily count. Your file is never uploaded."
+          "body": "$0. Frame your existing photo, change the background and download a PNG in your browser. No account required."
         },
         {
           "title": "Essential",
-          "body": "Studio-style alternatives for a single profile refresh. Recommended. $29 once. The pass lasts 31 days and includes 20 cloud generations over 31 days."
+          "body": "$29 once. Try studio redraws across three looks with 20 generations for one person over 31 days."
         },
         {
           "title": "Portfolio",
-          "body": "A coordinated set for your profile, bio and personal site. $39 once. The pass lasts 31 days and includes 40 cloud generations over 31 days."
+          "body": "$39 once. Compare six looks with 40 generations for one person over 31 days."
         }
       ]
     },
     {
       "id": "comparison",
-      "title": "Compare plan features",
-      "body": "Cloud generation is paid only and sends your input to the site's server for each generation.",
+      "title": "What changes in the portrait?",
+      "body": "The free editor adjusts your existing image. A cloud redraw creates new variations from a selected photo.",
       "table": {
         "caption": "Editing and export by plan",
         "columns": [
@@ -86,27 +72,27 @@
     },
     {
       "id": "faq",
-      "title": "Billing questions",
-      "body": "Keep your checkout receipt so you can identify the order if you need help."
+      "title": "Questions about passes",
+      "body": "Check how access works before choosing between the editor and a cloud pass."
     },
     {
       "id": "payment",
-      "title": "Payment method",
-      "body": "Card payment through hosted checkout."
+      "title": "Payment help",
+      "body": "For an earlier order, [contact support](/contact/) with the reference on your receipt."
     }
   ],
   "faq": [
     {
-      "question": "Do I need to cancel a pass?",
-      "answer": "No. A pass does not renew automatically."
+      "question": "Can I try the editor without paying?",
+      "answer": "Yes. Open the [AI Headshot Generator](/), choose a selfie and save the finished headshot. There’s no card step."
     },
     {
-      "question": "What happens when I use my allowance?",
-      "answer": "Paid generation stops when the allowance is used. You can return to the free tool or choose a larger pass."
+      "question": "Does a pass renew?",
+      "answer": "No. A pass ends when you use its generations or reach the end of its 31 days, whichever comes first."
     },
     {
-      "question": "Where do I check refund eligibility?",
-      "answer": "Read the [refund policy](/refund/) before paying. For help with a particular charge, use the [contact form](/contact/) with the email from your order."
+      "question": "What if an order wasn’t delivered?",
+      "answer": "If the site cannot deliver what you purchased, it will refund the payment. See the [Refund Policy](/refund/) for the details to send."
     }
   ],
   "schema": {
@@ -122,18 +108,6 @@
             "@type": "Offer",
             "name": "Free",
             "price": 0,
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Essential",
-            "price": 29,
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
-            "name": "Portfolio",
-            "price": 39,
             "priceCurrency": "USD"
           }
         ]

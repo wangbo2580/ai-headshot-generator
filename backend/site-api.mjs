@@ -7,7 +7,7 @@
 //   POST /api/_site/reviews → shipsite_reviews, rate-limited 3/day
 //   GET  /api/conversion-proof → public shown reviews for the testimonial feed
 // Tool contract (backend-contract.md):
-//   POST /api/headshots/cloud → metered, auth-gated Replicate batch
+//   POST /api/headshots/cloud → reserved for authenticated pass holders (sales paused)
 // Pay paths: the site's public sales are closed this version
 // (publicSalesAllowed false), so checkout/return/portal answer a redirect to
 // the pricing page and the webhook acknowledges without side effects; no
@@ -106,8 +106,8 @@ async function contact(request, env) {
     created_at: new Date().toISOString(),
   };
   const recent = await env.DB
-    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > ?")
-    .bind(`%"rl":"${rl}"%`, new Date(Date.now() - 3_600_000).toISOString())
+    .prepare("SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE json_extract(payload, '$.rl') = ? AND created_at > ?")
+    .bind(rl, new Date(Date.now() - 3_600_000).toISOString())
     .first();
   if ((recent?.n ?? 0) >= 5) return json({ ok: false, error: "rate_limited" }, 429);
   await env.DB
@@ -135,14 +135,16 @@ async function events(request, env) {
   const props = {};
   let kept = 0;
   for (const [rawKey, rawValue] of Object.entries(propsIn)) {
-    if (kept >= 8) break;
+    // Aggregate measurement never retains a visitor, attempt or checkout reference.
+    if (/^(sid|attempt_?id|session_?id|checkout.*|order_?id|payment_?id|user_?id|email)$/i.test(rawKey)) continue;
+    if (kept >= 24 && !/^(site_version_id|retry|probe|moment|offer|variant|experiment|tier)$/.test(rawKey)) continue;
     const v = String(rawValue ?? "").slice(0, 100);
     if (!v) continue;
     props[String(rawKey).slice(0, 40)] = v;
     kept += 1;
   }
   if (visitor.probe) props.probe = "1";
-  const sid = String(value.sid ?? "").replace(/[^a-zA-Z0-9:_-]/g, "").slice(0, 100);
+  const sid = "";
   const row = {
     id: shortId("evt_"),
     name,

@@ -1,8 +1,8 @@
 {
   "title": "AI Headshot Generator Checkout",
-  "description": "Review your headshot pass and complete your one-time card payment at hosted checkout.",
+  "description": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
   "h1": "Checkout",
-  "heroText": "Review your selected headshot pass before continuing to hosted checkout. Any applicable tax is shown before you pay.",
+  "heroText": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
   "ctas": [
     {
       "label": "Return to plan comparison",
@@ -13,33 +13,33 @@
   "sections": [
     {
       "id": "order",
-      "title": "Pass summary",
-      "body": "Cloud generation is available only on paid plans. Each generation sends your input to the site's server.",
+      "title": "Pass details",
+      "body": "Cloud passes are not on sale. There’s no payment to complete here, and selecting a photo in the free editor never creates an order.",
       "items": [
         {
           "title": "Essential",
-          "body": "$29 once. The pass lasts 31 days and includes 20 cloud generations over 31 days."
+          "body": "$29 once for 20 cloud generations over 31 days for one person."
         },
         {
           "title": "Portfolio",
-          "body": "$39 once. The pass lasts 31 days and includes 40 cloud generations over 31 days."
+          "body": "$39 once for 40 cloud generations over 31 days for one person."
         }
       ]
     },
     {
       "id": "after-payment",
-      "title": "After payment",
-      "body": "Use the account associated with your purchase to access paid redraws in the tool. Review the [refund policy](/refund/) and [terms of service](/terms/) before paying."
+      "title": "Checking an earlier order",
+      "body": "Look for a payment receipt and check the date, pass name and amount. If a payment appears on your statement but you can’t use the pass, keep the receipt for support."
     },
     {
       "id": "free-option",
-      "title": "Without a pass",
-      "body": "Free use runs on your own device, with no sign-in, no payment and no daily count. Your file is never uploaded when you use the [free headshot tool](/)."
+      "title": "Make a free headshot",
+      "body": "Open the [AI Headshot Generator](/), choose your selfie and adjust the crop in your browser. You can download the finished PNG without a pass or sign-in."
     },
     {
       "id": "support",
-      "title": "Order help",
-      "body": "This is an independent site run by its owner. If your paid pass does not appear, use the [contact form](/contact/) with your order email and receipt reference, not your card details."
+      "title": "Payment help",
+      "body": "Send the order reference and purchase date through the [contact form](/contact/). Leave out card numbers and photos. See the [Refund Policy](/refund/) for undelivered purchases."
     }
   ],
   "schema": {

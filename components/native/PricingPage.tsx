@@ -1,22 +1,12 @@
 import { Closing, PlanCard, Plans, Section } from "@/components/Layout";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
-import { ComparisonTable, GenericSection, lastOpenSectionIndex, planParts } from "./parts";
+import { GenericSection, planParts } from "./parts";
 import type { NativeRouteProps } from "./registry";
-
-const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-
-function checkedLabel(iso: string): string {
-  const [year, month, day] = iso.split("-").map(Number);
-  if (!year || !month || !day) return iso;
-  return `${day} ${MONTHS[month - 1]} ${year}`;
-}
 
 export default function PricingPage({ route, content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   const [plansSection, ...restSections] = content.sections;
-  const table = plansSection?.table;
-  const faqAt = lastOpenSectionIndex(restSections);
   return (
     <>
       <SiteHeader config={config} />
@@ -29,25 +19,20 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 return (
                   <PlanCard
                     key={item.title}
+                    featured={index === 0}
                     name={item.title}
                     price={price}
                     period={period}
                     features={rest ? rest.split(/(?<=\.)\s+/) : undefined}
-                    action={index === 0 ? <a href="/" className="hs-cta hs-primary">{t.pricingClose}</a> : undefined}
+                    action={index === 0 ? <a href="/" className="hs-cta hs-primary">{content.ctas?.[0]?.label ?? t.pricingClose}</a> : <strong>{t.comingSoon}</strong>}
                   />
                 );
               })}
             </Plans>
-            {table ? <ComparisonTable table={table} /> : null}
-            {table?.lastCheckedAt ? (
-              <p className="hs-table-checked">
-                Prices checked on <time dateTime={table.lastCheckedAt}>{checkedLabel(table.lastCheckedAt)}</time>.
-              </p>
-            ) : null}
           </Section>
         ) : null}
-        {restSections.map((section, index) => (
-          <GenericSection key={section.id} section={section} faq={index === faqAt ? content.faq : undefined} />
+        {restSections.map((section) => (
+          <GenericSection key={section.id} section={section} faq={section.id === "faq" ? content.faq : undefined} />
         ))}
         <Closing
           id="get-started"

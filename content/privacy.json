@@ -7,36 +7,36 @@
   "sections": [
     {
       "id": "photos",
-      "title": "Photo processing",
-      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "title": "Where your photo goes",
+      "body": "The free [AI Headshot Generator](/) reads your selfie in the browser and creates the portrait on your own device.",
       "items": [
         {
-          "title": "Paid processing",
-          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server so a stronger cloud model can edit the photo."
+          "title": "During editing",
+          "body": "Your browser downloads the portrait tools. The original photo, edge corrections and free preview stay on your device."
         },
         {
-          "title": "Paid plans",
-          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+          "title": "After editing",
+          "body": "Download any finished headshots you want to keep before leaving the page. Closing the tab does not remove files already saved to your device."
         }
       ]
     },
     {
       "id": "orders",
-      "title": "Purchases and messages",
-      "body": "Purchase and account information connects your order to your access. Information you send through the contact form is used to handle your message."
+      "title": "Messages and purchases",
+      "body": "The contact form stores your email and message so the site owner can respond. An order reference helps match a payment question to a purchase. Leave out card numbers and passwords."
     },
     {
       "id": "requests",
       "title": "Privacy requests",
-      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. Name the account or order involved without sending a password, card number or another copy of your selfie.",
+      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. Give the date and reply address of the relevant message or the order reference, rather than sending a photo.",
       "items": [
         {
-          "title": "Browser storage",
-          "body": "See the [Cookie Policy](/cookies/) for browser storage choices."
+          "title": "Browser settings",
+          "body": "The [Cookie Policy](/cookies/) explains how to manage data stored by your browser."
         },
         {
           "title": "Photo permissions",
-          "body": "See the [Terms of Service](/terms/) for which images you may use."
+          "body": "See the [Terms of Service](/terms/) before working with someone else’s portrait."
         }
       ]
     },

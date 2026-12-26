@@ -8,37 +8,37 @@
     {
       "id": "requests",
       "title": "Request a refund",
-      "body": "Use the [contact form](/contact/) with your order reference, purchase date and the reason for your request. Do not include full card details.",
+      "body": "Send your order reference, purchase date and reason through the [contact form](/contact/). Use an email where you can receive a reply and leave out your card number.",
       "items": [
         {
           "title": "Undelivered purchases",
-          "body": "If the site cannot deliver your purchase, it will refund the payment."
+          "body": "If the site cannot deliver what you purchased, it will refund the payment."
         },
         {
           "title": "Consumer rights",
-          "body": "This policy does not limit any refund rights you have under applicable law."
+          "body": "This policy does not limit your refund rights under applicable law."
         }
       ]
     },
     {
       "id": "passes",
-      "title": "What the payment covers",
-      "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days.",
+      "title": "Check your receipt",
+      "body": "Essential covers 20 cloud generations for $29 once. Portfolio covers 40 for $39 once. Both passes last 31 days and apply to one person.",
       "items": [
         {
           "title": "Expiry",
-          "body": "Passes do not renew automatically. Check [Your Account](/account/) for access to your purchase."
+          "body": "A pass ends without automatic renewal. If you see an unexpected second charge, include both dates in your message."
         }
       ]
     },
     {
       "id": "free-use",
-      "title": "Using the tool without payment",
-      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "title": "Free downloads",
+      "body": "Editing in the [AI Headshot Generator](/) and downloading the free PNG do not create a charge. No refund request is needed for a failed free download.",
       "items": [
         {
-          "title": "Cloud processing",
-          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server. See [plan details](/pricing/) before buying."
+          "title": "Cloud passes",
+          "body": "New purchases are unavailable. The [pricing page](/pricing/) explains how cloud redraws differ from edits on your device."
         }
       ]
     }

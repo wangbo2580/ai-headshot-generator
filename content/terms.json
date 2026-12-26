@@ -7,33 +7,33 @@
   "sections": [
     {
       "id": "permissions",
-      "title": "Photos you may use",
-      "body": "Use photos you have permission to edit. If the image shows someone else, obtain their consent before using it to make a headshot."
+      "title": "Permission to edit",
+      "body": "Use photos you own or have permission to edit. If you make a portrait for someone else, get their agreement to the edit and its intended use first."
     },
     {
       "id": "results",
-      "title": "Use of edited portraits",
-      "body": "Review the result before publishing it. An edited portrait is not proof of identity, and the site does not guarantee that an employer, platform or authority will accept it."
+      "title": "Using a headshot",
+      "body": "Review the finished portrait before posting it. Check that it represents the person accurately and follows the rules of the profile, workplace or publication where you plan to use it."
     },
     {
       "id": "access",
-      "title": "Free and paid access",
-      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "title": "Free editing and passes",
+      "body": "The [AI Headshot Generator](/) lets you edit and download a free PNG in your browser without an account.",
       "items": [
         {
-          "title": "Cloud access",
-          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server."
+          "title": "Personal use of a pass",
+          "body": "Cloud passes are for a single person and are not currently available to buy. See [pricing](/pricing/) for the allowances and expiry periods."
         },
         {
-          "title": "Pass terms",
-          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+          "title": "Earlier purchases",
+          "body": "Check the receipt for your order details. A one-time pass does not renew automatically. The [Refund Policy](/refund/) covers undelivered purchases."
         }
       ]
     },
     {
       "id": "policies",
-      "title": "Orders and information",
-      "body": "The [Refund Policy](/refund/) explains purchase requests, and the [Privacy Policy](/privacy/) covers the information used to handle your order. For a question about these terms, [write through the contact form](/contact/)."
+      "title": "Questions about these terms",
+      "body": "Use the [contact form](/contact/) for a question about your use of the service. The [Privacy Policy](/privacy/) describes how photos and messages are handled, and the [Cookie Policy](/cookies/) explains browser storage."
     }
   ],
   "schema": {

@@ -7,28 +7,28 @@
   "sections": [
     {
       "id": "storage",
-      "title": "Account sessions",
-      "body": "Manage cookies and similar site storage through your browser settings. Clearing or blocking that storage can affect sign-in, so keep your sign-in details handy before returning to [Your Account](/account/)."
+      "title": "Browser storage",
+      "body": "Your browser may cache the editor and portrait tools so they can load again without downloading every file. Use your browser’s site settings to review and clear cookies and stored data for this site."
     },
     {
       "id": "photos",
-      "title": "Photo files and storage",
-      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "title": "Photos and downloads",
+      "body": "The free [AI Headshot Generator](/) works with your selected selfie in the current tab. It does not use cookies to store your picture.",
       "items": [
         {
-          "title": "Cloud inputs",
-          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server. Clearing browser storage does not delete information already sent; see the [Privacy Policy](/privacy/) for requests."
+          "title": "Work in progress",
+          "body": "Save your portrait before refreshing the page or clearing site data. Opening the editor again will not restore an unfinished crop."
         },
         {
-          "title": "Paid plans",
-          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days. Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+          "title": "Saved files",
+          "body": "Clearing cookies does not delete a downloaded PNG. To remove a saved portrait, use the file manager or photo library on your device."
         }
       ]
     },
     {
       "id": "questions",
-      "title": "Browser storage questions",
-      "body": "If you have a question about storage on a particular page, [write through the contact form](/contact/) and include your browser and the page you were using."
+      "title": "Storage questions",
+      "body": "Use the [contact form](/contact/) and name the browser and device you’re using. The [Privacy Policy](/privacy/) explains what happens to your message and reply address."
     }
   ],
   "schema": {

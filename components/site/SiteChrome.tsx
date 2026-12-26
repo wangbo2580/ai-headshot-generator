@@ -1,6 +1,5 @@
 "use client";
 
-import { AccountArea } from "@/components/AccountArea";
 import { Brand, Footer, Header } from "@/components/Layout";
 import { usePathname } from "next/navigation";
 import { normalizeRoutePath, type SiteConfig } from "@/lib/site-config";
@@ -25,8 +24,7 @@ export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig
           logo={config.brandLogo ? <img className="brand-logo" src={config.brandLogo} alt="" width={28} height={28} /> : undefined}
         />
       }
-      actions={<AccountArea />}
-      links={[...config.nav.map((item) => (
+      links={config.nav.map((item) => (
         <a
           key={item.href}
           href={item.href}
@@ -34,7 +32,7 @@ export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig
         >
           {item.label}
         </a>
-      )), <div className="hs-account-list" key="account"><AccountArea layout="list" /></div>]}
+      ))}
     />
   );
 }

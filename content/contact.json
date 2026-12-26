@@ -7,48 +7,48 @@
   "sections": [
     {
       "id": "message",
-      "title": "What to include",
-      "body": "Leave a reply address. There is no fixed response time.",
+      "title": "Send a message",
+      "body": "Use an email address where you can receive a reply. Include the details that fit your question.",
       "items": [
         {
-          "title": "A result that looks wrong",
-          "body": "Describe the source photo, the headshot styles or professional attire you chose, and what you expected. For a LinkedIn profile photo or resume photo, say if the problem only appeared after cropping."
+          "title": "Photo won’t open",
+          "body": "Name your browser, device and file type, such as a WebP on an Android phone."
         },
         {
-          "title": "A feature request",
-          "body": "Explain what you wanted to finish, such as matching corporate headshots across a staff directory, and where the tool fell short."
+          "title": "Portrait looks wrong",
+          "body": "Describe the setting and the area affected, for example a clipped collar against a charcoal background."
         },
         {
-          "title": "A purchase or charge",
-          "body": "Include the order reference and what went wrong. For a refund, see the [refund policy](/refund/) before writing."
+          "title": "Download failed",
+          "body": "Tell us whether you saw the finished portrait and what happened when you pressed the download button."
         },
         {
-          "title": "A privacy request",
-          "body": "Say which information your request concerns and what you want done with it. The [privacy policy](/privacy/) explains which photo workflow sends input to the site."
+          "title": "Payment question",
+          "body": "Include your order reference and the purchase date. Leave out card details and passwords."
         }
       ]
     },
     {
       "id": "scope",
-      "title": "Help with this site",
-      "body": "The form cannot resolve a photo rejection or account issue on another service."
+      "title": "Keep your photo private",
+      "body": "The free [AI Headshot Generator](/) edits photos on your device. Support can’t see your portrait, so describe the problem without sending the image."
     },
     {
       "id": "processing",
-      "title": "Identify the workflow",
-      "body": "Free use runs on your own device, with no sign-in and no count; the free result is never uploaded.",
+      "title": "After you send",
+      "body": "Check the message under the form for confirmation that the site received your request.",
       "items": [
         {
-          "title": "Cloud generations",
-          "body": "No cloud generations are free. Each cloud generation sends your input to the site's server."
+          "title": "If sending fails",
+          "body": "Keep the tab open, check your connection and submit the message again."
         },
         {
-          "title": "Essential",
-          "body": "Essential: $29 once, lasts 31 days, 20 cloud generations over 31 days."
+          "title": "Privacy requests",
+          "body": "For access, correction or deletion, identify the message or order involved. See the [Privacy Policy](/privacy/)."
         },
         {
-          "title": "Portfolio",
-          "body": "Portfolio: $39 once, lasts 31 days, 40 cloud generations over 31 days."
+          "title": "Refunds",
+          "body": "The [Refund Policy](/refund/) explains what happens if a purchase wasn’t delivered."
         }
       ]
     }

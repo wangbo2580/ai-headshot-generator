@@ -42,6 +42,7 @@ const primary = {
   closingHomeTitle: "Ready when your selfies are",
   closingHomeLine: "Your photos stay on your device; the whole render happens in your browser.",
   homeClose: "Make your headshots",
+  comingSoon: "Coming soon",
   pricingClose: "Generate headshots free",
   contactClose: "Back to the generator",
   legalClose: "Back to the generator",

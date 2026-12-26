@@ -4,13 +4,10 @@ import type { PageSection, PageTable } from "@/lib/content";
 /** The pricing comparison table the content carries: row labels, plan columns, tone-step rows (no hairlines). */
 export function ComparisonTable({ table }: { table: PageTable }) {
   return (
-    <table className="hs-table">
+    <div className="ss-scroll"><table className="hs-table">
       <caption>{table.caption}</caption>
       <thead>
         <tr>
-          <th scope="col">
-            <span className="hs-sr">What differs</span>
-          </th>
           {table.columns.map((column) => (
             <th key={column} scope="col">{column}</th>
           ))}
@@ -26,7 +23,7 @@ export function ComparisonTable({ table }: { table: PageTable }) {
           </tr>
         ))}
       </tbody>
-    </table>
+    </table></div>
   );
 }
 
@@ -55,6 +52,8 @@ export function GenericSection({
 
 /** The index of the last section that carries neither items nor a table: where a page's FAQ belongs. */
 export function lastOpenSectionIndex(sections: ReadonlyArray<PageSection>): number {
+  const faqIndex = sections.findIndex(s => s.id === "faq");
+  if (faqIndex >= 0) return faqIndex;
   let index = -1;
   for (let i = 0; i < sections.length; i += 1) {
     if (!sections[i].items?.length && !sections[i].table) index = i;

@@ -20,6 +20,11 @@ export default function HeadshotTool({ui:t}:{ui:UiStrings}){
  const choices={style:{studio:t.studio,editorial:t.editorial,mono:t.mono},background:{light:t.light,dark:t.dark,gradient:t.gradient},attire:{keep:t.keep,dark:t.darkCloth,light:t.lightCloth}};
  function redraw(){if(portrait&&original.current&&output.current)frame.current=render(portrait,options,photo.strokes,output.current,original.current)}
  useLayoutEffect(()=>{try{redraw()}catch{setError(t.errorRender)}},[portrait,options]);
+ useLayoutEffect(()=>{
+  if(!portrait || !output.current) return;
+  const proof=output.current.closest('.hs-proof');
+  if(proof && proof.getBoundingClientRect().bottom>window.innerHeight) proof.scrollIntoView({block:'nearest'});
+ },[portrait]);
  function reset(){job.current++;photos.forEach(release);setPhotos([]);select(0);setPainting(false);setSample(false);setOptions(defaults);setCompare(100);setError('');setIssue('');setSaveError('')}
  async function add(files:File[],demo=false){
   if(busy||!files.length)return;
@@ -102,7 +107,7 @@ export default function HeadshotTool({ui:t}:{ui:UiStrings}){
   <button type="button" className="ss-primary hs-save" aria-busy={saving} onClick={download}>{saving?t.exporting:t.download}</button>
   {saveError&&<p role="alert">{saveError}</p>}
   {(portrait.empty||portrait.uncertain)&&<p>{portrait.empty?t.emptyMask:t.uncertain}</p>}
-  <details onToggle={e=>{setPainting(e.currentTarget.open);if(e.currentTarget.open)setCompare(100)}}><summary>{t.edit}</summary><p>{t.tip}</p><Field label={t.brush} htmlFor="brush"><select id="brush" name="brush" value={brush} onChange={e=>setBrush(e.target.value)}><option value="keep">{t.restore}</option><option value="remove">{t.erase}</option></select></Field><button className="hs-link" disabled={!photo.strokes.length} onClick={()=>{photo.strokes.pop();redraw();setPhotos([...photos])}}>{t.undo}</button></details>
+  <details onToggle={e=>{setPainting(e.currentTarget.open);if(e.currentTarget.open){setCompare(100);e.currentTarget.closest('.hs-proof')?.scrollIntoView({block:'center',behavior:'instant'})}}}><summary>{t.edit}</summary><p>{t.tip}</p><Field label={t.brush} htmlFor="brush"><select id="brush" name="brush" value={brush} onChange={e=>setBrush(e.target.value)}><option value="keep">{t.restore}</option><option value="remove">{t.erase}</option></select></Field><button className="hs-link" disabled={!photo.strokes.length} onClick={()=>{photo.strokes.pop();redraw();setPhotos([...photos])}}>{t.undo}</button></details>
  </div>:null;
  return <div className="hs-tool-surface" data-capability="headshot-generator" data-operation="check-render-headshots" data-state={state} data-error={error?'render':issue?'file':undefined} data-shipsite-sample={sample?'':undefined}>
   <ToolFrame label={t.toolLabel} state={state} input={input} result={result}/>
