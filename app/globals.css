@@ -889,3 +889,14 @@ body .ss-tool{background:var(--surface);border:none;border-radius:16px}
 .hs-tool-surface input[type=range]:active::-webkit-slider-thumb{background:#69c6b4}
 .hs-proof{scroll-margin-top:16px}
 html,body :is(input,button,select,textarea){font-family:"Public Sans Variable",sans-serif}
+@media (min-width:64rem) {
+  body:has(.hs-policy):has(.ss-index) :is(.ss-index, .hs-policy .ss-section) > .ss-container {
+    grid-column:feature;
+    inline-size:min(var(--ss-feature), 100vw - 2 * var(--ss-gutter));
+    margin-inline:auto;
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 18rem;
+    column-gap:var(--space-l-xl);
+  }
+  body:has(.ss-index) .hs-policy .ss-section > .ss-container > * { grid-column:1;min-inline-size:0; }
+}

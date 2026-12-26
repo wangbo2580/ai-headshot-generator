@@ -13,7 +13,7 @@ function LegalDoc({ route, content, config }: NativeRouteProps) {
   return (
     <>
       <SiteHeader config={config} />
-      <main id="main">
+      <main id="main" className="hs-policy">
         <Section id="policy" level={1} title={content.h1} lead={content.heroText || undefined} />
         {content.sections.map((section, index) => (
           <GenericSection key={section.id} section={section} faq={index === faqAt ? content.faq : undefined} />

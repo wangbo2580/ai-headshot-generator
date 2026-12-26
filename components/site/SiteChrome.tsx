@@ -1,6 +1,5 @@
 "use client";
 
-import { AccountArea } from "@/components/AccountArea";
 import { Brand, Footer, Header } from "@/components/Layout";
 import { usePathname } from "next/navigation";
 import { normalizeRoutePath, type SiteConfig } from "@/lib/site-config";
@@ -17,7 +16,6 @@ export function SiteHeader({ config, locale, currentPath }: { config: SiteConfig
   return (
     <Header
       className="hs-header"
-      actions={config.runtimeRequirements?.requiresAuth ? <AccountArea /> : undefined}
       menuLabel={t.menu}
       brand={
         <Brand

@@ -13,13 +13,13 @@
   "sections": [
     {
       "id": "choice",
-      "title": "Need just one photo?",
-      "body": "If you only need a professional headshot for a profile, try the [free headshot generator](/) first. Choose Portrait Set when you want several portraits to choose from."
+      "title": "Portrait Set is coming soon",
+      "body": "Checkout isn’t open yet. For a single profile picture, use the [free headshot generator](/) to adjust the background and save a PNG now."
     },
     {
       "id": "payment",
-      "title": "Before you pay",
-      "body": "Read the [refund policy](/refund/) before confirming your order. If you see a charge but no confirmation, [ask about your order](/contact/) before paying again."
+      "title": "Questions about an order?",
+      "body": "If you see a charge but haven’t received a confirmation, [send your order reference](/contact/). The [refund policy](/refund/) explains how to request a refund."
     }
   ],
   "schema": {

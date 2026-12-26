@@ -13,86 +13,86 @@
   "sections": [
     {
       "id": "sample",
-      "title": "Try the sample first",
-      "body": "Before choosing a personal photo, use the sample to see how the editor separates a person from the room behind them. Compare the original with the edited portrait in two passes.",
+      "title": "Compare the sample portraits",
+      "body": "Try the sample before choosing a personal photo. Move the comparison slider across the portrait to see where the room ends and the new background begins.",
       "steps": [
         {
-          "title": "Check the framing",
-          "body": "Start with the whole picture. Look for space above the head and enough of both shoulders to see the angle of the pose."
+          "title": "Check the crop",
+          "body": "Look at the space above the head and the line of each shoulder. A little space on either side makes the portrait easier to fit into a circle."
         },
         {
           "title": "Follow the hairline",
-          "body": "Look closely at the temples and around each ear. A pale rim against a dark background can be a piece of the old wall rather than a highlight in the hair."
+          "body": "Look around the ears and temples. If a piece of the old wall shows through, use Touch up edges to remove it. Undo stroke reverses the last brush mark."
         }
       ]
     },
     {
       "id": "focus",
-      "title": "Choose the sharper selfie",
-      "body": "If you have two similar shots, enlarge each until the eyes fill your screen. Pick the one where you can distinguish the lashes from the shadow under the brow.",
+      "title": "Choose a sharp selfie",
+      "body": "Enlarge two possible photos until the eyes fill the screen. Pick the one where you can tell the lashes apart from the shadow under the brow.",
       "items": [
         {
           "title": "Soft focus",
-          "body": "If both shots look blurred, face soft daylight from a window, steady the phone at eye level and retake the photo. A new backdrop cannot restore missing detail."
+          "body": "If neither picture looks sharp, steady your phone at eye level and face a window. A new backdrop can’t bring back detail lost to camera shake."
         },
         {
-          "title": "Reflections on glasses",
-          "body": "Turn slightly away from the window until you can see both pupils through the lenses. Keep your chin level so the frames sit naturally."
+          "title": "Glare on glasses",
+          "body": "Turn slightly away from the window until both pupils show through the lenses. Keep your chin level so the frames sit naturally."
         }
       ]
     },
     {
       "id": "style",
-      "title": "Match your work setting",
-      "body": "For a staff directory, look at the portraits next to your future entry. Choose a style and attire that fit the setting, then check the contrast between your collar and the background.",
+      "title": "Match your team’s portraits",
+      "body": "Look at a few photos in your staff directory. Are they in colour or black and white? Match the lighting first, then check where your clothing meets the background.",
       "items": [
         {
           "title": "Dark jacket",
-          "body": "Try a lighter backdrop if the lapels disappear into the room. You should be able to trace the jacket from the neck to the outside seam."
+          "body": "Choose Light grey if your lapels blend into the background. You should be able to trace each shoulder from your neck to the seam."
         },
         {
-          "title": "Light shirt",
-          "body": "A midtone background can give a white shirt a clearer outline. Check that the fabric still has visible folds near the collar."
+          "title": "White shirt",
+          "body": "Try Charcoal for a clearer outline. Check that the folds near the collar still show and the shirt doesn’t look like a flat white shape."
         }
       ]
     },
     {
       "id": "profile",
-      "title": "Check the profile preview",
-      "body": "For a LinkedIn profile, judge the portrait at the size someone will see beside your name. A circular preview can hide corners that were visible in the rectangular file.",
+      "title": "Preview your profile picture",
+      "body": "A LinkedIn photo appears beside your name at a much smaller size than the editing preview. Check the picture at both sizes before replacing your current one.",
       "steps": [
         {
-          "title": "Open your download",
-          "body": "Check the saved picture in a photo viewer before replacing your current portrait. Make sure you saved the version with the background you chose."
+          "title": "Open the PNG",
+          "body": "Look at the saved file in a photo viewer. Check the background colour and zoom in on any edges you touched up."
         },
         {
-          "title": "Preview the placement",
-          "body": "Look at the small profile preview before publishing. If the circle cuts into your chin, leave more room around your face when positioning the photo on the destination site."
+          "title": "Check the circle",
+          "body": "Use the profile site’s preview before publishing. If the circle cuts into your chin, zoom out to leave more room around your face."
         }
       ]
     },
     {
       "id": "start",
-      "title": "Ready for your portrait?",
-      "body": "[Generate my headshot](#editor)"
+      "title": "Make your own headshot",
+      "body": "Choose a selfie with clear eyes and both shoulders in view."
     }
   ],
   "faq": [
     {
       "question": "What downloads on first use?",
-      "answer": "Your browser downloads about 32 MB of editing tools for local processing. That figure describes incoming data, not a limit on your photo size."
+      "answer": "Your browser downloads the files it needs to separate you from the background. It may reuse those files on later visits."
     },
     {
-      "question": "What if the sample produces no picture?",
-      "answer": "Check whether graphics acceleration is available in your browser. If the problem continues, use the [contact form](/contact/) to report the browser, device and error message."
+      "question": "What if the sample doesn’t load?",
+      "answer": "Check your connection and try again. If you still see an error, [tell us what happened](/contact/) and include your browser name."
     },
     {
-      "question": "Where can I check how photos are handled?",
-      "answer": "Read the [privacy policy](/privacy/) for information about file handling and retention before choosing a personal image."
+      "question": "Where does my selfie go?",
+      "answer": "The editor processes it in your browser. See the [privacy policy](/privacy/) for details about site data and support messages."
     },
     {
-      "question": "What if I need matching crops for several pages?",
-      "answer": "Compare the [Portrait Set options](/pricing/) if you need coordinated versions for a website banner and a staff bio."
+      "question": "Can I get several matching crops?",
+      "answer": "The free editor saves one crop at a time. The [pricing page](/pricing/) lists the sizes planned for Portrait Set, which isn’t available yet."
     }
   ],
   "schema": {

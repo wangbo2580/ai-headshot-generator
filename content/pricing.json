@@ -8,35 +8,28 @@
       "label": "Edit my selfie",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Buy Portrait Set",
-      "href": "/checkout/",
-      "primary": true,
-      "action": "checkout",
-      "product": "set"
     }
   ],
   "sections": [
     {
       "id": "plans",
       "title": "Portrait plans",
-      "body": "Card payments accepted.",
+      "body": "The free editor is available now. Portrait Set isn’t on sale yet.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Check your framing and hair before saving. [Edit a selfie](/) for a quick profile update."
+          "body": "$0. Preview your crop and check the edges around your hair. Save a profile photo without an account."
         },
         {
           "title": "Portrait Set",
-          "body": "Recommended for matching portraits across your profile, bio and website. $19.99 once for one job. Choose the set at export when you need different layouts."
+          "body": "$19.99 once. Match your profile picture to your website banner. Get multiple layouts from one selfie."
         }
       ]
     },
     {
       "id": "compare",
       "title": "Compare downloads",
-      "body": "Each edit starts with the same source photo for all its crops.",
+      "body": "Each crop uses the same source photo.",
       "table": {
         "caption": "What you get per job",
         "columns": [
@@ -79,19 +72,19 @@
   "faq": [
     {
       "question": "Do I need to cancel?",
-      "answer": "No. There’s no subscription to cancel."
+      "answer": "No. The free editor doesn’t start a trial, and Portrait Set is a one-time purchase, not a subscription."
     },
     {
-      "question": "Where will I see tax?",
-      "answer": "The hosted checkout shows any applicable tax before payment."
+      "question": "Can I change the background for free?",
+      "answer": "Yes. Choose a background under More options and check it against the edges of your hair before downloading."
     },
     {
       "question": "How do I request a refund?",
-      "answer": "Follow the [refund policy](/refund/) for eligibility and the order details to include."
+      "answer": "Check the [refund policy](/refund/) and send your order reference through the contact form."
     },
     {
-      "question": "What if I paid but can’t access my set?",
-      "answer": "Send your order reference through the [contact form](/contact/) before paying again."
+      "question": "What if I can’t find a previous order?",
+      "answer": "[Contact support](/contact/) with the date and receipt reference. Leave out card numbers and photos."
     }
   ],
   "schema": {

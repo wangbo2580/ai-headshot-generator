@@ -7,32 +7,32 @@
   "sections": [
     {
       "id": "result",
-      "title": "Report a photo problem",
-      "body": "Describe your input, browser, expected result and what happened instead. For example: “I used the sample and expected a plain background, but I saw a bright outline around the hair in the comparison slider.”"
+      "title": "Help with a headshot",
+      "body": "Tell us which browser and device you used, what you expected and what you saw. For example: “On my phone, I chose Charcoal and a pale outline appeared around my hair. I can see it in the downloaded PNG too.”"
     },
     {
       "id": "requests",
       "title": "Other requests",
-      "body": "",
+      "body": "Use the same form for these questions.",
       "items": [
         {
           "title": "Suggest a feature",
-          "body": "Tell us where you plan to use the portrait and what you couldn’t do with the [headshot generator](/)."
+          "body": "Where will the portrait appear? A specific example, like a wide team banner, helps explain what’s missing from the [headshot generator](/)."
         },
         {
           "title": "Ask about a charge",
-          "body": "Include the purchase date and order reference if available. Leave out card details. For returns, see the [refund policy](/refund/)."
+          "body": "Give the date and order reference from your receipt, without card details. See the [refund policy](/refund/) for returns."
         },
         {
-          "title": "Request access or deletion",
-          "body": "Identify the information in question and when you shared it. A description is enough; leave out the photo. See the [privacy policy](/privacy/) for details."
+          "title": "Access or delete data",
+          "body": "Describe the information and when you shared it. You don’t need to send a photo. Read the [privacy policy](/privacy/) for details."
         }
       ]
     },
     {
       "id": "scope",
-      "title": "Profile changes elsewhere",
-      "body": "Only the service hosting your profile can help you regain access to it or remove a published portrait on your behalf."
+      "title": "Changes to a published profile",
+      "body": "To regain access to your profile or remove a portrait you’ve posted elsewhere, contact the service hosting that profile."
     }
   ],
   "schema": {

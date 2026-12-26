@@ -60,9 +60,9 @@ async function exercise(phone){
  await p.locator('.hs-remove').click();await p.locator('.hs-example').waitFor();
  await p.setInputFiles('#photos',['public/sample.jpg','public/sample.jpg']);await p.waitForSelector('.hs-thumbs > div:nth-child(2)');await p.locator('.hs-thumbs button[aria-pressed]').last().click();check('select photo',await p.locator('.hs-thumbs button[aria-pressed]').last().getAttribute('aria-pressed')==='true');await p.locator('.hs-remove').first().click();check('remove photo',await p.locator('.hs-remove').count()===1);
  }
- for(const slug of ['pricing','checkout','refund','terms','privacy','cookies','contact']){await p.goto(base+'/'+slug+'/');await width()}
+ for(const slug of ['pricing','checkout','refund','terms','privacy','cookies','contact']){await p.waitForTimeout(1500);await p.goto(base+'/'+slug+'/');await width()}
  if(!phone){const f=p.locator('form[data-shipsite-contact]');await f.locator('[name=email]').fill('portrait-check@example.com');await f.locator('textarea').fill('Automated contact form delivery test for the portrait editor. No reply requested.');await f.locator('button').click();await p.waitForFunction(()=>document.querySelector('[data-shipsite-status]')?.hasAttribute('data-ok'));check('contact',!!await p.locator('[data-shipsite-status]').innerText())}
- await p.close();
+ await p.waitForTimeout(1500);await p.close();
 }
 try{await exercise(false);if(engine==='chromium')await exercise(true)}catch(e){report.controls.push({name:'flow',ok:false,detail:String(e).slice(0,500)});process.exitCode=1}finally{await browser.close()}
 if(report.consoleErrors.length||report.overflow.length||report.failedRequests.length)process.exitCode=1;
