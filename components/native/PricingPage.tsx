@@ -29,6 +29,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 );
               })}
             </Plans>
+            {route.lastModified && <small>Last updated: <time dateTime={route.lastModified}>{route.lastModified}</time></small>}
           </Section>
         ) : null}
         {restSections.map((section) => (

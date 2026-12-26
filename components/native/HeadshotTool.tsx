@@ -111,6 +111,6 @@ export default function HeadshotTool({ui:t}:{ui:UiStrings}){
  </div>:null;
  return <div className="hs-tool-surface" data-capability="headshot-generator" data-operation="check-render-headshots" data-state={state} data-error={error?'render':issue?'file':undefined} data-shipsite-sample={sample?'':undefined}>
   <ToolFrame label={t.toolLabel} state={state} input={input} result={result}/>
-  {!photo&&<div className="hs-example" data-shipsite-sample><img src="/sample.jpg" alt={t.sampleAlt} width="84" height="105"/><img src="/sample-result.png" alt={t.sampleResult} width="84" height="105"/><button className="hs-link" disabled={reading} onClick={example}>{t.sample}</button></div>}
+  {!photo&&<div className="hs-example" data-shipsite-sample><img src="/sample.jpg" alt={t.sampleAlt} width="84" height="105"/><img src="/sample-result.png" alt={t.sampleResult} width="84" height="105"/><button className="ss-secondary" disabled={reading} onClick={example}>{t.sample}</button></div>}
  </div>;
 }
