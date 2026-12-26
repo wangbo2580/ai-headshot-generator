@@ -14,15 +14,15 @@
     {
       "id": "order",
       "title": "Pass details",
-      "body": "Cloud passes are not on sale. There’s no payment to complete here, and selecting a photo in the free editor never creates an order.",
+      "body": "Cloud passes are not on sale. There’s no payment to complete here, and selecting a photo in the free editor never creates an order. Each pass covers one person for 31 days with a single payment.",
       "items": [
         {
           "title": "Essential",
-          "body": "$29 once for 20 cloud generations over 31 days for one person."
+          "body": "$29 for 20 cloud generations."
         },
         {
           "title": "Portfolio",
-          "body": "$39 once for 40 cloud generations over 31 days for one person."
+          "body": "$39 for 40 cloud generations."
         }
       ]
     },
