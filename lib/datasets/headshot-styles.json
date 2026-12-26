@@ -1,0 +1,341 @@
+{
+ "collection": "headshot-styles",
+ "observedAt": "2026-12-26T00:13:26.968Z",
+ "recordCount": 40,
+ "records": [
+  {
+   "name": "Professional headshots",
+   "fields": {
+    "image-quality": "High quality",
+    "purpose": "Showcase a professional appearance",
+    "intended-effect": "Create a positive first impression",
+    "common-uses": "LinkedIn profiles, resumes, and corporate websites",
+    "backdrop-tones": "Neutral tones",
+    "setting-options": "Office settings, outdoor spaces, and studio backdrops",
+    "outfit-options": "Business formal, smart casual, or creative",
+    "style-selection": "Align the look with your industry and personality"
+   },
+   "sourceUrl": "https://www.headshotphoto.io/?via=sz"
+  },
+  {
+   "name": "Headshots per shoot",
+   "fields": {
+    "individual-one-time": "30 / 50 / 70",
+    "team-credits": "One shoot per credit",
+    "enterprise-custom": "One shoot per credit"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Turnaround",
+   "fields": {
+    "individual-one-time": "~2 h / 30 min / 15 min",
+    "team-credits": "Under 30 minutes",
+    "enterprise-custom": "Under 30 minutes"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "4K resolution downloads",
+   "fields": {
+    "individual-one-time": "Executive only",
+    "team-credits": "—",
+    "enterprise-custom": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Photo credits for edits",
+   "fields": {
+    "individual-one-time": "6 / 26 / 46",
+    "team-credits": "16 per member",
+    "enterprise-custom": "16 per member"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Free redo",
+   "fields": {
+    "individual-one-time": "1 per shoot, 60 days",
+    "team-credits": "1 per shoot",
+    "enterprise-custom": "1 per shoot"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Style selection",
+   "fields": {
+    "individual-one-time": "Full library, or \"Choose for me\"",
+    "team-credits": "Admin curates the pool",
+    "enterprise-custom": "Admin curates the pool"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Branded profile-picture templates",
+   "fields": {
+    "individual-one-time": "Self-serve editor",
+    "team-credits": "Logo templates, team-wide",
+    "enterprise-custom": "Logo templates, team-wide"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Per-team style & clothing pools",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Backdrop consistency enforcement",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Upload custom backdrops",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Up to 12",
+    "enterprise-custom": "Custom"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Custom outfits",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Up to 5",
+    "enterprise-custom": "Up to 5"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Custom output image sizes",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Invites & automatic reminders",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Email, link, or managed add",
+    "enterprise-custom": "All + SSO provisioning"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Open invite link (domain-restricted)",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Bulk upload / bulk download",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "CSV export of member statuses",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Roles & sub-teams",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Owner / Admin / Member",
+    "enterprise-custom": "+ domain-enforced access"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Results review & follow-up tracking",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Custom onboarding fields",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Automatic shoot-renewal scheduling",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "REST API access",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "300 req/min",
+    "enterprise-custom": "Custom"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Webhooks",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Zapier integration",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "SCIM directory sync (Okta, Entra ID)",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—",
+    "enterprise-custom": "Add-on"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Whitelabel embedding",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—",
+    "enterprise-custom": "Add-on"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "MFA enforcement for admins",
+   "fields": {
+    "individual-one-time": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Single sign-on (SAML 2.0 / OAuth) *",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Add-on, at provider cost",
+    "enterprise-custom": "WorkOS, JIT provisioning"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Audit logs",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Automatic results deletion (30-day)",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Optional",
+    "enterprise-custom": "Optional"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Custom email templates",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Company logo on member emails",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "DPA + SOC 2 Type II report",
+   "fields": {
+    "individual-one-time": "Via Trust Center",
+    "team-credits": "Via Trust Center",
+    "enterprise-custom": "In procurement pack"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Signed MSA & custom contract",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Public pricing, self-serve checkout",
+   "fields": {
+    "enterprise-custom": "Sales-led"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Payment methods",
+   "fields": {
+    "individual-one-time": "Card or PayPal",
+    "team-credits": "Card, bank transfer, invoices",
+    "enterprise-custom": "Invoice via sales"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Net-30 invoice billing",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Volume discounts",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Automatic, up to 50%",
+    "enterprise-custom": "Custom rate"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Auto top-up of credits",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "Admin sets threshold",
+    "enterprise-custom": "Admin sets threshold"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  },
+  {
+   "name": "Priority support / SLA",
+   "fields": {
+    "individual-one-time": "—",
+    "team-credits": "—",
+    "enterprise-custom": "Add-on"
+   },
+   "sourceUrl": "https://www.headshotpro.com/pricing/"
+  }
+ ]
+}

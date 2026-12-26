@@ -1,0 +1,54 @@
+{
+  "title": "AI Headshot Generator | Privacy Policy",
+  "description": "Read the Privacy Policy to see when headshot inputs stay on your device and when they are sent to the server.",
+  "h1": "Privacy Policy",
+  "heroText": "This Privacy Policy explains how AI Headshot Generator handles photos and the information you provide when you buy a plan or write to the site. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "photos",
+      "title": "Where your photo goes",
+      "body": "The free [AI Headshot Generator](/) reads your selfie in the browser and creates the portrait on your own device.",
+      "items": [
+        {
+          "title": "During editing",
+          "body": "Your browser downloads the portrait tools. The original photo, edge corrections and free preview stay on your device."
+        },
+        {
+          "title": "After editing",
+          "body": "Download any finished headshots you want to keep before leaving the page. Closing the tab does not remove files already saved to your device."
+        }
+      ]
+    },
+    {
+      "id": "orders",
+      "title": "Messages and purchases",
+      "body": "The contact form stores your email and message so the site owner can respond. An order reference helps match a payment question to a purchase. Leave out card numbers and passwords."
+    },
+    {
+      "id": "requests",
+      "title": "Privacy requests",
+      "body": "Use the [contact form](/contact/) to ask about access, correction or deletion. Give the date and reply address of the relevant message or the order reference, rather than sending a photo.",
+      "items": [
+        {
+          "title": "Browser settings",
+          "body": "The [Cookie Policy](/cookies/) explains how to manage data stored by your browser."
+        },
+        {
+          "title": "Photo permissions",
+          "body": "See the [Terms of Service](/terms/) before working with someone else’s portrait."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/privacy/"
+  }
+}

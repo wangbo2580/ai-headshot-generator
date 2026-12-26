@@ -1,0 +1,44 @@
+{
+  "title": "AI Headshot Generator | Terms of Service",
+  "description": "Read the Terms of Service for photo permissions, edited headshots and paid access.",
+  "h1": "Terms of Service",
+  "heroText": "These Terms of Service apply when you use AI Headshot Generator or buy a paid plan. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "permissions",
+      "title": "Permission to edit",
+      "body": "Use photos you own or have permission to edit. If you make a portrait for someone else, get their agreement to the edit and its intended use first."
+    },
+    {
+      "id": "results",
+      "title": "Using a headshot",
+      "body": "Review the finished portrait before posting it. Check that it represents the person accurately and follows the rules of the profile, workplace or publication where you plan to use it."
+    },
+    {
+      "id": "access",
+      "title": "Free editing and passes",
+      "body": "The [AI Headshot Generator](/) lets you edit and download a free PNG in your browser without an account.",
+      "items": [
+        {
+          "title": "Personal use of a pass",
+          "body": "Cloud passes are for a single person and are not currently available to buy. See [pricing](/pricing/) for the allowances and expiry periods."
+        },
+        {
+          "title": "Earlier purchases",
+          "body": "Check the receipt for your order details. A one-time pass does not renew automatically. The [Refund Policy](/refund/) covers undelivered purchases."
+        }
+      ]
+    },
+    {
+      "id": "policies",
+      "title": "Questions about these terms",
+      "body": "Use the [contact form](/contact/) for a question about your use of the service. The [Privacy Policy](/privacy/) describes how photos and messages are handled, and the [Cookie Policy](/cookies/) explains browser storage."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/terms/"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "AI Headshot Generator | Refund Policy",
+  "description": "Read the Refund Policy for paid headshot plans and learn what to include in a refund request.",
+  "h1": "Refund Policy",
+  "heroText": "This Refund Policy applies to paid plans from AI Headshot Generator. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "requests",
+      "title": "Request a refund",
+      "body": "Send your order reference, purchase date and reason through the [contact form](/contact/). Use an email where you can receive a reply and leave out your card number.",
+      "items": [
+        {
+          "title": "Undelivered purchases",
+          "body": "If the site cannot deliver what you purchased, it will refund the payment."
+        },
+        {
+          "title": "Consumer rights",
+          "body": "This policy does not limit your refund rights under applicable law."
+        }
+      ]
+    },
+    {
+      "id": "passes",
+      "title": "Check your receipt",
+      "body": "Essential covers 20 cloud generations for $29 once. Portfolio covers 40 for $39 once. Both passes last 31 days and apply to one person.",
+      "items": [
+        {
+          "title": "Expiry",
+          "body": "A pass ends without automatic renewal. If you see an unexpected second charge, include both dates in your message."
+        }
+      ]
+    },
+    {
+      "id": "free-use",
+      "title": "Free downloads",
+      "body": "Editing in the [AI Headshot Generator](/) and downloading the free PNG do not create a charge. No refund request is needed for a failed free download.",
+      "items": [
+        {
+          "title": "Cloud passes",
+          "body": "New purchases are unavailable. The [pricing page](/pricing/) explains how cloud redraws differ from edits on your device."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/refund/"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "title": "AI Headshot Generator Checkout",
+  "description": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
+  "h1": "Checkout",
+  "heroText": "Checkout is closed. No payment is needed to make and download a headshot on your device.",
+  "ctas": [
+    {
+      "label": "Return to plan comparison",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "order",
+      "title": "Pass details",
+      "body": "Cloud passes are not on sale. There’s no payment to complete here, and selecting a photo in the free editor never creates an order.",
+      "items": [
+        {
+          "title": "Essential",
+          "body": "$29 once for 20 cloud generations over 31 days for one person."
+        },
+        {
+          "title": "Portfolio",
+          "body": "$39 once for 40 cloud generations over 31 days for one person."
+        }
+      ]
+    },
+    {
+      "id": "after-payment",
+      "title": "Checking an earlier order",
+      "body": "Look for a payment receipt and check the date, pass name and amount. If a payment appears on your statement but you can’t use the pass, keep the receipt for support."
+    },
+    {
+      "id": "free-option",
+      "title": "Make a free headshot",
+      "body": "Open the [AI Headshot Generator](/), choose your selfie and adjust the crop in your browser. You can download the finished PNG without a pass or sign-in."
+    },
+    {
+      "id": "support",
+      "title": "Payment help",
+      "body": "Send the order reference and purchase date through the [contact form](/contact/). Leave out card numbers and photos. See the [Refund Policy](/refund/) for undelivered purchases."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "AI Headshot Generator Checkout",
+    "url": "https://site.example/checkout/"
+  }
+}
